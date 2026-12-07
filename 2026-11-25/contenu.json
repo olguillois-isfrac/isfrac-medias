@@ -1,0 +1,191 @@
+{
+  "date": "2026-11-25",
+  "rubrique": "metier",
+  "sujet": "Le métier de poissonnier, à l'approche des fêtes de fin d'année",
+  "requete_photo": "fishmonger filleting fresh fish",
+  "requete_photo_secours": "fresh seafood market stall",
+  "mots_cles_photo": [
+    "poissonnier",
+    "fishmonger",
+    "poisson",
+    "fish",
+    "étal",
+    "market",
+    "huîtres",
+    "oysters"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Un métier",
+          "titre": "Poissonnier",
+          "texte": "Il choisit, prépare et conseille : le poisson frais commence par un regard exercé.",
+          "photo": "photo.jpg",
+          "credit": "Photo : BuyMeACoffee / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Juger",
+              "texte": "Œil clair, ouïes rouges, chair ferme : il vérifie la fraîcheur à la main et à l'œil."
+            },
+            {
+              "nom": "Habiller",
+              "texte": "Écailler, vider, parer : il prépare chaque poisson selon l'usage qu'en fera le client."
+            },
+            {
+              "nom": "Lever les filets",
+              "texte": "D'un couteau souple, il détache les filets de l'arête sans gaspiller de chair."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses produits",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Huître creuse",
+              "texte": "Incontournable des tables de fin d'année, elle s'ouvre au couteau juste avant d'être servie."
+            },
+            {
+              "nom": "Coquille Saint-Jacques",
+              "texte": "Pêchée en saison froide, elle se sert crue, poêlée ou en gratin pour les repas de fête."
+            },
+            {
+              "nom": "Sole",
+              "texte": "Poisson plat à la chair fine, elle se cuisine entière ou en filets, souvent meunière."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Quel poisson sur votre table de fêtes ?",
+          "texte": "Retrouvez chaque jour un métier, un geste ou un produit de la gastronomie française.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Derrière l'étal du poissonnier, tout commence très tôt : celui des arrivages, du tri et du regard posé sur chaque pièce. Ce métier de bouche demande de la rigueur, du froid, de la patience et un vrai sens du conseil.\n\nÀ l'approche des fêtes, les huîtres et les coquilles Saint-Jacques reprennent la première place sur les étals. Le poissonnier explique comment les choisir, les conserver, les ouvrir ou les préparer selon le repas prévu.\n\nSes gestes sont discrets mais précis : juger la fraîcheur, habiller, lever les filets. C'est un savoir-faire de la main, transmis par la pratique, qui respecte le produit comme celui qui le mange.\n\nEt chez vous, quel poisson ou quel coquillage ne manque jamais au repas de fête ?\n\n#poissonnier #metiersdebouche #gastronomiefrancaise #produitsdelamer #fetesdefinannee #savoirfaire"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "A craft",
+          "titre": "The Fishmonger",
+          "texte": "He or she selects, prepares and advises: fresh fish begins with a trained eye.",
+          "photo": "photo.jpg",
+          "credit": "Photo: BuyMeACoffee / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Their gestures",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Judging",
+              "texte": "Clear eyes, red gills, firm flesh: freshness is checked by hand and by eye."
+            },
+            {
+              "nom": "Dressing",
+              "texte": "Scaling, gutting, trimming: each fish is prepared for the way it will be cooked."
+            },
+            {
+              "nom": "Filleting",
+              "texte": "With a flexible knife, the fillets are lifted off the bone without wasting flesh."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Their products",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Rock oyster",
+              "texte": "A fixture of year-end tables, opened with a knife just before it is served."
+            },
+            {
+              "nom": "Scallop",
+              "texte": "Landed in the cold months, the coquille Saint-Jacques is eaten raw, seared or gratinéed."
+            },
+            {
+              "nom": "Dover sole",
+              "texte": "A delicate flatfish, cooked whole or in fillets, often à la meunière."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which seafood is on your festive table?",
+          "texte": "Follow us for a French food craft, gesture or product every day.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Behind the fishmonger's counter, everything starts early: with the deliveries, the sorting and a careful look at every single fish. This French food craft calls for rigour, cold storage, patience and a real gift for advice.\n\nAs the festive season approaches, oysters and scallops take pride of place on the ice. The fishmonger explains how to choose them, keep them, open them or cook them according to the meal ahead.\n\nThe gestures are quiet but precise: judging freshness, dressing the fish, lifting the fillets. It is hand skill, passed on through practice, that respects both the product and the person who will eat it.\n\nAnd at your table, which fish or shellfish is never missing from the holiday meal?\n\n#fishmonger #frenchfood #frenchgastronomy #seafood #holidaytable #craftsmanship"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "مهنة",
+          "titre": "بائع السمك",
+          "texte": "يختار ويحضّر وينصح، فالسمك الطازج يبدأ بنظرة خبيرة.",
+          "photo": "photo.jpg",
+          "credit": "صورة: BuyMeACoffee / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "حركاته",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "تقدير الطزاجة",
+              "texte": "عين صافية وخياشيم حمراء ولحم متماسك: يفحص الطزاجة بيده وعينه."
+            },
+            {
+              "nom": "التنظيف",
+              "texte": "يزيل القشور والأحشاء ويهذّب كل سمكة بحسب طريقة طهيها."
+            },
+            {
+              "nom": "فصل الفيليه",
+              "texte": "بسكين مرنة يفصل الشرائح عن الشوكة دون أن يهدر من اللحم شيئًا."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "منتجاته",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "المحار",
+              "texte": "حاضر على موائد نهاية السنة، يُفتح بالسكين قبل التقديم مباشرة."
+            },
+            {
+              "nom": "الإسكالوب",
+              "texte": "يُصطاد في الأشهر الباردة، ويُقدَّم نيئًا أو مقليًا في المقلاة أو بالفرن."
+            },
+            {
+              "nom": "سمك موسى",
+              "texte": "سمك مفلطح بلحم رقيق، يُطهى كاملًا أو شرائح، وغالبًا على طريقة المونيير."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "أي سمك على مائدة أعيادكم؟",
+          "texte": "في كل يوم، مهنة أو حركة أو منتج من فن الطهو الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "خلف طاولة بائع السمك، يبدأ كل شيء مبكرًا: مع وصول البضاعة وفرزها والنظر في كل سمكة على حدة. إنها مهنة من مهن الطعام الفرنسية، تتطلب الدقة والتبريد والصبر وحسن النصيحة.\n\nمع اقتراب الأعياد، يعود المحار والإسكالوب إلى صدارة الطاولات. ويشرح بائع السمك كيف نختارهما ونحفظهما ونفتحهما أو نطهوهما بحسب الوجبة المنتظرة.\n\nحركاته هادئة لكنها دقيقة: تقدير الطزاجة، وتنظيف السمك، وفصل الشرائح. إنها مهارة يدوية تُكتسب بالممارسة، وتحترم المنتج كما تحترم من سيتناوله.\n\nوعلى مائدتكم، أي سمك أو محار لا يغيب عن وجبة العيد؟\n\n#بائع_السمك #المطبخ_الفرنسي #فن_الطهو #مأكولات_بحرية #موائد_الأعياد #حرفة"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/fish-fish-fillet-seafood-raw-6940068/"
+}
