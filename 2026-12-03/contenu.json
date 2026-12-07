@@ -2,14 +2,14 @@
   "date": "2026-12-03",
   "rubrique": "produit",
   "sujet": "Le produit : la noix de Grenoble AOP",
-  "requete_photo": "walnuts cracked on wooden table",
-  "requete_photo_secours": "hands holding walnuts",
+  "requete_photo": "hands cracking walnuts",
+  "requete_photo_secours": "walnuts on wooden table",
   "mots_cles_photo": [
     "walnut",
     "noix",
-    "hands",
-    "wooden table",
-    "autumn"
+    "shell",
+    "harvest",
+    "hands"
   ],
   "comptes": {
     "fr": {
@@ -17,10 +17,10 @@
         {
           "type": "couverture",
           "etiquette": "Le produit",
-          "titre": "La noix de Grenoble",
-          "texte": "Une noix des Alpes, récoltée à l'automne et croquée tout l'hiver.",
+          "titre": "La noix de Grenoble AOP",
+          "texte": "Récoltée à l'automne dans les vallées alpines, elle garnit pains, gâteaux et plateaux de fromages.",
           "photo": "photo.jpg",
-          "credit": "Photo : MReisen / Pixabay"
+          "credit": "Photo : artellliii72 / Pixabay"
         },
         {
           "type": "reperes",
@@ -28,15 +28,15 @@
           "elements": [
             {
               "nom": "Saison",
-              "texte": "Récolte de septembre à novembre, vendue toute l'année"
+              "texte": "Récolte en septembre et octobre, puis séchage"
             },
             {
               "nom": "Origine",
-              "texte": "Isère, Drôme et Savoie, en vallées alpines"
+              "texte": "Isère, Drôme et Savoie, autour de la vallée de l'Isère"
             },
             {
               "nom": "Signe de qualité",
-              "texte": "AOP Noix de Grenoble (AOC depuis 1938)"
+              "texte": "AOP (AOC depuis 1938) : Franquette, Mayette, Parisienne"
             }
           ]
         },
@@ -46,53 +46,53 @@
           "debut": 1,
           "elements": [
             {
-              "nom": "Boulangerie",
-              "texte": "Le pain aux noix accompagne le plateau de fromages."
+              "nom": "Pain aux noix",
+              "texte": "Le boulanger l'incorpore au pétrin pour une mie parfumée et croquante."
             },
             {
-              "nom": "Pâtisserie",
-              "texte": "Tartes, gâteaux et caramels : la noix apporte du croquant."
+              "nom": "Gâteaux",
+              "texte": "Le pâtissier la torréfie pour des cakes, tartes et caramels aux noix."
             },
             {
-              "nom": "Cuisine",
-              "texte": "Éclats en salade, huile en assaisonnement, cerneaux avec un fromage."
+              "nom": "Cerneaux frais",
+              "texte": "Servis tels quels, ils accompagnent un fromage ou une salade d'automne."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Et chez vous, la noix ?",
-          "texte": "Pain, salade ou dessert : dites-nous votre façon préférée de la cuisiner.",
+          "titre": "Et vous, la noix, plutôt fraîche ou sèche ?",
+          "texte": "Retrouvez chaque jour un produit, un geste, un savoir-faire.",
           "bouton": "Suivre @isfrac_fr"
         }
       ],
-      "legende": "La noix de Grenoble, c'est le fruit des vallées alpines de l'Isère, de la Drôme et de la Savoie. En décembre, elle est au cœur des tables d'hiver.\n\nLa récolte a lieu à l'automne, de septembre à novembre. Une fois séchée, la noix se conserve et se trouve toute l'année. Elle bénéficie d'une AOC depuis 1938, devenue AOP au niveau européen. Ce signe de qualité encadre la zone de production, les variétés (Franquette, Mayette, Parisienne) et les méthodes de culture.\n\nEn cuisine, les artisans l'emploient sous bien des formes : dans la pâte d'un pain aux noix, en tarte ou en gâteau, en éclats croquants dans une salade, ou simplement avec un fromage.\n\nQuelle est votre façon préférée de la cuisiner ?\n\n#noixdegrenoble #produitdesaison #gastronomiefrancaise #AOP #cuisinedhiver #terroir"
+      "legende": "La noix de Grenoble est l'un des fruits emblématiques de l'automne français. Elle est cultivée dans les vallées alpines, autour de l'Isère, et protégée par une appellation d'origine : AOC depuis 1938, devenue AOP au niveau européen.\n\nTrois variétés sont autorisées : la Franquette, la Mayette et la Parisienne. La récolte a lieu à l'automne, en septembre et octobre. Les noix sont ensuite séchées pour se conserver et se déguster tout l'hiver.\n\nEn cuisine, les artisans en font un allié du quotidien : dans la mie d'un pain aux noix, dans une pâtisserie torréfiée, ou simplement en cerneaux avec un fromage.\n\nÀ cette saison, elle trouve naturellement sa place sur les tables de fin d'année.\n\n#noixdegrenoble #aop #produitdesaison #gastronomiefrancaise #terroir #automne"
     },
     "en": {
       "diapos": [
         {
           "type": "couverture",
           "etiquette": "The product",
-          "titre": "Grenoble walnuts",
-          "texte": "An Alpine walnut, harvested in autumn and enjoyed all winter long.",
+          "titre": "Grenoble Walnuts (AOP)",
+          "texte": "Harvested in autumn in the Alpine valleys, they enrich breads, cakes and cheese boards.",
           "photo": "photo.jpg",
-          "credit": "Photo: MReisen / Pixabay"
+          "credit": "Photo: artellliii72 / Pixabay"
         },
         {
           "type": "reperes",
-          "etiquette": "The fact sheet",
+          "etiquette": "At a glance",
           "elements": [
             {
               "nom": "Season",
-              "texte": "Harvested September to November, sold year-round"
+              "texte": "Harvest in September and October, then drying"
             },
             {
               "nom": "Origin",
-              "texte": "Isère, Drôme and Savoie, in the French Alps"
+              "texte": "Isère, Drôme and Savoie, around the Isère valley"
             },
             {
               "nom": "Quality label",
-              "texte": "AOP Noix de Grenoble (AOC since 1938)"
+              "texte": "AOP (AOC since 1938): Franquette, Mayette, Parisienne"
             }
           ]
         },
@@ -102,53 +102,53 @@
           "debut": 1,
           "elements": [
             {
-              "nom": "Bakery",
-              "texte": "Walnut bread is a classic partner for a cheese board."
+              "nom": "Walnut bread",
+              "texte": "Bakers fold them into the dough for a fragrant, crunchy crumb."
             },
             {
-              "nom": "Pastry",
-              "texte": "Tarts, cakes and caramels: walnuts bring a gentle crunch."
+              "nom": "Cakes",
+              "texte": "Pastry chefs toast them for cakes, tarts and walnut caramels."
             },
             {
-              "nom": "Kitchen",
-              "texte": "Pieces in a salad, oil in a dressing, kernels beside a cheese."
+              "nom": "Fresh kernels",
+              "texte": "Served as they are, with a cheese or an autumn salad."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "And at home, walnuts?",
-          "texte": "Bread, salad or dessert: tell us your favourite way to cook with them.",
+          "titre": "Fresh or dry: which walnut do you prefer?",
+          "texte": "Discover a product, a gesture or a craft every day.",
           "bouton": "Follow @isfrac_en"
         }
       ],
-      "legende": "The Grenoble walnut comes from the Alpine valleys of Isère, Drôme and Savoie. In December, it is a staple of winter tables.\n\nHarvest takes place in autumn, from September to November. Once dried, the walnut keeps well and is available all year. It has held an AOC since 1938, now recognised at European level as an AOP. This quality label defines the production area, the varieties (Franquette, Mayette, Parisienne) and the growing methods.\n\nIn the kitchen, artisans use it in many ways: folded into walnut bread dough, baked in a tart or cake, scattered as crunchy pieces over a salad, or simply served with cheese.\n\nHow do you like to cook with walnuts?\n\n#grenoblewalnuts #seasonalproduce #frenchgastronomy #AOP #wintercooking #terroir"
+      "legende": "Grenoble walnuts are among the emblematic fruits of the French autumn. They grow in the Alpine valleys around the Isère river and are protected by a designation of origin: AOC since 1938, now AOP at European level.\n\nThree varieties are permitted: Franquette, Mayette and Parisienne. The harvest takes place in September and October. The nuts are then dried so they keep and can be enjoyed throughout the winter.\n\nIn the kitchen, artisans use them in many ways: in the crumb of a walnut loaf, in toasted form in pastry, or simply as fresh kernels alongside a cheese.\n\nAt this time of year, they naturally find a place on festive tables.\n\n#grenoblewalnuts #aop #seasonalproduce #frenchfood #terroir #autumn"
     },
     "ar": {
       "diapos": [
         {
           "type": "couverture",
           "etiquette": "المنتج",
-          "titre": "جوز غرونوبل",
-          "texte": "جوز من جبال الألب، يُحصد في الخريف ويُؤكل طوال الشتاء.",
+          "titre": "جوز غرونوبل (AOP)",
+          "texte": "يُقطف في الخريف في الوديان الألبية، ويزيّن الخبز والحلويات وأطباق الجبن.",
           "photo": "photo.jpg",
-          "credit": "صورة: MReisen / Pixabay"
+          "credit": "صورة: artellliii72 / Pixabay"
         },
         {
           "type": "reperes",
-          "etiquette": "البطاقة",
+          "etiquette": "بطاقة المنتج",
           "elements": [
             {
               "nom": "الموسم",
-              "texte": "يُحصد من سبتمبر إلى نوفمبر ويُباع طوال السنة"
+              "texte": "القطاف في سبتمبر وأكتوبر ثم التجفيف"
             },
             {
               "nom": "المنشأ",
-              "texte": "إيزير ودروم وسافوا، في جبال الألب الفرنسية"
+              "texte": "إيزير ودروم وسافوا، حول وادي نهر إيزير"
             },
             {
               "nom": "علامة الجودة",
-              "texte": "AOP جوز غرونوبل (AOC منذ 1938)"
+              "texte": "AOP (منذ 1938 بصيغة AOC): فرانكيت، ماييت، باريزيان"
             }
           ]
         },
@@ -158,28 +158,28 @@
           "debut": 1,
           "elements": [
             {
-              "nom": "المخبز",
-              "texte": "خبز الجوز رفيق مألوف لطبق الأجبان."
+              "nom": "خبز الجوز",
+              "texte": "يضيفه الخبّاز إلى العجين فيمنح اللبّ نكهة ومقرمشات."
             },
             {
               "nom": "الحلويات",
-              "texte": "في الفطائر والكعك والكراميل، يمنح الجوز قرمشة لطيفة."
+              "texte": "يحمّصه الحلواني لصنع الكعك والتارت والكراميل."
             },
             {
-              "nom": "المطبخ",
-              "texte": "قطع في السلطة، وزيته في التتبيلة، وحبّاته مع الجبن."
+              "nom": "لبّ طازج",
+              "texte": "يُقدَّم كما هو مع الجبن أو في سلطة الخريف."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "وعندكم، كيف تستعملون الجوز؟",
-          "texte": "في الخبز أو السلطة أو الحلوى: شاركونا طريقتكم المفضلة.",
+          "titre": "الجوز الطازج أم المجفف: أيهما تفضّلون؟",
+          "texte": "اكتشفوا كل يوم منتجاً أو حركة أو حرفة.",
           "bouton": "تابعوا @isfrac_ar"
         }
       ],
-      "legende": "يأتي جوز غرونوبل من وديان جبال الألب في إيزير ودروم وسافوا. وفي ديسمبر يحضر على موائد الشتاء.\n\nيُحصد الجوز في الخريف، من سبتمبر إلى نوفمبر. وبعد تجفيفه يُحفظ جيداً ويتوفر طوال السنة. وهو حاصل على AOC منذ عام 1938، ثم على AOP على المستوى الأوروبي. وتحدد هذه العلامة منطقة الإنتاج والأصناف (فرانكيت وماييت وباريزيان) وطرق الزراعة.\n\nفي المطبخ، يستعمله الحرفيون بأشكال كثيرة: في عجينة خبز الجوز، وفي الفطائر والكعك، وقطعاً مقرمشة فوق السلطة، أو مع الجبن ببساطة.\n\nكيف تحبون أن تطبخوا بالجوز؟\n\n#gastronomiefrancaise #noixdegrenoble #AOP #produitdesaison #cuisinedhiver #terroir"
+      "legende": "يُعدّ جوز غرونوبل من أبرز ثمار الخريف الفرنسي. يُزرع في الوديان الألبية حول نهر إيزير، ويحميه تصنيف المنشأ: AOC منذ عام 1938، ثم AOP على المستوى الأوروبي.\n\nيُسمح بثلاثة أصناف: فرانكيت وماييت وباريزيان. ويجري القطاف في سبتمبر وأكتوبر، ثم يُجفَّف الجوز ليُحفظ ويُؤكل طوال الشتاء.\n\nفي المطبخ، يستعمله الحرفيون بطرق عدة: في لبّ خبز الجوز، أو محمّصاً في الحلويات، أو لبّاً طازجاً بجانب قطعة جبن.\n\nوفي هذا الوقت من السنة، يجد مكانه طبيعياً على موائد نهاية العام.\n\n#جوز_غرونوبل #منتج_الموسم #المطبخ_الفرنسي #AOP #الخريف"
     }
   },
-  "source_photo": "https://pixabay.com/photos/mulled-wine-christmas-drink-6783665/"
+  "source_photo": "https://pixabay.com/photos/grinder-nuts-coffee-grind-shell-5944913/"
 }
