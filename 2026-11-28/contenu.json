@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-28",
+  "rubrique": "saison",
+  "sujet": "De saison : les mannele et douceurs de la Saint-Nicolas (6 décembre, Est de la France)",
+  "requete_photo": "baker shaping brioche dough figure",
+  "requete_photo_secours": "gingerbread cookies baking hands",
+  "mots_cles_photo": [
+    "brioche",
+    "gingerbread",
+    "dough",
+    "baking",
+    "winter"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "De saison",
+          "titre": "Les mannele de la Saint-Nicolas",
+          "texte": "Chaque début décembre, les fours de l'Est façonnent de petits bonshommes à partager.",
+          "photo": "photo.jpg",
+          "credit": "Photo : hiendh / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "Le chiffre",
+          "chiffre": "6",
+          "titre": "décembre, jour de la Saint-Nicolas",
+          "texte": "Chaque 6 décembre, on fête saint Nicolas, surtout dans l'Est et le Nord de la France, avec brioches, biscuits et pains d'épices."
+        },
+        {
+          "type": "liste",
+          "etiquette": "À table",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Mannele",
+              "texte": "Petite brioche en forme de bonhomme, souvent partagée en Alsace avec un chocolat chaud."
+            },
+            {
+              "nom": "Pain d'épices",
+              "texte": "Pâte au miel et aux épices, façonnée à la main ou au moule en figure de saint Nicolas."
+            },
+            {
+              "nom": "Spéculoos",
+              "texte": "Biscuit épicé et croustillant, reconnaissable aux motifs imprimés par le moule."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Et chez vous ?",
+          "texte": "Quelle gourmandise vous rappelle la Saint-Nicolas ? Dites-le-nous.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le 6 décembre, on fête saint Nicolas, et l'Est de la France sort ses moules et ses rouleaux. Brioches, biscuits et pains d'épices prennent alors la forme d'un petit personnage à offrir aux enfants.\n\nEn Alsace, le mannele, une brioche moelleuse en forme de bonhomme, se partage souvent avec un chocolat chaud. Le pain d'épices se prépare avec du miel et des épices, puis se façonne à la main ou au moule. Le spéculoos, biscuit épicé et croustillant, se reconnaît à ses motifs imprimés.\n\nTrois recettes, un même rendez-vous : la fin de l'automne a ses gestes, et ils se transmettent à table.\n\nQuelle douceur vous rappelle la Saint-Nicolas ?\n\n#SaintNicolas #Mannele #PainDepices #Speculoos #GastronomieFrancaise #DeSaison"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "In Season",
+          "titre": "Saint Nicholas Mannele",
+          "texte": "Every early December, bakers in eastern France shape little figures made for sharing.",
+          "photo": "photo.jpg",
+          "credit": "Photo: hiendh / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "The Number",
+          "chiffre": "6",
+          "titre": "December, Saint Nicholas Day",
+          "texte": "Every 6 December, saint Nicholas is celebrated, above all in eastern and northern France, with brioches, biscuits and gingerbread."
+        },
+        {
+          "type": "liste",
+          "etiquette": "On the Table",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Mannele",
+              "texte": "A small brioche shaped like a little man, often shared in Alsace with hot chocolate."
+            },
+            {
+              "nom": "Pain d'épices",
+              "texte": "Honey-and-spice dough, shaped by hand or in a mould into a Saint Nicholas figure."
+            },
+            {
+              "nom": "Speculoos",
+              "texte": "A crisp spiced biscuit, recognisable by the patterns pressed in by its mould."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "What about you?",
+          "texte": "Which sweet treat takes you back to Saint Nicholas Day? Tell us.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "On 6 December, France celebrates saint Nicholas, and the east of the country brings out its moulds and rolling pins. Brioches, biscuits and gingerbread take the shape of a little figure, made to give to children.\n\nIn Alsace, the mannele is a soft brioche shaped like a small man, often shared with hot chocolate. Pain d'épices is made with honey and spices, then shaped by hand or in a mould. Speculoos, a crisp spiced biscuit, is recognisable by its pressed patterns.\n\nThree recipes, one shared occasion: the end of autumn has its own gestures, and they are passed on at the table.\n\nWhich sweet treat reminds you of Saint Nicholas Day?\n\n#SaintNicolas #Mannele #PainDepices #Speculoos #FrenchFood #InSeason"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "في موسمه",
+          "titre": "مانيلي عيد القديس نيكولا",
+          "texte": "مع بداية ديسمبر، تصنع أفران شرق فرنسا رجالاً صغاراً من العجين ليتقاسمهم الجميع.",
+          "photo": "photo.jpg",
+          "credit": "صورة: hiendh / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "الرقم",
+          "chiffre": "6",
+          "titre": "ديسمبر، يوم القديس نيكولا",
+          "texte": "في 6 ديسمبر من كل عام يُحتفى بالقديس نيكولا، خاصة في شرق فرنسا وشمالها، بالبريوش والبسكويت وخبز التوابل."
+        },
+        {
+          "type": "liste",
+          "etiquette": "على المائدة",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "مانيلي",
+              "texte": "بريوش صغير على شكل رجل، يُقدَّم في الألزاس غالباً مع الشوكولاتة الساخنة."
+            },
+            {
+              "nom": "خبز التوابل",
+              "texte": "عجين بالعسل والتوابل، يُشكَّل باليد أو بالقالب على هيئة القديس نيكولا."
+            },
+            {
+              "nom": "سبيكولوس",
+              "texte": "بسكويت مقرمش بالتوابل، تميّزه الزخارف التي ينقشها القالب."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "وأنتم؟",
+          "texte": "أي حلوى تذكّركم بعيد القديس نيكولا؟ شاركونا ذكرياتكم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "في 6 ديسمبر تحتفل فرنسا بالقديس نيكولا، وتُخرج أفران الشرق قوالبها وأعواد العجن. يتحول البريوش والبسكويت وخبز التوابل إلى شخصيات صغيرة تُهدى للأطفال.\n\nفي الألزاس، المانيلي بريوش طري على شكل رجل صغير، ويُقدَّم غالباً مع الشوكولاتة الساخنة. أما خبز التوابل فيُحضَّر بالعسل والتوابل ثم يُشكَّل باليد أو بالقالب. والسبيكولوس بسكويت مقرمش بالتوابل، تعرفه من زخارفه المنقوشة.\n\nثلاث وصفات لموعد واحد: لنهاية الخريف حركاتها الخاصة، وهي تنتقل من يد إلى يد حول المائدة.\n\nأي حلوى تذكّركم بعيد القديس نيكولا؟\n\n#سان_نيكولا #مانيلي #خبز_التوابل #سبيكولوس #المطبخ_الفرنسي #موسمي"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/chef-flour-dough-baking-5813413/"
+}
