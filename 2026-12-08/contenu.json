@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-08",
+  "rubrique": "geste",
+  "sujet": "Le geste : le tourage de la pâte feuilletée, à un mois de la galette des rois",
+  "requete_photo": "hands rolling puff pastry dough",
+  "requete_photo_secours": "baker working pastry dough",
+  "mots_cles_photo": [
+    "pâte feuilletée",
+    "beurre",
+    "rouleau à pâtisserie",
+    "pâtissier",
+    "farine",
+    "galette des rois"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le geste",
+          "titre": "Le tourage de la pâte feuilletée",
+          "texte": "Du beurre et une pâte, pliés avec méthode pour former des dizaines de couches.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Les bases",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "La détrempe",
+              "texte": "Un mélange de farine, d'eau et de sel, que l'on laisse reposer avant de commencer."
+            },
+            {
+              "nom": "Le beurre",
+              "texte": "Il doit avoir la même souplesse que la pâte pour s'étirer sans se briser."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Les gestes",
+          "debut": 3,
+          "elements": [
+            {
+              "nom": "Le tour simple",
+              "texte": "On allonge la pâte au rouleau, puis on la replie en trois, comme une lettre."
+            },
+            {
+              "nom": "Le repos",
+              "texte": "Un passage au froid entre deux tours garde le beurre ferme et la pâte détendue."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Une galette en préparation ?",
+          "texte": "Rendez-vous bientôt pour parler de l'Épiphanie.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le feuilletage repose sur un seul geste, répété avec patience : le tourage. On enferme une plaque de beurre dans une pâte, puis on allonge et on replie l'ensemble, encore et encore.\n\nÀ chaque tour simple, le nombre de couches est multiplié par trois. Pour qu'elles restent bien distinctes, deux conditions comptent : un beurre aussi souple que la pâte, et un temps de repos au froid entre les tours.\n\nÀ un mois de l'Épiphanie, c'est ce geste qui donne à la galette des rois son feuilletage croustillant et léger.\n\nEt vous, quel souvenir gardez-vous de la galette en famille ?\n\n#gastronomiefrancaise #isfrac #patisserie #pateFeuilletee #galettedesrois #gestedechef"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The technique",
+          "titre": "Laminating puff pastry",
+          "texte": "Butter and dough, folded with method to build dozens of thin layers.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "The basics",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "The dough",
+              "texte": "Flour, water and salt are mixed, then left to rest before the folding begins."
+            },
+            {
+              "nom": "The butter",
+              "texte": "It must be as pliable as the dough so it stretches without breaking."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "The moves",
+          "debut": 3,
+          "elements": [
+            {
+              "nom": "The simple fold",
+              "texte": "The dough is rolled out, then folded in three, like a letter."
+            },
+            {
+              "nom": "The rest",
+              "texte": "A spell in the cold between folds keeps the butter firm and the dough relaxed."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "A galette on the way?",
+          "texte": "Soon: a look at Epiphany and its traditional cake.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Puff pastry rests on one gesture, repeated with patience: lamination. A block of butter is sealed inside a dough, then rolled out and folded again and again.\n\nWith every simple fold, the number of layers is multiplied by three. To keep those layers distinct, two things matter: butter as pliable as the dough, and time in the cold between folds.\n\nWith Epiphany a month away, this is the technique that gives the French galette des rois its crisp, light layers.\n\nWhat do you remember about sharing a galette?\n\n#frenchcuisine #isfrac #pastry #puffpastry #galettedesrois #culinarycraft"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الحركة",
+          "titre": "طيّ العجين المورّق",
+          "texte": "زبدة وعجينة تُطويان بدقة لتتشكّل عشرات الطبقات الرقيقة.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "الأساسيات",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "العجينة",
+              "texte": "دقيق وماء وملح يُخلطان ثم تُترك العجينة لترتاح قبل بدء الطيّ."
+            },
+            {
+              "nom": "الزبدة",
+              "texte": "يجب أن تكون ليّنة مثل العجينة لتتمدّد دون أن تنكسر."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "الحركات",
+          "debut": 3,
+          "elements": [
+            {
+              "nom": "الطيّة البسيطة",
+              "texte": "تُفرد العجينة بالشوبك ثم تُطوى إلى ثلاثة أجزاء، مثل رسالة."
+            },
+            {
+              "nom": "الراحة",
+              "texte": "تبقى العجينة في البرودة بين كل طيّتين ليظل الزبد متماسكًا والعجين مرنًا."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "هل تحضّرون كعكة الملوك؟",
+          "texte": "موعدنا قريبًا مع عيد الغطاس وكعكته التقليدية.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "يقوم العجين المورّق على حركة واحدة تُكرَّر بصبر: الطيّ المتتالي. توضع قطعة زبدة داخل العجينة، ثم تُفرد ويُعاد طيّها مرة بعد أخرى.\n\nمع كل طيّة بسيطة يتضاعف عدد الطبقات ثلاث مرات. ولكي تبقى الطبقات منفصلة، يلزم شرطان: زبدة بليونة العجينة نفسها، وراحة في البرودة بين الطيّات.\n\nوقبل شهر من عيد الغطاس، هذه هي الحركة التي تمنح كعكة الملوك الفرنسية طبقاتها الهشّة والخفيفة.\n\nما الذكرى التي تحملونها عن كعكة تقاسمتموها مع العائلة؟\n\n#المطبخ_الفرنسي #isfrac #حلويات #عجين_مورق #كعكة_الملوك #حرفة"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/cookies-food-snack-breakfast-baked-5711139/"
+}
