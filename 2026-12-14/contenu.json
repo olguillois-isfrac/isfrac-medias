@@ -1,212 +1,155 @@
 {
   "date": "2026-12-14",
-  "rubrique": "portrait",
-  "sujet": "Le portrait : pâtissier, la précision qui régale (métier, saison de la bûche de Noël)",
-  "requete_photo": "pastry chef piping cream",
-  "requete_photo_secours": "hands decorating cake",
+  "rubrique": "mot",
+  "sujet": "Le mot : l'abaisse, la pâte étalée au rouleau",
+  "requete_photo": "rolling pin dough hands",
+  "requete_photo_secours": "baker rolling out pastry",
   "mots_cles_photo": [
-    "pâtissier",
-    "bûche",
-    "crème",
-    "atelier",
-    "Noël"
+    "rouleau",
+    "pâte",
+    "farine",
+    "mains",
+    "pâtisserie"
   ],
   "comptes": {
     "fr": {
       "diapos": [
         {
           "type": "couverture",
-          "etiquette": "Le portrait",
-          "titre": "Pâtissier : la précision qui régale",
-          "texte": "En décembre, son atelier tourne autour de la bûche et des desserts de fête.",
+          "etiquette": "Le mot",
+          "titre": "Abaisse",
+          "texte": "La pâte prête à devenir tarte, tourte ou galette.",
           "photo": "photo.jpg",
-          "credit": "Photo : ivyeirlys / Pixabay"
+          "credit": "Photo : ValeriaLu / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "Définition",
+          "mot": "abaisse",
+          "nature": "nom féminin · pâtisserie",
+          "texte": "Pâte étalée au rouleau jusqu'à l'épaisseur voulue, destinée à foncer un moule ou à couvrir une préparation.",
+          "exemple": "Étalez l'abaisse sur 3 millimètres avant de foncer le cercle à tarte."
         },
         {
           "type": "liste",
-          "etiquette": "Ce que demande le métier",
+          "etiquette": "À retenir",
           "debut": 1,
           "elements": [
             {
-              "nom": "Précision",
-              "texte": "Les grammes et les degrés comptent autant que la main."
+              "nom": "Origine",
+              "texte": "Tiré du verbe abaisser : on réduit l'épaisseur de la pâte au rouleau."
             },
             {
-              "nom": "Patience",
-              "texte": "Pâtes, crèmes et biscuits ont besoin de leur temps de repos."
+              "nom": "Usage",
+              "texte": "Elle garnit un moule, ou recouvre une tourte ou une galette."
             },
             {
-              "nom": "Régularité",
-              "texte": "Même gâteau, même résultat, jour après jour."
-            },
-            {
-              "nom": "Sens du détail",
-              "texte": "Un nappage lisse, un décor net, une coupe franche."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "La bûche en quatre gestes",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "Biscuit",
-              "texte": "Une pâte légère, cuite en fine plaque."
-            },
-            {
-              "nom": "Garniture",
-              "texte": "Crème au beurre, ganache ou crème légère, étalée avec régularité."
-            },
-            {
-              "nom": "Roulage",
-              "texte": "Le biscuit se roule serré, sans se fendre."
-            },
-            {
-              "nom": "Décor",
-              "texte": "Écorce de crème, givre de sucre glace : le dressage fait la bûche."
+              "nom": "À distinguer",
+              "texte": "Ne se confond pas avec le fond de tarte, qui est l'abaisse déjà posée dans le moule."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Quel dessert fait votre Noël ?",
-          "texte": "Racontez-le en commentaire, nous présenterons bientôt un autre métier.",
+          "titre": "Un mot à glisser en cuisine ?",
+          "texte": "Retrouvez chaque jour un mot, un geste ou un produit.",
           "bouton": "Suivre @isfrac_fr"
         }
       ],
-      "legende": "Derrière chaque bûche de Noël, il y a un pâtissier qui a pesé, cuit, refroidi, garni et décoré avec la même attention. Ce portrait est celui d'un métier plus que d'une personne : celui de l'exactitude au service du plaisir.\n\nEn décembre, l'atelier change de rythme. Le biscuit roulé, la crème au beurre ou la ganache, le décor de sucre : chaque étape demande de la précision et un temps de repos que rien ne remplace.\n\nPrécision, patience, régularité et sens du détail : ces qualités se voient dans la finition d'un gâteau autant qu'elles se goûtent.\n\nQuel dessert fait votre Noël ? Racontez-le en commentaire.\n\n#Patisserie #BucheDeNoel #GastronomieFrancaise #SavoirFaire #Noel #ISFRAC"
+      "legende": "Abaisse : un mot simple pour un geste fondamental de la pâtisserie.\n\nC'est la pâte étalée au rouleau jusqu'à l'épaisseur voulue. Selon la recette, elle sert à foncer un moule à tarte, à recouvrir une tourte ou à former le dessus d'une galette.\n\nLe terme vient du verbe abaisser : on réduit la hauteur de la pâte en la travaillant. Pour obtenir une abaisse régulière, on farine légèrement le plan de travail et on tourne la pâte d'un quart de tour entre deux passages de rouleau.\n\n#abaisse #patisserie #motdujour #gastronomiefrancaise #savoirfaire #tarte"
     },
     "en": {
       "diapos": [
         {
           "type": "couverture",
-          "etiquette": "Portrait",
-          "titre": "The pastry chef: precision you can taste",
-          "texte": "In December, the workshop revolves around the Christmas log and festive desserts.",
+          "etiquette": "The word",
+          "titre": "Abaisse",
+          "texte": "The rolled-out dough that becomes a tart, a pie or a galette.",
           "photo": "photo.jpg",
-          "credit": "Photo: ivyeirlys / Pixabay"
+          "credit": "Photo: ValeriaLu / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "Definition",
+          "mot": "abaisse",
+          "nature": "feminine noun · pastry",
+          "texte": "Dough rolled out to the thickness required, used to line a mould or to cover a filling.",
+          "exemple": "Roll the abaisse to 3 millimetres before lining the tart ring."
         },
         {
           "type": "liste",
-          "etiquette": "What the craft demands",
+          "etiquette": "Good to know",
           "debut": 1,
           "elements": [
             {
-              "nom": "Precision",
-              "texte": "Grams and degrees matter as much as a steady hand."
+              "nom": "Origin",
+              "texte": "From the French verb abaisser, to lower: the dough is thinned with a rolling pin."
             },
             {
-              "nom": "Patience",
-              "texte": "Doughs, creams and sponges all need time to rest."
+              "nom": "Use",
+              "texte": "It lines a tin, or covers a pie or a galette."
             },
             {
-              "nom": "Consistency",
-              "texte": "The same cake, the same result, day after day."
-            },
-            {
-              "nom": "Eye for detail",
-              "texte": "A smooth glaze, a clean finish, a sharp cut."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "The Christmas log in four steps",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "Sponge",
-              "texte": "A light batter baked in a thin sheet."
-            },
-            {
-              "nom": "Filling",
-              "texte": "Buttercream, ganache or light cream, spread evenly."
-            },
-            {
-              "nom": "Rolling",
-              "texte": "The sponge is rolled tightly, without cracking."
-            },
-            {
-              "nom": "Decoration",
-              "texte": "A bark of cream, a dusting of icing sugar: the finish makes the log."
+              "nom": "Not to be mixed up",
+              "texte": "Not the same as the tart base, which is an abaisse already set in the mould."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Which dessert makes your Christmas?",
-          "texte": "Tell us in the comments. Another craft is coming soon.",
+          "titre": "A word for your kitchen?",
+          "texte": "Every day, a word, a technique or a product from French cuisine.",
           "bouton": "Follow @isfrac_en"
         }
       ],
-      "legende": "Behind every Christmas log, there is a pastry chef who weighed, baked, cooled, filled and decorated with the same care. This portrait is of a craft rather than one person: precision in the service of pleasure.\n\nDecember changes the rhythm of the workshop. A rolled sponge, buttercream or ganache, a dusting of icing sugar: each step calls for accuracy and for resting time that nothing can replace.\n\nPrecision, patience, consistency and an eye for detail show in the finish of a cake as much as they can be tasted.\n\nWhich dessert makes your Christmas? Tell us in the comments.\n\n#Patisserie #YuleLog #FrenchCuisine #Craftsmanship #Christmas #ISFRAC"
+      "legende": "Abaisse: a simple French word for a basic pastry gesture.\n\nIt describes dough rolled out to the thickness the recipe asks for. Depending on the dish, it lines a tart tin, covers a pie or forms the top of a galette.\n\nThe word comes from the verb abaisser, meaning to lower: the height of the dough is reduced as it is worked. For an even abaisse, lightly flour the work surface and give the dough a quarter turn between two passes of the rolling pin.\n\n#abaisse #pastry #frenchcooking #frenchgastronomy #craftsmanship #tart"
     },
     "ar": {
       "diapos": [
         {
           "type": "couverture",
-          "etiquette": "بورتريه",
-          "titre": "الحلواني: دقّة تُتذوَّق",
-          "texte": "في ديسمبر، تدور الورشة حول جذع الميلاد وحلويات الأعياد.",
+          "etiquette": "الكلمة",
+          "titre": "Abaisse",
+          "texte": "العجينة المفرودة التي تصبح تارتًا أو فطيرة أو غالِت.",
           "photo": "photo.jpg",
-          "credit": "صورة: ivyeirlys / Pixabay"
+          "credit": "صورة: ValeriaLu / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "التعريف",
+          "mot": "abaisse",
+          "nature": "اسم مؤنث · حلويات",
+          "texte": "عجينة تُفرد بالشوبك حتى السماكة المطلوبة، لتبطين قالب أو لتغطية حشوة.",
+          "exemple": "نفرد الـ abaisse بسماكة 3 ملم قبل تبطين حلقة التارت."
         },
         {
           "type": "liste",
-          "etiquette": "ما تتطلبه الحرفة",
+          "etiquette": "للتذكّر",
           "debut": 1,
           "elements": [
             {
-              "nom": "الدقة",
-              "texte": "الغرامات والدرجات تهمّ بقدر ما تهمّ اليد."
+              "nom": "الأصل",
+              "texte": "مأخوذة من الفعل الفرنسي abaisser أي «خفض»: تُخفَّف سماكة العجينة بالشوبك."
             },
             {
-              "nom": "الصبر",
-              "texte": "العجين والكريمة والبسكويت تحتاج إلى وقت للراحة."
+              "nom": "الاستعمال",
+              "texte": "تبطّن القالب أو تغطّي الفطيرة أو الغالِت."
             },
             {
-              "nom": "الانتظام",
-              "texte": "الحلوى نفسها والنتيجة نفسها يومًا بعد يوم."
-            },
-            {
-              "nom": "عين للتفاصيل",
-              "texte": "طبقة ناعمة، وزينة نظيفة، وقطعة واضحة."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "جذع الميلاد في أربع حركات",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "البسكويت",
-              "texte": "عجينة خفيفة تُخبز في طبقة رقيقة."
-            },
-            {
-              "nom": "الحشوة",
-              "texte": "كريمة الزبدة أو الغاناش أو كريمة خفيفة، تُفرد بانتظام."
-            },
-            {
-              "nom": "اللفّ",
-              "texte": "يُلفّ البسكويت بإحكام دون أن يتشقق."
-            },
-            {
-              "nom": "الزينة",
-              "texte": "قشرة من الكريمة وسكر ناعم: التقديم هو ما يصنع الجذع."
+              "nom": "لا تلتبس",
+              "texte": "ليست قاعدة التارت، فهذه هي الـ abaisse بعد أن وُضعت في القالب."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "أي حلوى تصنع عيدكم؟",
-          "texte": "شاركونا في التعليقات، وسنقدّم قريبًا حرفة أخرى.",
-          "bouton": "تابعونا @isfrac_ar"
+          "titre": "كلمة جديدة لمطبخك؟",
+          "texte": "كل يوم كلمة أو حركة أو منتج من المطبخ الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
         }
       ],
-      "legende": "خلف كل جذع ميلاد (بوش دي نويل) حلواني وزن وخبز وبرّد وحشا وزيّن بالعناية نفسها. هذه البطاقة ليست عن شخص بعينه، بل عن حرفة كاملة: الدقة في خدمة المتعة.\n\nفي ديسمبر يتغيّر إيقاع الورشة. بسكويت يُلفّ، وكريمة زبدة أو غاناش، وطبقة خفيفة من السكر الناعم: كل مرحلة تتطلب دقة ووقتًا للراحة لا بديل عنه.\n\nالدقة والصبر والانتظام وعين ترى التفاصيل: صفات تظهر في إتقان الحلوى بقدر ما تُتذوَّق.\n\nأي حلوى تصنع عيد الميلاد عندكم؟ شاركونا في التعليقات.\n\n#حلويات #بوش_دي_نويل #المطبخ_الفرنسي #حرفة #عيد_الميلاد #ISFRAC"
+      "legende": "Abaisse: كلمة فرنسية بسيطة لحركة أساسية في صناعة الحلويات.\n\nهي العجينة التي تُفرد بالشوبك حتى تبلغ السماكة التي تطلبها الوصفة. وبحسب الطبق، تُستعمل لتبطين قالب التارت أو لتغطية فطيرة أو لتشكيل وجه الغالِت.\n\nتأتي الكلمة من الفعل abaisser الذي يعني «خفض»، فسماكة العجينة تنقص أثناء العمل عليها. ولكي تكون الـ abaisse متساوية، يُرشّ سطح العمل بقليل من الدقيق وتُدار العجينة ربع دورة بين كل مرور للشوبك وآخر.\n\n#abaisse #حلويات #المطبخ_الفرنسي #فن_الطهي #حرفة #تارت"
     }
   },
-  "source_photo": "https://pixabay.com/photos/shanghai-cupcakes-sieve-sugar-5978060/"
+  "source_photo": "https://pixabay.com/photos/cookies-bake-christmas-cookies-4697588/"
 }
