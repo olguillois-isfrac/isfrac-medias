@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-04",
+  "rubrique": "quiz",
+  "sujet": "Le quiz : le pain de tradition française, ce que le boulanger s'interdit",
+  "requete_photo": "baker scoring bread dough",
+  "requete_photo_secours": "artisan bread bakery",
+  "mots_cles_photo": [
+    "boulanger",
+    "pain",
+    "pâte",
+    "baguette",
+    "boulangerie"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le quiz",
+          "titre": "Le pain de tradition française",
+          "texte": "Trois réponses, une seule est juste : à vous de jouer.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "La question",
+          "titre": "Quelle pratique est interdite pour un « pain de tradition française » ?",
+          "reponses": [
+            "L'usage du levain",
+            "La congélation de la pâte",
+            "Le pétrissage mécanique"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "La réponse",
+          "numero": 2,
+          "titre": "La congélation de la pâte",
+          "texte": "Le décret de 1993 interdit la congélation à tout stade de la fabrication, ainsi que les additifs. Le levain et le pétrissage mécanique, eux, sont permis."
+        },
+        {
+          "type": "fin",
+          "titre": "Et vous, lisez-vous l'étiquette ?",
+          "texte": "Rendez-vous bientôt pour un nouveau quiz sur un métier de bouche.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Quiz du jour : le pain de tradition française.\n\nSur le comptoir d'une boulangerie, cette mention n'est pas un simple argument. Elle est encadrée par un décret de 1993, qui précise ce que le boulanger peut faire, et ce qu'il s'interdit.\n\nÀ vous de chercher : parmi les trois propositions, une seule correspond à cette règle. La réponse, avec son explication, vous attend sur la troisième diapositive.\n\nEt vous, regardez-vous cette mention quand vous choisissez votre baguette ?\n\n#boulangerie #paintradition #metiersdebouche #artisanat #gastronomiefrancaise #quiz"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The quiz",
+          "titre": "The French “pain de tradition”",
+          "texte": "Three answers, only one is right. Ready to play?",
+          "photo": "photo.jpg",
+          "credit": "Photo: Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "The question",
+          "titre": "Which practice is banned for a “pain de tradition française”?",
+          "reponses": [
+            "Using sourdough starter",
+            "Freezing the dough",
+            "Kneading with a machine"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "The answer",
+          "numero": 2,
+          "titre": "Freezing the dough",
+          "texte": "A 1993 decree bans freezing at any stage of production, as well as additives. Sourdough and machine kneading are both allowed."
+        },
+        {
+          "type": "fin",
+          "titre": "Do you check the label?",
+          "texte": "Come back soon for another quiz on a French food craft.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Today's quiz: the French pain de tradition.\n\nOn a bakery counter, this name is more than a sales pitch. A 1993 French decree sets out what the baker may do, and what the baker must avoid.\n\nYour turn: of the three options, only one matches that rule. The answer and its explanation are waiting on the third slide.\n\nNext time you pick a baguette, do you look for this label?\n\n#bakery #frenchbread #baguette #artisan #frenchfood #quiz"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الاختبار",
+          "titre": "الخبز التقليدي الفرنسي",
+          "texte": "ثلاثة أجوبة وواحد فقط صحيح، فهل تجيب؟",
+          "photo": "photo.jpg",
+          "credit": "صورة: Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "السؤال",
+          "titre": "ما الممارسة الممنوعة في «الخبز التقليدي الفرنسي»؟",
+          "reponses": [
+            "استخدام الخميرة الطبيعية",
+            "تجميد العجين",
+            "العجن بالآلة"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "الجواب",
+          "numero": 2,
+          "titre": "تجميد العجين",
+          "texte": "يمنع مرسوم عام 1993 تجميد العجين في أي مرحلة من مراحل التصنيع، كما يمنع المضافات. أما الخميرة الطبيعية والعجن بالآلة فمسموحان."
+        },
+        {
+          "type": "fin",
+          "titre": "هل تقرأ الملصق عند شراء الخبز؟",
+          "texte": "تابعونا قريبًا لاختبار جديد عن حرفة من حرف المائدة الفرنسية.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "اختبار اليوم: الخبز التقليدي الفرنسي.\n\nعلى طاولة المخبز، هذه التسمية ليست مجرد عبارة تسويقية. فهي منظّمة بمرسوم فرنسي صدر عام 1993، يحدد ما يحق للخبّاز فعله وما يمتنع عنه.\n\nجاء دوركم: من بين الاقتراحات الثلاثة، واحد فقط يوافق هذه القاعدة. تجدون الجواب مع شرحه في الشريحة الثالثة.\n\nوأنتم، هل تنتبهون إلى هذه التسمية حين تختارون رغيف الباغيت؟\n\n#مخبز #خبز #حرفة #المطبخ_الفرنسي #اختبار #باغيت"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/dough-pizza-food-delicious-cheese-5349412/"
+}
