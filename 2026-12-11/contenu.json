@@ -1,15 +1,15 @@
 {
   "date": "2026-12-11",
   "rubrique": "quiz",
-  "sujet": "Le quiz : que fait un affineur de fromages ?",
-  "requete_photo": "cheese cellar hands rind",
-  "requete_photo_secours": "cheese maturing in cellar",
+  "sujet": "Le quiz : le métier d'affineur de fromages",
+  "requete_photo": "cheese cellar aging hands",
+  "requete_photo_secours": "cheese wheels on wooden shelves",
   "mots_cles_photo": [
-    "fromage",
-    "cave",
-    "affinage",
-    "croûte",
-    "mains"
+    "cheese",
+    "cellar",
+    "aging",
+    "hands",
+    "shelves"
   ],
   "comptes": {
     "fr": {
@@ -17,183 +17,108 @@
         {
           "type": "couverture",
           "etiquette": "Le quiz",
-          "titre": "Que fait un affineur ?",
-          "texte": "Trois réponses possibles, une seule est la bonne.",
+          "titre": "Le métier d'affineur",
+          "texte": "Trois réponses, une seule est juste : à vous de jouer.",
           "photo": "photo.jpg",
           "credit": "Photo : carole_view / Pixabay"
         },
         {
-          "type": "liste",
+          "type": "question",
           "etiquette": "La question",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "Réponse A",
-              "texte": "Il transforme le lait en caillé, à la fromagerie."
-            },
-            {
-              "nom": "Réponse B",
-              "texte": "Il conduit les fromages à maturité, en cave."
-            },
-            {
-              "nom": "Réponse C",
-              "texte": "Il prépare et expédie les commandes des fromageries."
-            }
+          "titre": "Quel est le rôle d'un affineur de fromages ?",
+          "reponses": [
+            "Il produit le lait des fromages",
+            "Il conduit la maturation des fromages",
+            "Il moule et sale le caillé"
           ]
         },
         {
-          "type": "liste",
-          "etiquette": "La réponse : B",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "Humidité",
-              "texte": "Il règle l'hygrométrie de la cave selon chaque fromage."
-            },
-            {
-              "nom": "Température",
-              "texte": "Elle reste fraîche et stable pour une maturation régulière."
-            },
-            {
-              "nom": "Soins",
-              "texte": "Il retourne, brosse ou lave les croûtes selon les pièces."
-            },
-            {
-              "nom": "Dégustation",
-              "texte": "Il goûte et décide du moment où le fromage est prêt."
-            }
-          ]
+          "type": "reponse",
+          "etiquette": "La réponse",
+          "numero": 2,
+          "titre": "Il conduit la maturation des fromages",
+          "texte": "L'affineur reçoit des fromages jeunes et les mène à maturité en cave : température, humidité, retournements, brossages ou lavages. Il juge ensuite du moment où ils sont à point."
         },
         {
           "type": "fin",
-          "titre": "Votre fromage des fêtes ?",
-          "texte": "Dites-nous en commentaire celui que vous placeriez sur votre plateau.",
+          "titre": "Et vous, qu'auriez-vous répondu ?",
+          "texte": "Retrouvez chaque jour la gastronomie française sur ISFRAC.",
           "bouton": "Suivre @isfrac_fr"
         }
       ],
-      "legende": "Le quiz du jour : que fait un affineur ? Il fabrique le fromage, il le fait mûrir en cave, ou il prépare les commandes des fromageries ? La bonne réponse est la B.\n\nL'affineur reçoit des fromages jeunes et les accompagne jusqu'au bon moment de dégustation. Il surveille l'humidité et la température de sa cave, retourne les pièces, brosse ou lave les croûtes, puis goûte pour juger de leur maturité.\n\nÀ l'approche des fêtes, son travail donne au plateau tout son caractère : un fromage bien affiné se reconnaît à sa texture et à son parfum.\n\nEt vous, quel fromage ne manquera pas sur votre table en décembre ?\n\n#fromage #affineur #metiersdebouche #gastronomiefrancaise #quiz #fetes"
+      "legende": "Quiz du jour : le métier d'affineur de fromages. Une question, trois réponses, une seule est la bonne.\n\nCe métier discret se pratique en cave, au contact des croûtes, des pâtes et des parfums. Il demande du temps, de l'observation et un geste sûr, bien avant que le fromage n'arrive sur la table.\n\nDonnez votre réponse en commentaire, puis faites défiler pour découvrir l'explication.\n\n#fromage #affineur #metiersdebouche #gastronomiefrancaise #quiz #savoirfaire"
     },
     "en": {
       "diapos": [
         {
           "type": "couverture",
           "etiquette": "The quiz",
-          "titre": "What does an affineur do?",
-          "texte": "Three possible answers, only one is right.",
+          "titre": "The craft of the affineur",
+          "texte": "Three answers, only one is right: ready to play?",
           "photo": "photo.jpg",
           "credit": "Photo: carole_view / Pixabay"
         },
         {
-          "type": "liste",
+          "type": "question",
           "etiquette": "The question",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "Answer A",
-              "texte": "Turns milk into curd at the dairy."
-            },
-            {
-              "nom": "Answer B",
-              "texte": "Brings cheeses to full maturity in a cellar."
-            },
-            {
-              "nom": "Answer C",
-              "texte": "Packs and ships orders for cheesemakers."
-            }
+          "titre": "What does a cheese affineur do?",
+          "reponses": [
+            "Produces the milk for the cheeses",
+            "Guides the cheeses to maturity",
+            "Moulds and salts the curd"
           ]
         },
         {
-          "type": "liste",
-          "etiquette": "The answer: B",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "Humidity",
-              "texte": "The cellar's moisture is adjusted to suit each cheese."
-            },
-            {
-              "nom": "Temperature",
-              "texte": "It stays cool and steady for even ripening."
-            },
-            {
-              "nom": "Care",
-              "texte": "Rinds are turned, brushed or washed as each cheese requires."
-            },
-            {
-              "nom": "Tasting",
-              "texte": "The affineur tastes to decide when a cheese is ready."
-            }
-          ]
+          "type": "reponse",
+          "etiquette": "The answer",
+          "numero": 2,
+          "titre": "Guides the cheeses to maturity",
+          "texte": "The affineur receives young cheeses and brings them to maturity in a cellar: temperature, humidity, turning, brushing or washing. They then judge when each one is ready."
         },
         {
           "type": "fin",
-          "titre": "Your festive cheese?",
-          "texte": "Tell us in the comments which one belongs on your board.",
+          "titre": "What would you have answered?",
+          "texte": "Discover French gastronomy every day on ISFRAC.",
           "bouton": "Follow @isfrac_en"
         }
       ],
-      "legende": "Today's quiz: what does an affineur do? Make the cheese, mature it in a cellar, or pack orders for cheesemakers? The right answer is B.\n\nThe affineur receives young cheeses and looks after them until they are ready to be enjoyed. He or she monitors the humidity and temperature of the cellar, turns the cheeses, brushes or washes the rinds, and tastes to judge their ripeness.\n\nAs the holidays approach, this craft is what gives a cheese board its character: a well-matured cheese shows in its texture and aroma.\n\nWhich cheese will have a place on your table this December?\n\n#cheese #affineur #frenchfood #foodcrafts #quiz #frenchgastronomy"
+      "legende": "Today's quiz: the craft of the affineur, the cheese specialist who works in the cellar. One question, three answers, only one of them is right.\n\nThis quiet profession happens among rinds, textures and aromas. It takes time, close observation and a steady hand, long before a cheese reaches the table.\n\nTell us your answer in the comments, then swipe to read the explanation.\n\n#cheese #affineur #frenchfood #frenchgastronomy #quiz #craftsmanship"
     },
     "ar": {
       "diapos": [
         {
           "type": "couverture",
           "etiquette": "الاختبار",
-          "titre": "ما عمل مُعتِّق الجبن؟",
-          "texte": "ثلاثة أجوبة، واحد منها فقط صحيح.",
+          "titre": "مهنة معتّق الأجبان",
+          "texte": "ثلاث إجابات وواحدة فقط صحيحة، فهل تجيب؟",
           "photo": "photo.jpg",
           "credit": "صورة: carole_view / Pixabay"
         },
         {
-          "type": "liste",
+          "type": "question",
           "etiquette": "السؤال",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "الجواب أ",
-              "texte": "يحوّل الحليب إلى خثارة في معمل الألبان."
-            },
-            {
-              "nom": "الجواب ب",
-              "texte": "يُوصل الجبن إلى نضجه المناسب داخل قبو."
-            },
-            {
-              "nom": "الجواب ج",
-              "texte": "يجهّز طلبات معامل الجبن ويشحنها."
-            }
+          "titre": "ما دور معتّق الأجبان؟",
+          "reponses": [
+            "ينتج الحليب المستعمل في الأجبان",
+            "يقود الأجبان إلى مرحلة النضج",
+            "يصبّ الخثرة في القوالب ويملّحها"
           ]
         },
         {
-          "type": "liste",
-          "etiquette": "الجواب: ب",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "الرطوبة",
-              "texte": "يضبط رطوبة القبو بحسب نوع كل جبن."
-            },
-            {
-              "nom": "الحرارة",
-              "texte": "تبقى باردة وثابتة ليتم النضج بانتظام."
-            },
-            {
-              "nom": "العناية",
-              "texte": "يقلّب القشور أو يفرشها أو يغسلها بحسب الحاجة."
-            },
-            {
-              "nom": "التذوق",
-              "texte": "يتذوق ليقرر متى يصبح الجبن جاهزاً."
-            }
-          ]
+          "type": "reponse",
+          "etiquette": "الإجابة",
+          "numero": 2,
+          "titre": "يقود الأجبان إلى مرحلة النضج",
+          "texte": "يتسلّم المعتّق أجباناً فتيّة ويرعاها في القبو حتى تنضج: حرارة ورطوبة وتقليب وتنظيف للقشرة. ثم يقدّر اللحظة التي تصبح فيها جاهزة."
         },
         {
           "type": "fin",
-          "titre": "ما جبنتكم في الأعياد؟",
-          "texte": "شاركونا في التعليقات الجبن الذي تضعونه على مائدتكم.",
+          "titre": "بماذا كنت ستجيب؟",
+          "texte": "اكتشفوا فن الطهي الفرنسي كل يوم مع ISFRAC.",
           "bouton": "تابعوا @isfrac_ar"
         }
       ],
-      "legende": "اختبار اليوم: ما عمل مُعتِّق الجبن؟ هل يصنع الجبن، أم يتركه ينضج في القبو، أم يجهّز طلبات معامل الجبن؟ الجواب الصحيح هو ب.\n\nيتسلّم المُعتِّق جبناً فتياً ويرافقه حتى يبلغ اللحظة المناسبة للتذوق. يراقب رطوبة القبو وحرارته، ويقلّب القطع، ويفرش القشور أو يغسلها، ثم يتذوق ليحكم على درجة النضج.\n\nومع اقتراب الأعياد، يمنح عمله مائدة الجبن طابعها الخاص، فالجبن الذي أُحسن تعتيقه يُعرف من قوامه ورائحته.\n\nوأنتم، أي جبن لن يغيب عن مائدتكم في ديسمبر؟\n\n#جبن #مهن_الطهي #المطبخ_الفرنسي #اختبار #ثقافة_الطعام"
+      "legende": "اختبار اليوم عن مهنة معتّق الأجبان، أي الحِرفي الذي يعمل في أقبية الجبن. سؤال واحد وثلاث إجابات، واحدة منها فقط صحيحة.\n\nهي مهنة هادئة تُمارس بين القشور والعجائن والروائح المتنوعة. تتطلب وقتاً وملاحظة دقيقة ويداً ثابتة، قبل أن يصل الجبن إلى المائدة بزمن طويل.\n\nشاركونا إجابتكم في التعليقات، ثم مرّروا الشرائح لتكتشفوا الشرح.\n\n#جبن #الأجبان_الفرنسية #مهن_الطهي #اختبار #المطبخ_الفرنسي #ISFRAC"
     }
   },
   "source_photo": "https://pixabay.com/photos/cheese-morbier-cave-ash-stage-2357736/"
