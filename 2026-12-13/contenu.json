@@ -1,14 +1,15 @@
 {
   "date": "2026-12-13",
   "rubrique": "saviez-vous",
-  "sujet": "Le saviez-vous : Auguste Escoffier et l'organisation en brigade des cuisines",
-  "requete_photo": "chefs working restaurant kitchen",
-  "requete_photo_secours": "professional kitchen team cooking",
+  "sujet": "Auguste Escoffier et la brigade de cuisine",
+  "requete_photo": "chefs working restaurant kitchen line",
+  "requete_photo_secours": "restaurant kitchen team cooking",
   "mots_cles_photo": [
+    "kitchen",
+    "chefs",
     "brigade",
-    "cuisine",
-    "chef",
-    "restaurant",
+    "cooking",
+    "hands",
     "plating"
   ],
   "comptes": {
@@ -17,183 +18,168 @@
         {
           "type": "couverture",
           "etiquette": "Le saviez-vous",
-          "titre": "Pourquoi une cuisine fonctionne en brigade",
-          "texte": "Un cuisinier du XIXe siècle a donné son organisation à la cuisine professionnelle.",
+          "titre": "Escoffier a organisé la cuisine en brigade",
+          "texte": "Fin XIXᵉ siècle, le chef répartit le travail en postes. Cette organisation est encore la nôtre.",
           "photo": "photo.jpg",
           "credit": "Photo : subhro_vision / Pixabay"
         },
         {
-          "type": "liste",
-          "etiquette": "Trois dates",
-          "debut": 1,
+          "type": "frise",
+          "etiquette": "En dates",
           "elements": [
             {
               "nom": "1846",
               "texte": "Naissance d'Auguste Escoffier à Villeneuve-Loubet, dans les Alpes-Maritimes."
             },
             {
-              "nom": "1903",
-              "texte": "Publication du Guide culinaire, qui rassemble recettes et techniques."
+              "nom": "1890",
+              "texte": "Il prend la direction des cuisines du Savoy, à Londres, aux côtés de César Ritz."
             },
             {
-              "nom": "1935",
-              "texte": "Décès du cuisinier à Monte-Carlo."
+              "nom": "1903",
+              "texte": "Il publie Le Guide culinaire, ouvrage de référence pour les professionnels."
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "Un poste, un rôle",
+          "etiquette": "Aujourd'hui",
           "debut": 1,
           "elements": [
             {
-              "nom": "Saucier",
-              "texte": "Il prépare les fonds et les sauces."
+              "nom": "Postes",
+              "texte": "Sauces, poissons, rôtis, entremets, pâtisserie : chaque poste a son responsable."
             },
             {
-              "nom": "Rôtisseur",
-              "texte": "Il cuit les viandes rôties et les grillades."
+              "nom": "Hiérarchie",
+              "texte": "Chef, sous-chef, chef de partie, commis : chacun connaît son rôle."
             },
             {
-              "nom": "Garde-manger",
-              "texte": "Il s'occupe des préparations froides."
-            },
-            {
-              "nom": "Pâtissier",
-              "texte": "Il réalise desserts et pâtes."
+              "nom": "Musée",
+              "texte": "À Villeneuve-Loubet, sa maison natale abrite le musée de l'Art culinaire."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Et en cuisine, quel poste choisiriez-vous ?",
-          "texte": "Retrouvez chaque jour un fait de l'histoire de la gastronomie française.",
+          "titre": "Quel poste choisiriez-vous ?",
+          "texte": "Dites-nous en commentaire où vous vous voyez en cuisine.",
           "bouton": "Suivre @isfrac_fr"
         }
       ],
-      "legende": "Dans une cuisine de restaurant, chacun a son poste. Cette organisation en brigade doit beaucoup à Auguste Escoffier, cuisinier né en 1846 à Villeneuve-Loubet, dans les Alpes-Maritimes.\n\nÀ la fin du XIXe siècle, il structure le travail en parties : le saucier s'occupe des sauces, le rôtisseur des viandes rôties, le garde-manger des préparations froides, le pâtissier des desserts. Le service gagne en fluidité, les gestes en précision.\n\nEn 1903, il publie Le Guide culinaire, ouvrage de référence qui codifie recettes et techniques. Une partie de ce vocabulaire se retrouve encore dans les cuisines professionnelles d'aujourd'hui.\n\nEn cette période de repas de fête, une pensée pour toutes les mains qui travaillent en coulisses.\n\n#Gastronomie #CuisineFrancaise #Escoffier #Brigade #Patrimoine #SaviezVous"
+      "legende": "Dans une cuisine de restaurant, chacun a un poste et un rôle précis. Cette organisation en brigade doit beaucoup à Auguste Escoffier.\n\nNé en 1846 à Villeneuve-Loubet, il dirige à partir de 1890 les cuisines du Savoy, à Londres, aux côtés de César Ritz. À la fin du XIXᵉ siècle, il répartit le travail par postes : sauces, poissons, rôtis, entremets, pâtisserie. L'objectif : gagner en rapidité et en régularité.\n\nEn 1903, son Guide culinaire consigne recettes et méthodes à l'usage des professionnels. Plus d'un siècle plus tard, on retrouve la même logique derrière chaque service : chef, sous-chef, chefs de partie, commis.\n\nÀ Villeneuve-Loubet, sa maison natale abrite aujourd'hui le musée de l'Art culinaire.\n\n#Escoffier #BrigadeDeCuisine #GastronomieFrancaise #HistoireDeLaCuisine #SavoirFaire #Patrimoine"
     },
     "en": {
       "diapos": [
         {
           "type": "couverture",
-          "etiquette": "Did you know?",
-          "titre": "Why professional kitchens run in brigades",
-          "texte": "A 19th-century French cook shaped how restaurant kitchens are organised.",
+          "etiquette": "Did you know",
+          "titre": "Escoffier organised the kitchen brigade",
+          "texte": "In the late 1800s, the chef split kitchen work into stations. Restaurants still work that way.",
           "photo": "photo.jpg",
           "credit": "Photo: subhro_vision / Pixabay"
         },
         {
-          "type": "liste",
-          "etiquette": "Three dates",
-          "debut": 1,
+          "type": "frise",
+          "etiquette": "In dates",
           "elements": [
             {
               "nom": "1846",
               "texte": "Auguste Escoffier is born in Villeneuve-Loubet, in the Alpes-Maritimes."
             },
             {
-              "nom": "1903",
-              "texte": "Le Guide culinaire is published, gathering recipes and techniques."
+              "nom": "1890",
+              "texte": "He takes charge of the kitchens at the Savoy in London, alongside César Ritz."
             },
             {
-              "nom": "1935",
-              "texte": "The chef dies in Monte-Carlo."
+              "nom": "1903",
+              "texte": "He publishes Le Guide culinaire, a reference book for professional cooks."
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "One station, one role",
+          "etiquette": "Today",
           "debut": 1,
           "elements": [
             {
-              "nom": "Saucier",
-              "texte": "Prepares stocks and sauces."
+              "nom": "Stations",
+              "texte": "Sauces, fish, roasts, entremets, pastry: each station has its own person in charge."
             },
             {
-              "nom": "Rôtisseur",
-              "texte": "Cooks roasts and grilled dishes."
+              "nom": "Hierarchy",
+              "texte": "Head chef, sous-chef, chef de partie, commis: everyone knows their role."
             },
             {
-              "nom": "Garde-manger",
-              "texte": "Handles cold preparations."
-            },
-            {
-              "nom": "Pâtissier",
-              "texte": "Makes desserts and pastry."
+              "nom": "Museum",
+              "texte": "In Villeneuve-Loubet, his birthplace now houses the Museum of Culinary Art."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Which station would you take?",
-          "texte": "Every day, discover a story from French gastronomy.",
+          "titre": "Which station would you pick?",
+          "texte": "Tell us in the comments where you would stand in the kitchen.",
           "bouton": "Follow @isfrac_en"
         }
       ],
-      "legende": "In a restaurant kitchen, everyone has a station. This brigade system owes a great deal to Auguste Escoffier, a French cook born in 1846 in Villeneuve-Loubet, in the Alpes-Maritimes.\n\nTowards the end of the 19th century, he organised the work into sections: the saucier looks after sauces, the rôtisseur roasted meats, the garde-manger cold dishes, and the pâtissier desserts. Service runs more smoothly, and each gesture becomes more precise.\n\nIn 1903 he published Le Guide culinaire, a reference book that set down recipes and techniques. Part of its vocabulary is still heard in professional kitchens today.\n\nAs holiday meals approach, spare a thought for all the hands working behind the scenes.\n\n#FrenchFood #Gastronomy #Escoffier #KitchenBrigade #CulinaryHeritage #DidYouKnow"
+      "legende": "In a restaurant kitchen, everyone has a set station and a clear role. That brigade system owes a great deal to Auguste Escoffier.\n\nBorn in 1846 in Villeneuve-Loubet, he took charge of the Savoy kitchens in London in 1890, working alongside César Ritz. In the late 19th century he divided the work into stations: sauces, fish, roasts, entremets, pastry. The aim was greater speed and consistency.\n\nIn 1903, his Guide culinaire set down recipes and methods for professional cooks. More than a century on, the same logic runs behind every service: head chef, sous-chef, chefs de partie, commis.\n\nIn Villeneuve-Loubet, his birthplace now houses the Museum of Culinary Art.\n\n#Escoffier #KitchenBrigade #FrenchCuisine #CulinaryHistory #FrenchGastronomy #Heritage"
     },
     "ar": {
       "diapos": [
         {
           "type": "couverture",
-          "etiquette": "هل تعلمون؟",
-          "titre": "لماذا يعمل المطبخ بنظام الفِرقة؟",
-          "texte": "طاهٍ فرنسي من القرن التاسع عشر رسم تنظيم المطابخ المهنية.",
+          "etiquette": "هل تعلم؟",
+          "titre": "إسكوفييه ونظام فرقة المطبخ",
+          "texte": "في أواخر القرن التاسع عشر وزّع الطاهي العمل على مراكز محددة، ولا يزال هذا التنظيم معتمدًا.",
           "photo": "photo.jpg",
           "credit": "صورة: subhro_vision / Pixabay"
         },
         {
-          "type": "liste",
-          "etiquette": "ثلاثة تواريخ",
-          "debut": 1,
+          "type": "frise",
+          "etiquette": "في تواريخ",
           "elements": [
             {
               "nom": "1846",
-              "texte": "ولادة أوغست إسكوفييه في فيلنوف-لوبي بمنطقة الألب البحرية."
+              "texte": "ولد أوغست إسكوفييه في فيلنوف-لوبيه جنوب شرق فرنسا."
+            },
+            {
+              "nom": "1890",
+              "texte": "تولّى إدارة مطابخ فندق السافوي في لندن إلى جانب سيزار ريتز."
             },
             {
               "nom": "1903",
-              "texte": "صدور «دليل الطهي» الذي جمع الوصفات والتقنيات."
-            },
-            {
-              "nom": "1935",
-              "texte": "وفاة الطاهي في موناكو."
+              "texte": "نشر «دليل الطهي»، وهو مرجع للطهاة المحترفين."
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "لكل محطة دورها",
+          "etiquette": "اليوم",
           "debut": 1,
           "elements": [
             {
-              "nom": "الصلصات",
-              "texte": "يُعدّ المرق والصلصات."
+              "nom": "المراكز",
+              "texte": "الصلصات والأسماك والمشويات والحلويات: لكل مركز مسؤول عنه."
             },
             {
-              "nom": "المشويات",
-              "texte": "يتولّى اللحوم المشوية في الفرن وعلى النار."
+              "nom": "التدرّج",
+              "texte": "الشيف ونائبه ورئيس المركز والمساعد: لكل واحد منهم دوره."
             },
             {
-              "nom": "الأطباق الباردة",
-              "texte": "يحضّر الأطباق التي تُقدَّم باردة."
-            },
-            {
-              "nom": "الحلويات",
-              "texte": "يصنع الحلويات والعجائن."
+              "nom": "المتحف",
+              "texte": "في فيلنوف-لوبيه يضم بيت مولده اليوم متحف فن الطهي."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "أي محطة تختارون في المطبخ؟",
-          "texte": "كل يوم، حكاية من تاريخ فن الطهي الفرنسي.",
+          "titre": "أي مركز كنتم ستختارون؟",
+          "texte": "شاركونا في التعليقات مكانكم المفضل في المطبخ.",
           "bouton": "تابعوا @isfrac_ar"
         }
       ],
-      "legende": "في مطبخ المطعم، لكل واحد محطته. ويعود تنظيم العمل بنظام الفِرقة في جانب كبير منه إلى أوغست إسكوفييه، الطاهي الفرنسي المولود عام 1846 في فيلنوف-لوبي بمنطقة الألب البحرية.\n\nفي أواخر القرن التاسع عشر قسّم العمل إلى محطات: محطة للصلصات، وأخرى للّحوم المشوية، وثالثة للأطباق الباردة، ورابعة للحلويات. فصار سير الخدمة أكثر سلاسة، والحركات أدقّ.\n\nوفي عام 1903 نشر «دليل الطهي»، وهو مرجع دوّن الوصفات والتقنيات. ولا يزال جزء من مصطلحاته حاضرًا في المطابخ المهنية اليوم.\n\nومع اقتراب موائد الأعياد، نتذكّر الأيدي الكثيرة التي تعمل في الخلفية.\n\n#المطبخ_الفرنسي #فن_الطهي #إسكوفييه #تراث #هل_تعلمون"
+      "legende": "في مطبخ المطعم لكل شخص مركزه ودوره الواضح. ويدين نظام فرقة المطبخ كثيرًا للطاهي أوغست إسكوفييه.\n\nولد إسكوفييه عام 1846 في فيلنوف-لوبيه، وتولّى عام 1890 إدارة مطابخ فندق السافوي في لندن إلى جانب سيزار ريتز. وفي أواخر القرن التاسع عشر وزّع العمل على مراكز: الصلصات والأسماك والمشويات والحلويات. وكان الهدف سرعة أكبر وانتظامًا أفضل.\n\nوفي عام 1903 جمع في «دليل الطهي» وصفات وأساليب موجهة للمحترفين. وبعد أكثر من قرن ما زال المنطق نفسه حاضرًا في كل خدمة: الشيف ونائبه ورؤساء المراكز والمساعدون.\n\nويضم بيت مولده في فيلنوف-لوبيه اليوم متحف فن الطهي.\n\n#إسكوفييه #فرقة_المطبخ #المطبخ_الفرنسي #تاريخ_الطهي #التراث #فن_الطهي"
     }
   },
   "source_photo": "https://pixabay.com/photos/tea-tea-pot-smoke-india-morning-8083484/"
