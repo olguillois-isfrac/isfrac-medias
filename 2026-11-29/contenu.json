@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-29",
+  "rubrique": "saviez-vous",
+  "sujet": "Le saviez-vous : le repas gastronomique des Français, inscrit à l'UNESCO en 2010",
+  "requete_photo": "hands setting festive dinner table",
+  "requete_photo_secours": "family meal around table",
+  "mots_cles_photo": [
+    "table",
+    "repas",
+    "famille",
+    "mains",
+    "assiettes"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le saviez-vous",
+          "titre": "Le repas français inscrit à l'UNESCO",
+          "texte": "Depuis 2010, le repas gastronomique des Français figure au patrimoine culturel immatériel de l'humanité.",
+          "photo": "photo.jpg",
+          "credit": "Photo : adrianhnt / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "En dates",
+          "elements": [
+            {
+              "nom": "2003",
+              "texte": "L'UNESCO adopte la Convention pour la sauvegarde du patrimoine culturel immatériel."
+            },
+            {
+              "nom": "2010",
+              "texte": "Le 16 novembre, le repas gastronomique des Français rejoint la liste représentative."
+            },
+            {
+              "nom": "2011",
+              "texte": "La France lance la Fête de la Gastronomie, un rendez-vous annuel autour de la table."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Aujourd'hui",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Un art de vivre",
+              "texte": "Ce qui est reconnu : une pratique sociale, du choix des produits à la mise en table."
+            },
+            {
+              "nom": "Un rendez-vous",
+              "texte": "La Fête de la Gastronomie réunit chaque année cuisiniers, producteurs et curieux."
+            },
+            {
+              "nom": "Un héritage vivant",
+              "texte": "Il se transmet de génération en génération, sans recette figée."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Quel repas vous a marqué ?",
+          "texte": "Racontez-nous un repas de famille dont vous vous souvenez.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le 16 novembre 2010, le comité intergouvernemental de l'UNESCO a inscrit « le repas gastronomique des Français » sur la liste représentative du patrimoine culturel immatériel de l'humanité.\n\nCe qui est reconnu n'est ni une recette ni un restaurant : c'est une pratique sociale, un moment festif où l'on se retrouve autour de la table, avec des produits choisis avec soin et un enchaînement de plats pensé pour durer.\n\nLa Convention de l'UNESCO date de 2003, et la France a lancé en 2011 la Fête de la Gastronomie, un rendez-vous annuel qui prolonge cet esprit. Source : UNESCO, liste du patrimoine culturel immatériel.\n\n#gastronomiefrancaise #UNESCO #patrimoine #repasdesfrancais #artdelatable #saviezvous"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Did you know",
+          "titre": "The French meal, on UNESCO's heritage list",
+          "texte": "Since 2010, the gastronomic meal of the French has been listed as intangible cultural heritage.",
+          "photo": "photo.jpg",
+          "credit": "Photo: adrianhnt / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "Key dates",
+          "elements": [
+            {
+              "nom": "2003",
+              "texte": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage."
+            },
+            {
+              "nom": "2010",
+              "texte": "On 16 November, the gastronomic meal of the French joins the Representative List."
+            },
+            {
+              "nom": "2011",
+              "texte": "France launches the Fête de la Gastronomie, an annual celebration of food and the table."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Today",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "A way of living",
+              "texte": "What is recognised is a social practice, from choosing the produce to setting the table."
+            },
+            {
+              "nom": "An annual date",
+              "texte": "Every year, the Fête de la Gastronomie brings together cooks, producers and the curious."
+            },
+            {
+              "nom": "A living heritage",
+              "texte": "It is passed down through generations, with no fixed recipe."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which meal stays with you?",
+          "texte": "Tell us about a family meal you still remember.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "On 16 November 2010, UNESCO's intergovernmental committee added \"the gastronomic meal of the French\" to the Representative List of the Intangible Cultural Heritage of Humanity.\n\nWhat is recognised is neither a recipe nor a restaurant. It is a social practice: a festive moment spent around the table, with carefully chosen produce and a sequence of dishes designed to be enjoyed slowly.\n\nUNESCO's Convention dates from 2003, and in 2011 France launched the Fête de la Gastronomie, an annual event that carries the same spirit forward. Source: UNESCO, Intangible Cultural Heritage lists.\n\n#frenchgastronomy #UNESCO #heritage #frenchcuisine #foodculture #didyouknow"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "هل تعلم؟",
+          "titre": "الوجبة الفرنسية على قائمة اليونسكو",
+          "texte": "منذ عام 2010، تحتل الوجبة الفرنسية مكانها في قائمة اليونسكو للتراث الثقافي غير المادي.",
+          "photo": "photo.jpg",
+          "credit": "صورة: adrianhnt / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "في التواريخ",
+          "elements": [
+            {
+              "nom": "2003",
+              "texte": "تعتمد اليونسكو اتفاقية صون التراث الثقافي غير المادي."
+            },
+            {
+              "nom": "2010",
+              "texte": "في 16 نوفمبر، تدخل الوجبة الفرنسية القائمة التمثيلية للتراث الثقافي غير المادي."
+            },
+            {
+              "nom": "2011",
+              "texte": "تطلق فرنسا «عيد فن الطهو» (Fête de la Gastronomie)، موعدًا سنويًا حول المائدة."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "اليوم",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "أسلوب حياة",
+              "texte": "المعترف به ممارسة اجتماعية، تبدأ من اختيار المنتجات وتنتهي بإعداد المائدة."
+            },
+            {
+              "nom": "موعد سنوي",
+              "texte": "يجمع هذا العيد كل عام الطهاة والمنتجين وكل من يحب المائدة الفرنسية."
+            },
+            {
+              "nom": "تراث حي",
+              "texte": "ينتقل من جيل إلى جيل، دون وصفة ثابتة."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "أي وجبة بقيت في ذاكرتك؟",
+          "texte": "شاركونا ذكرى وجبة عائلية لا تزال حاضرة في بالكم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "في 16 نوفمبر 2010، أدرجت اللجنة الحكومية الدولية في اليونسكو «الوجبة الفرنسية» ضمن القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية.\n\nما جرى تكريمه ليس وصفة بعينها ولا مطعمًا، بل ممارسة اجتماعية: لحظة احتفالية يجتمع فيها الناس حول المائدة، بمنتجات مختارة بعناية وتسلسل للأطباق صُمم ليُستمتع به على مهل.\n\nتعود اتفاقية اليونسكو إلى عام 2003، وأطلقت فرنسا عام 2011 «عيد فن الطهو»، وهو موعد سنوي يواصل الروح نفسها. المصدر: اليونسكو، قوائم التراث الثقافي غير المادي.\n\n#المطبخ_الفرنسي #اليونسكو #تراث #فن_المائدة #هل_تعلم #ثقافة_الطعام"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/coffee-shop-breakfast-coffee-5080266/"
+}
