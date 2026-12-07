@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-09",
+  "rubrique": "metier",
+  "sujet": "Le chocolatier : le tempérage et les chocolats de fêtes",
+  "requete_photo": "chocolatier tempering dark chocolate",
+  "mots_cles_photo": [
+    "chocolatier",
+    "chocolate",
+    "ganache",
+    "Christmas",
+    "workshop"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Un métier",
+          "titre": "Chocolatier, l'art du tempérage",
+          "texte": "Un métier de précision, au plus fort de son activité à l'approche des fêtes.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Daria-Yakovleva / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Les gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Tempérer",
+              "texte": "Fondre, refroidir, réchauffer : le chocolat gagne en brillance et en croquant."
+            },
+            {
+              "nom": "Mouler",
+              "texte": "Le chocolat est coulé dans des moules pour former coques et figures."
+            },
+            {
+              "nom": "Garnir",
+              "texte": "La ganache, mélange de chocolat et de crème, remplit les coques."
+            },
+            {
+              "nom": "Enrober",
+              "texte": "Les centres sont plongés dans le chocolat pour une fine couche régulière."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Produits de saison",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Papillotes",
+              "texte": "Bonbons enveloppés de papier, associés aux fêtes de fin d'année."
+            },
+            {
+              "nom": "Orangettes",
+              "texte": "Écorces d'orange confites, enrobées de chocolat."
+            },
+            {
+              "nom": "Mendiants",
+              "texte": "Palets de chocolat garnis de fruits secs."
+            },
+            {
+              "nom": "Bonbons",
+              "texte": "Ganaches et pralinés, pour les boîtes à offrir."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ce que le métier demande",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Précision",
+              "texte": "Quelques degrés suffisent à changer le résultat."
+            },
+            {
+              "nom": "Patience",
+              "texte": "Le chocolat a besoin de temps pour cristalliser."
+            },
+            {
+              "nom": "Palais fin",
+              "texte": "Doser le sucre, l'amertume et les arômes."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Votre chocolat de Noël ?",
+          "texte": "Dites-nous en commentaire quelle douceur ne manque jamais chez vous.",
+          "bouton": "Suivre @isfrac"
+        }
+      ],
+      "legende": "En décembre, les chocolats de fête occupent l'atelier du chocolatier : papillotes, mendiants, orangettes et boîtes à offrir.\n\nSon geste central est le tempérage. Le chocolat est fondu, refroidi, puis légèrement réchauffé en suivant une courbe de température précise. C'est ce qui lui donne de la brillance et un craquant net sous la dent.\n\nLe métier demande de la rigueur, de la patience et un palais attentif. Une ganache, un moulage ou un enrobage se jouent à quelques degrés et à quelques secondes près.\n\nQuel est votre chocolat de Noël préféré ? Racontez-le-nous en commentaire.\n\n#chocolatier #metiersdebouche #gastronomiefrancaise #chocolat #noel #artisanat"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "A craft",
+          "titre": "The chocolatier and the art of tempering",
+          "texte": "A craft of precision, at its busiest as the festive season approaches.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Daria-Yakovleva / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "The gestures",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Tempering",
+              "texte": "Melt, cool, gently rewarm: the chocolate gains shine and snap."
+            },
+            {
+              "nom": "Moulding",
+              "texte": "Chocolate is poured into moulds to form shells and figures."
+            },
+            {
+              "nom": "Filling",
+              "texte": "Ganache, a blend of chocolate and cream, fills the shells."
+            },
+            {
+              "nom": "Enrobing",
+              "texte": "Centres are dipped to get a thin, even chocolate coat."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Festive classics",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Papillotes",
+              "texte": "Wrapped sweets tied to the end-of-year holidays in France."
+            },
+            {
+              "nom": "Orangettes",
+              "texte": "Candied orange peel dipped in chocolate."
+            },
+            {
+              "nom": "Mendiants",
+              "texte": "Chocolate discs topped with dried fruit and nuts."
+            },
+            {
+              "nom": "Bonbons",
+              "texte": "Ganaches and pralines for gift boxes."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "What the craft asks",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Precision",
+              "texte": "A few degrees can change the result."
+            },
+            {
+              "nom": "Patience",
+              "texte": "Chocolate needs time to crystallise."
+            },
+            {
+              "nom": "A fine palate",
+              "texte": "Balancing sweetness, bitterness and aroma."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Your Christmas chocolate?",
+          "texte": "Tell us in the comments which sweet treat is always on your table.",
+          "bouton": "Follow @isfrac.en"
+        }
+      ],
+      "legende": "In December, festive chocolates fill the chocolatier's workshop: papillotes, mendiants, orangettes and gift boxes.\n\nThe central gesture is tempering. The chocolate is melted, cooled, then gently rewarmed along a precise temperature curve. That is what gives it a glossy finish and a clean snap.\n\nThe craft calls for rigour, patience and an attentive palate. A ganache, a moulding or a coating can hinge on a few degrees and a few seconds.\n\nWhat is your favourite Christmas chocolate? Tell us in the comments.\n\n#chocolatier #frenchcuisine #frenchcraft #chocolate #christmas #artisan"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "مهنة",
+          "titre": "الشوكولاتييه وفن التمبرة",
+          "texte": "مهنة تقوم على الدقة، وتبلغ ذروة نشاطها مع اقتراب الأعياد.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Daria-Yakovleva / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "الحركات",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "التمبرة",
+              "texte": "تذويب ثم تبريد ثم تسخين خفيف، فتكتسب الشوكولاتة لمعانًا وقرمشة."
+            },
+            {
+              "nom": "القولبة",
+              "texte": "تُصبّ الشوكولاتة في قوالب لتشكيل الأصداف والأشكال."
+            },
+            {
+              "nom": "الحشو",
+              "texte": "الغاناش مزيج من الشوكولاتة والكريمة، وبه تُملأ الأصداف."
+            },
+            {
+              "nom": "التغليف",
+              "texte": "تُغمس الحشوات في الشوكولاتة لتُكسى بطبقة رقيقة متساوية."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "أطباق الموسم",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "البابيوت",
+              "texte": "حلوى ملفوفة بالورق، ترتبط بأعياد نهاية العام في فرنسا."
+            },
+            {
+              "nom": "الأورانجيت",
+              "texte": "قشور برتقال مسكّرة مغموسة في الشوكولاتة."
+            },
+            {
+              "nom": "الميندْيان",
+              "texte": "أقراص شوكولاتة تعلوها الفواكه المجففة والمكسرات."
+            },
+            {
+              "nom": "البونبون",
+              "texte": "حشوات الغاناش والبرالين لعلب الهدايا."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "ما تتطلبه المهنة",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الدقة",
+              "texte": "بضع درجات قد تغيّر النتيجة."
+            },
+            {
+              "nom": "الصبر",
+              "texte": "تحتاج الشوكولاتة إلى وقت لتتبلور."
+            },
+            {
+              "nom": "ذائقة دقيقة",
+              "texte": "موازنة الحلاوة والمرارة والروائح."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "ما شوكولاتتكم في الأعياد؟",
+          "texte": "شاركونا في التعليقات الحلوى التي لا تغيب عن مائدتكم.",
+          "bouton": "تابعوا @isfrac.ar"
+        }
+      ],
+      "legende": "في ديسمبر تحتل شوكولاتة الأعياد ورشة الشوكولاتييه: البابيوت والميندْيان والأورانجيت وعلب الهدايا.\n\nأهم حركة في هذه المهنة هي التمبرة. تُذاب الشوكولاتة ثم تُبرَّد ثم تُسخَّن قليلًا وفق منحنى حرارة دقيق. وبهذا تكتسب سطحًا لامعًا وقرمشة نظيفة عند العضّ.\n\nتتطلب المهنة صرامة وصبرًا وذائقة دقيقة. فالغاناش والقولبة والتغليف كلها تتوقف على بضع درجات وبضع ثوانٍ.\n\nما هي شوكولاتتكم المفضلة في الأعياد؟ شاركونا في التعليقات.\n\n#شوكولاتة #الطبخ_الفرنسي #حرف_الطعام #شوكولاتييه #الأعياد #فرنسا"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/coffee-chocolate-cinnamon-anise-1900194/"
+}
