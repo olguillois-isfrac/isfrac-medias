@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-05",
+  "rubrique": "saison",
+  "sujet": "De saison : la bûche de Noël, le dessert roulé du réveillon",
+  "requete_photo": "hands decorating yule log cake",
+  "requete_photo_secours": "Christmas pastry kitchen",
+  "mots_cles_photo": [
+    "bûche",
+    "Noël",
+    "pâtisserie",
+    "biscuit roulé",
+    "crème",
+    "réveillon"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "De saison",
+          "titre": "La bûche de Noël",
+          "texte": "Le dessert roulé qui clôt le réveillon, de l'âtre à la pâtisserie.",
+          "photo": "photo.jpg",
+          "credit": "Photo : heyerlein / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "Le chiffre",
+          "chiffre": "24",
+          "titre": "décembre, soir du réveillon",
+          "texte": "Le 24 décembre au soir, la bûche clôt traditionnellement le repas. Son nom rappelle la grosse bûche que l'on brûlait autrefois dans l'âtre."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Dans la bûche",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Biscuit",
+              "texte": "Un biscuit souple, cuit en fine plaque, puis roulé sur lui-même."
+            },
+            {
+              "nom": "Garniture",
+              "texte": "Crème au beurre, mousse ou crème glacée selon les versions."
+            },
+            {
+              "nom": "Écorce",
+              "texte": "Un glaçage ou une crème striés à la fourchette ou au peigne imitent le bois."
+            },
+            {
+              "nom": "Décor",
+              "texte": "Meringues en forme de champignons, feuilles de houx ou fruits viennent la parer."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Et chez vous, quelle bûche ?",
+          "texte": "Classique, glacée ou fruitée : racontez-nous celle de votre table.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "La bûche de Noël arrive sur les tables françaises à la fin de décembre, au moment du réveillon.\n\nSon principe est simple : un biscuit roulé, garni de crème, puis décoré pour évoquer une bûche, avec une écorce marquée à la fourchette ou au peigne. Son nom rappelle la grosse bûche que l'on brûlait autrefois dans l'âtre pendant les fêtes.\n\nElle existe aussi en version glacée, aux fruits ou au chocolat : la forme reste, les saveurs varient selon les familles et les pâtissiers.\n\nLe 24 décembre au soir, elle clôt le repas. Et chez vous, quelle bûche trouve sa place ?\n\n#Buchedenoel #Noel #Patisserie #GastronomieFrancaise #DeSaison #Reveillon"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Seasonal",
+          "titre": "The Bûche de Noël",
+          "texte": "The rolled cake that ends the Christmas Eve meal, from hearth to pastry shop.",
+          "photo": "photo.jpg",
+          "credit": "Photo: heyerlein / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "The number",
+          "chiffre": "24",
+          "titre": "December, Christmas Eve",
+          "texte": "On the evening of 24 December, the bûche traditionally closes the meal. Its name recalls the large log once burned in the hearth during the festive season."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Inside the bûche",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Sponge",
+              "texte": "A soft sponge, baked in a thin sheet, then rolled up on itself."
+            },
+            {
+              "nom": "Filling",
+              "texte": "Buttercream, mousse or ice cream, depending on the version."
+            },
+            {
+              "nom": "Bark",
+              "texte": "Icing or cream streaked with a fork or comb to look like wood."
+            },
+            {
+              "nom": "Decoration",
+              "texte": "Meringue mushrooms, holly leaves or fruit complete the look."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which bûche is on your table?",
+          "texte": "Classic, frozen or fruity: tell us about the one your family serves.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The bûche de Noël, or Yule log, appears on French tables at the end of December, for the Christmas Eve meal.\n\nThe idea is simple: a rolled sponge, filled with cream, then decorated to look like a log, with a bark streaked using a fork or a comb. Its name recalls the large log that was once burned in the hearth during the festive season.\n\nIt also comes frozen, fruity or chocolatey: the shape stays, while the flavours change from one family and one pastry chef to the next.\n\nOn the evening of 24 December, it closes the meal. Which bûche has a place on your table?\n\n#YuleLog #BucheDeNoel #FrenchPastry #FrenchGastronomy #Christmas #Seasonal"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "في الموسم",
+          "titre": "بوش دو نويل",
+          "texte": "الحلوى الملفوفة التي تختم عشاء ليلة الميلاد، من موقد الدار إلى محل الحلويات.",
+          "photo": "photo.jpg",
+          "credit": "صورة: heyerlein / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "الرقم",
+          "chiffre": "24",
+          "titre": "ديسمبر، ليلة الميلاد",
+          "texte": "مساء 24 ديسمبر تُقدَّم البوش تقليديًا في ختام العشاء. واسمها يذكّر بجذع الشجرة الكبير الذي كان يُحرق قديمًا في الموقد خلال الأعياد."
+        },
+        {
+          "type": "liste",
+          "etiquette": "مكوّنات البوش",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الإسفنج",
+              "texte": "كعكة إسفنجية طرية تُخبز في طبقة رقيقة ثم تُلَفّ على نفسها."
+            },
+            {
+              "nom": "الحشوة",
+              "texte": "كريمة الزبدة أو موس أو آيس كريم بحسب الوصفة."
+            },
+            {
+              "nom": "القشرة",
+              "texte": "كريمة أو طبقة تغطية تُخطَّط بالشوكة أو بالمشط لتشبه الخشب."
+            },
+            {
+              "nom": "الزينة",
+              "texte": "فطر من المرينغ وأوراق شجر وفاكهة تُكمل مظهر الجذع."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "أي بوش على مائدتكم؟",
+          "texte": "كلاسيكية أو مثلّجة أو بالفواكه: حدّثونا عن بوش عائلتكم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "تصل البوش دو نويل، أي «جذع الميلاد»، إلى الموائد الفرنسية في نهاية ديسمبر مع عشاء ليلة الميلاد.\n\nفكرتها بسيطة: كعكة إسفنجية مطوية تُحشى بالكريمة ثم تُزيَّن لتشبه جذع شجرة، مع قشرة تُخطَّط بالشوكة أو بالمشط. واسمها يذكّر بالجذع الكبير الذي كان يُحرق قديمًا في الموقد خلال الأعياد.\n\nوتوجد أيضًا بنسخة مثلّجة أو بالفواكه أو بالشوكولاتة: يبقى الشكل نفسه وتتنوع النكهات بين عائلة وأخرى وبين حلواني وآخر.\n\nمساء 24 ديسمبر تختم البوش المائدة. فأي بوش تجدونه على مائدتكم؟\n\n#بوش_دو_نويل #حلويات_فرنسية #المطبخ_الفرنسي #عيد_الميلاد #في_الموسم"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/cake-food-foodporn-dessert-sweet-1989956/"
+}
