@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-02",
+  "rubrique": "metier",
+  "sujet": "Le métier de volailler, à l'approche des fêtes de fin d'année",
+  "requete_photo": "hands trussing chicken with string",
+  "requete_photo_secours": "butcher preparing poultry",
+  "mots_cles_photo": [
+    "volaille",
+    "ficelle",
+    "mains",
+    "boucherie",
+    "poulet"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Un métier",
+          "titre": "Le volailler",
+          "texte": "Il choisit, prépare et conseille : la volaille des tables de fête passe par ses mains.",
+          "photo": "photo.jpg",
+          "credit": "Photo : BenjaminNelan / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Habiller",
+              "texte": "Il vide et nettoie la volaille, puis retire les duvets pour la rendre prête à cuire."
+            },
+            {
+              "nom": "Brider",
+              "texte": "Il ficelle la volaille pour qu'elle garde sa forme et cuise de façon régulière."
+            },
+            {
+              "nom": "Désosser",
+              "texte": "Il retire les os avec précision pour préparer ballottines et volailles farcies."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses produits",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Poulet de Bresse",
+              "texte": "Une AOC depuis 1957, reconnaissable à sa chair fine et à ses pattes bleues."
+            },
+            {
+              "nom": "Chapon",
+              "texte": "Coq castré, élevé plus longtemps : sa chair tendre est traditionnelle aux repas de Noël."
+            },
+            {
+              "nom": "Poularde",
+              "texte": "Jeune poule engraissée, à la chair moelleuse, souvent rôtie entière."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Chapon ou poularde ?",
+          "texte": "Dites-nous ce qui trône sur votre table de fête.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "À l'approche des fêtes, l'étal du volailler se remplit de volailles entières, prêtes à rejoindre la table de Noël.\n\nSon métier demande un œil sûr pour choisir les bêtes, de la patience pour les préparer et une vraie écoute pour conseiller chacun selon le nombre de convives et le mode de cuisson.\n\nHabiller, brider, désosser : ces gestes, répétés chaque jour, donnent à la volaille sa belle tenue au four et facilitent le service à table.\n\nPoulet de Bresse, chapon, poularde : trois produits que l'on retrouve volontiers sur les tables de fête. Et chez vous, qu'est-ce qui sera servi ?\n\n#volailler #metierdebouche #gastronomiefrancaise #volaille #bresse #Noel #isfrac"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "A trade",
+          "titre": "The poultry merchant",
+          "texte": "He chooses, prepares and advises: the bird on the festive table passes through his hands.",
+          "photo": "photo.jpg",
+          "credit": "Photo: BenjaminNelan / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Key techniques",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Dressing",
+              "texte": "Cleaning and drawing the bird, then removing any down so it is ready to cook."
+            },
+            {
+              "nom": "Trussing",
+              "texte": "Tying the bird with string so it keeps its shape and cooks evenly."
+            },
+            {
+              "nom": "Boning",
+              "texte": "Removing the bones with precision to prepare ballotines and stuffed poultry."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Signature products",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Bresse chicken",
+              "texte": "An AOC since 1957, known for its fine flesh and its blue feet."
+            },
+            {
+              "nom": "Capon",
+              "texte": "A castrated rooster raised longer: its tender meat is a Christmas tradition."
+            },
+            {
+              "nom": "Poularde",
+              "texte": "A young fattened hen with soft, moist meat, often roasted whole."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Capon or poularde?",
+          "texte": "Tell us what takes pride of place on your festive table.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "As the holidays draw near, the poultry merchant's counter fills with whole birds, ready for the Christmas table.\n\nThe trade calls for a sure eye to select the birds, patience to prepare them and attentive listening to advise each customer according to the number of guests and the way they plan to cook.\n\nDressing, trussing, boning: repeated daily, these gestures help the bird hold its shape in the oven and make serving easier.\n\nBresse chicken, capon, poularde: three products often found on festive tables in France. What will be on yours?\n\n#poultry #frenchfood #frenchgastronomy #bresse #christmas #artisan #isfrac"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "مهنة",
+          "titre": "بائع الدواجن",
+          "texte": "يختار ويحضّر وينصح، ودجاج موائد الأعياد يمرّ بين يديه.",
+          "photo": "photo.jpg",
+          "credit": "صورة: BenjaminNelan / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "حركاته",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "التجهيز",
+              "texte": "ينظّف الدجاجة ويفرغها ويزيل الزغب عنها لتصبح جاهزة للطهي."
+            },
+            {
+              "nom": "الربط",
+              "texte": "يربط الدجاجة بخيط لتحافظ على شكلها وتنضج بشكل متساوٍ."
+            },
+            {
+              "nom": "نزع العظم",
+              "texte": "ينزع العظام بدقة ليحضّر الدواجن المحشوة والبالوتين."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "منتجاته",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "دجاج بريس",
+              "texte": "تسمية أصل محمية منذ 1957، معروف بلحمه الناعم وقوائمه الزرقاء."
+            },
+            {
+              "nom": "الكابون",
+              "texte": "ديك مخصيّ يُربّى مدة أطول، ولحمه الطري تقليد في موائد عيد الميلاد."
+            },
+            {
+              "nom": "البولارد",
+              "texte": "دجاجة فتيّة مسمّنة بلحم طري، تُشوى غالبًا كاملة."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "ماذا على مائدتكم في الأعياد؟",
+          "texte": "شاركونا الطبق الذي يتصدّر مائدتكم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "مع اقتراب الأعياد، تمتلئ طاولة بائع الدواجن بدجاج كامل جاهز للوصول إلى مائدة عيد الميلاد.\n\nتتطلب هذه المهنة عينًا خبيرة في اختيار الطيور، وصبرًا في تحضيرها، وإصغاءً جيدًا لنصح كل زبون بحسب عدد الضيوف وطريقة الطهي.\n\nالتجهيز والربط ونزع العظم: حركات تتكرر كل يوم، فتمنح الدجاجة شكلًا متماسكًا في الفرن وتسهّل التقديم.\n\nدجاج بريس والكابون والبولارد: ثلاثة منتجات حاضرة غالبًا على الموائد الاحتفالية في فرنسا. فماذا سيكون على مائدتكم؟\n\n#دواجن #المطبخ_الفرنسي #فن_الطهي #عيد_الميلاد #حرفة #بريس #isfrac"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/hen-chicken-farmyard-female-chicken-451984/"
+}
