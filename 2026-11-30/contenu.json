@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-30",
+  "rubrique": "mot",
+  "sujet": "Le mot : napper, recouvrir un mets d'une couche régulière de sauce, de crème ou de glaçage",
+  "requete_photo": "pouring chocolate glaze over cake",
+  "requete_photo_secours": "pastry chef glazing dessert",
+  "mots_cles_photo": [
+    "glaçage",
+    "pâtisserie",
+    "sauce",
+    "cuillère",
+    "dessert"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le mot",
+          "titre": "Napper",
+          "texte": "Un geste simple en apparence, qui demande de la patience et un bon coup de main.",
+          "photo": "photo.jpg",
+          "credit": "Photo : joannakkphotography / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "Définition",
+          "mot": "napper",
+          "nature": "verbe transitif · cuisine et pâtisserie",
+          "texte": "Recouvrir un mets d'une couche régulière de sauce, de crème ou de glaçage, pour le goût comme pour l'aspect.",
+          "exemple": "Elle nappe la bûche d'un glaçage au chocolat encore souple."
+        },
+        {
+          "type": "liste",
+          "etiquette": "À retenir",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Origine",
+              "texte": "De « nappe », le linge de table, lui-même venu du latin mappa."
+            },
+            {
+              "nom": "Usage",
+              "texte": "Une sauce est prête quand elle nappe le dos d'une cuillère d'un film lisse."
+            },
+            {
+              "nom": "À distinguer",
+              "texte": "Napper recouvre la surface ; enrober entoure l'aliment de toutes parts."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Et vous, que nappez-vous ?",
+          "texte": "Une sauce sur une viande, un glaçage sur un gâteau : dites-nous votre préférence.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Napper : recouvrir un mets d'une couche régulière de sauce, de crème ou de glaçage. Le verbe vient de « nappe », le linge de table, lui-même issu du latin mappa.\n\nLe geste demande du calme. Une sauce est prête à napper lorsque, déposée sur le dos d'une cuillère, elle forme un film lisse qui ne s'écoule pas d'un coup. En pâtisserie, on nappe une bûche, un entremets ou une tarte avec un glaçage, un coulis ou un nappage brillant.\n\nÀ la fin du mois de novembre, alors que les desserts de fêtes se préparent, c'est un mot que l'on entend souvent en cuisine. Ne pas le confondre avec enrober : napper couvre la surface, enrober entoure l'aliment tout entier.\n\nEt chez vous, qu'aimez-vous napper : une sauce sur une viande ou un glaçage sur un gâteau ?\n\n#ISFRAC #gastronomiefrancaise #motdujour #vocabulaire #patisserie #cuisinefrancaise"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The word",
+          "titre": "Napper",
+          "texte": "A simple-looking gesture that takes patience and a steady hand.",
+          "photo": "photo.jpg",
+          "credit": "Photo: joannakkphotography / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "Definition",
+          "mot": "napper",
+          "nature": "transitive verb · cooking and pastry",
+          "texte": "To cover a dish with an even layer of sauce, cream or glaze, for flavour as much as for looks.",
+          "exemple": "Elle nappe la bûche d'un glaçage au chocolat. (She coats the yule log with chocolate glaze.)"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Worth remembering",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Origin",
+              "texte": "From « nappe », the tablecloth, itself from the Latin mappa."
+            },
+            {
+              "nom": "Use",
+              "texte": "A sauce is ready when it coats the back of a spoon in a smooth film."
+            },
+            {
+              "nom": "Not to confuse",
+              "texte": "Napper covers the surface; enrober surrounds the food on all sides."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "What do you like to napper?",
+          "texte": "A sauce over meat, a glaze over a cake: tell us your favourite.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Napper: to cover a dish with an even layer of sauce, cream or glaze. The French verb comes from « nappe », the tablecloth, which itself goes back to the Latin mappa.\n\nThe gesture calls for calm. A sauce is ready to napper when, spooned onto the back of a spoon, it forms a smooth film that doesn't run off at once. In pastry, cooks napper a yule log, an entremets or a tart with a glaze, a coulis or a shiny topping.\n\nAs November comes to an end and festive desserts are being planned, it is a word often heard in French kitchens. Don't mix it up with enrober: napper covers the surface, enrober coats the food completely.\n\nWhat would you napper first: a sauce over meat or a glaze over a cake?\n\n#ISFRAC #frenchcuisine #frenchfood #wordoftheday #pastry #culinaryvocabulary"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الكلمة",
+          "titre": "Napper",
+          "texte": "حركة تبدو بسيطة، لكنها تتطلب صبرًا ويدًا ماهرة.",
+          "photo": "photo.jpg",
+          "credit": "صورة: joannakkphotography / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "التعريف",
+          "mot": "napper",
+          "nature": "فعل متعدٍّ · الطبخ والحلويات",
+          "texte": "تغطية طبق أو حلوى بطبقة متساوية من الصلصة أو الكريمة أو الطلاء اللامع، للطعم وللمظهر معًا.",
+          "exemple": "Elle nappe la bûche de chocolat. (تغطّي قالب البوشيه بالشوكولاتة.)"
+        },
+        {
+          "type": "liste",
+          "etiquette": "للتذكّر",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الأصل",
+              "texte": "من كلمة nappe أي مفرش المائدة، وأصلها اللاتيني mappa."
+            },
+            {
+              "nom": "الاستعمال",
+              "texte": "تكون الصلصة جاهزة حين تغطي ظهر الملعقة بطبقة ملساء."
+            },
+            {
+              "nom": "لا تخلط",
+              "texte": "napper تغطي السطح، أما enrober فتحيط بالطعام من كل جهة."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "ماذا تحبون أن تغطّوا؟",
+          "texte": "صلصة فوق اللحم أو طلاء فوق الكعكة؟ شاركونا اختياركم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "Napper فعل فرنسي يعني تغطية طبق أو حلوى بطبقة متساوية من الصلصة أو الكريمة أو الطلاء. أصله من كلمة nappe أي مفرش المائدة، وهي مأخوذة من اللاتينية mappa.\n\nتتطلب هذه الحركة هدوءًا. تكون الصلصة جاهزة للـ napper حين تشكّل على ظهر الملعقة طبقة ملساء لا تسيل دفعة واحدة. وفي الحلويات، يغطّي الحلواني قالب البوشيه أو التارت بطلاء لامع أو صلصة فواكه.\n\nمع اقتراب نهاية نوفمبر وبدء التحضير لحلويات الأعياد، تتردد هذه الكلمة كثيرًا في المطابخ الفرنسية. ولا تُخلط مع enrober: فـ napper تغطي السطح، بينما enrober تحيط بالطعام كله.\n\nماذا تحبون أن تغطّوا أولًا: صلصة فوق الطبق أم طلاء فوق الكعكة؟\n\n#ISFRAC #المطبخ_الفرنسي #الطبخ #الحلويات #كلمة_اليوم #مفردات_الطبخ"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/chocolate-cake-cake-dessert-sweets-4446608/"
+}
