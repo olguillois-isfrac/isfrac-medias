@@ -1,15 +1,15 @@
 {
   "date": "2026-12-10",
   "rubrique": "produit",
-  "sujet": "Le produit : la clémentine de Corse IGP, agrume de décembre",
+  "sujet": "Le produit : la clémentine de Corse",
   "requete_photo": "hands peeling fresh clementine",
-  "requete_photo_secours": "clementines with leaves on table",
+  "requete_photo_secours": "citrus fruit harvest",
   "mots_cles_photo": [
     "clementine",
-    "agrume",
-    "Corse",
-    "hiver",
-    "zeste"
+    "citrus",
+    "zest",
+    "Corsica",
+    "harvest"
   ],
   "comptes": {
     "fr": {
@@ -18,121 +18,111 @@
           "type": "couverture",
           "etiquette": "Le produit",
           "titre": "La clémentine de Corse",
-          "texte": "Un agrume d'hiver qui parfume les tables de décembre.",
+          "texte": "Un agrume de début d'hiver, parfumé et juteux, cultivé sur l'île de Beauté.",
           "photo": "photo.jpg",
           "credit": "Photo : guvo59 / Pixabay"
         },
         {
-          "type": "liste",
-          "etiquette": "Repères",
-          "debut": 1,
+          "type": "reperes",
+          "etiquette": "La fiche",
           "elements": [
             {
-              "nom": "Origine",
-              "texte": "Un fruit issu du croisement d'une mandarine et d'une orange, cultivé en Corse depuis le XXe siècle."
-            },
-            {
               "nom": "Saison",
-              "texte": "La récolte s'étend de novembre à janvier."
+              "texte": "De novembre à janvier"
             },
             {
-              "nom": "IGP",
-              "texte": "L'appellation Clémentine de Corse est une indication géographique protégée."
+              "nom": "Origine",
+              "texte": "Corse, surtout la plaine orientale"
+            },
+            {
+              "nom": "Signe de qualité",
+              "texte": "IGP, indication géographique protégée"
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "À table",
-          "debut": 4,
+          "etiquette": "En cuisine",
+          "debut": 1,
           "elements": [
             {
-              "nom": "Au naturel",
-              "texte": "Pelée à la main, en fin de repas."
-            },
-            {
               "nom": "Le zeste",
-              "texte": "Râpé dans une pâte à gâteau ou une crème."
+              "texte": "Il parfume les pâtes à brioche, les biscuits et les crèmes de pâtisserie."
             },
             {
               "nom": "Le jus",
-              "texte": "Pressé pour une vinaigrette ou un sorbet."
+              "texte": "Il relève les vinaigrettes, accompagne les poissons et s'invite dans les sorbets."
             },
             {
-              "nom": "En salade",
-              "texte": "Avec fenouil ou endives, pour un plat d'hiver frais."
+              "nom": "L'écorce confite",
+              "texte": "Cuite doucement dans le sirop, elle est ensuite enrobée de chocolat noir."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Zeste ou quartiers ?",
-          "texte": "Dites-nous comment vous la cuisinez en décembre.",
+          "titre": "Zeste ou jus ?",
+          "texte": "Dites-nous comment vous la cuisinez en ce début d'hiver.",
           "bouton": "Suivre @isfrac_fr"
         }
       ],
-      "legende": "La clémentine de Corse arrive sur les étals en plein hiver, quand les agrumes font du bien aux tables de fête.\n\nElle est le fruit d'un croisement entre mandarine et orange, cultivé sur l'île depuis le XXe siècle. Sa récolte court de novembre à janvier, et elle porte une indication géographique protégée (IGP), qui garantit son origine.\n\nÀ la cuisine, tout se garde : la chair pour un dessert ou une salade de fenouil, le zeste râpé dans une pâte à gâteau, le jus pour une vinaigrette ou un sorbet. Choisissez-la ferme, lourde en main et parfumée.\n\nEt vous, comment l'aimez-vous ?\n\n#clementine #corse #produitdesaison #gastronomiefrancaise #agrumes #cuisinedhiver"
+      "legende": "La clémentine de Corse arrive sur les étals en novembre et reste de saison jusqu'en janvier. Elle porte une IGP, indication géographique protégée, qui relie le fruit à son territoire et à un cahier des charges précis.\n\nLe nom de la clémentine rappelle le père Clément Rodier, qui a obtenu cette variété en Algérie au début du XXe siècle. Elle a depuis trouvé en Corse un terrain de culture reconnu.\n\nEn cuisine, les artisans l'utilisent entièrement : le zeste parfume pâtes et crèmes, le jus relève vinaigrettes et sauces, l'écorce se confit avant d'être enrobée de chocolat.\n\n#clementine #corse #igp #produitdesaison #gastronomiefrancaise #cuisinefrancaise"
     },
     "en": {
       "diapos": [
         {
           "type": "couverture",
-          "etiquette": "The Product",
-          "titre": "Corsican clementines",
-          "texte": "A winter citrus that brings fragrance to December tables.",
+          "etiquette": "The ingredient",
+          "titre": "The Corsican clementine",
+          "texte": "A early-winter citrus, fragrant and juicy, grown on the Isle of Beauty.",
           "photo": "photo.jpg",
           "credit": "Photo: guvo59 / Pixabay"
         },
         {
-          "type": "liste",
-          "etiquette": "Key facts",
-          "debut": 1,
+          "type": "reperes",
+          "etiquette": "The fact sheet",
           "elements": [
             {
-              "nom": "Origin",
-              "texte": "A cross between a mandarin and an orange, grown in Corsica since the 20th century."
-            },
-            {
               "nom": "Season",
-              "texte": "Harvest runs from November to January."
+              "texte": "November to January"
             },
             {
-              "nom": "PGI",
-              "texte": "Clémentine de Corse is a Protected Geographical Indication."
+              "nom": "Origin",
+              "texte": "Corsica, mainly the eastern plain"
+            },
+            {
+              "nom": "Quality label",
+              "texte": "PGI, Protected Geographical Indication"
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "At the table",
-          "debut": 4,
+          "etiquette": "In the kitchen",
+          "debut": 1,
           "elements": [
             {
-              "nom": "Fresh",
-              "texte": "Peeled by hand at the end of a meal."
-            },
-            {
               "nom": "The zest",
-              "texte": "Grated into cake batter or custard."
+              "texte": "It scents brioche dough, biscuits and pastry creams."
             },
             {
               "nom": "The juice",
-              "texte": "Pressed for a vinaigrette or a sorbet."
+              "texte": "It brightens vinaigrettes, pairs with fish and finds its way into sorbets."
             },
             {
-              "nom": "In salads",
-              "texte": "Paired with fennel or endive for a crisp winter dish."
+              "nom": "Candied peel",
+              "texte": "Gently cooked in syrup, then coated in dark chocolate."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Zest or segments?",
-          "texte": "Tell us how you cook with them in December.",
+          "titre": "Zest or juice?",
+          "texte": "Tell us how you cook with it at the start of winter.",
           "bouton": "Follow @isfrac_en"
         }
       ],
-      "legende": "Corsican clementines reach the markets in the depths of winter, just when citrus is most welcome on festive tables.\n\nThe fruit is a cross between a mandarin and an orange, grown on the island since the 20th century. The harvest runs from November to January, and the fruit carries a Protected Geographical Indication (PGI) that guarantees where it comes from.\n\nIn the kitchen, nothing goes to waste: the segments for dessert or a fennel salad, the zest grated into cake batter, the juice for a vinaigrette or a sorbet. Look for fruit that feels firm, heavy and fragrant.\n\nHow do you like yours?\n\n#clementine #corsica #seasonalproduce #frenchcuisine #citrus #wintercooking"
+      "legende": "The Corsican clementine reaches the stalls in November and stays in season until January. It carries a PGI, a Protected Geographical Indication, which ties the fruit to its territory and to a precise set of specifications.\n\nThe clementine is named after Father Clément Rodier, who developed this variety in Algeria in the early 20th century. It has since found a well-established home in Corsica.\n\nIn the kitchen, artisans use every part of it: the zest scents doughs and creams, the juice lifts vinaigrettes and sauces, and the peel is candied before being coated in chocolate.\n\n#clementine #corsica #pgi #seasonalproduce #frenchgastronomy #frenchcuisine"
     },
     "ar": {
       "diapos": [
@@ -140,60 +130,55 @@
           "type": "couverture",
           "etiquette": "المنتج",
           "titre": "كليمنتين كورسيكا",
-          "texte": "حمضيات الشتاء التي تعطّر موائد كانون الأول.",
+          "texte": "حمضيات مطلع الشتاء، عطرية وغنية بالعصير، تُزرع في جزيرة كورسيكا.",
           "photo": "photo.jpg",
           "credit": "صورة: guvo59 / Pixabay"
         },
         {
-          "type": "liste",
-          "etiquette": "معلومات أساسية",
-          "debut": 1,
+          "type": "reperes",
+          "etiquette": "البطاقة",
           "elements": [
             {
-              "nom": "الأصل",
-              "texte": "ثمرة ناتجة عن تهجين اليوسفي والبرتقال، تُزرع في كورسيكا منذ القرن العشرين."
-            },
-            {
               "nom": "الموسم",
-              "texte": "يمتد الحصاد من تشرين الثاني إلى كانون الثاني."
+              "texte": "من نوفمبر إلى يناير"
             },
             {
-              "nom": "IGP",
-              "texte": "كليمنتين كورسيكا تحمل بيانًا جغرافيًا محميًا."
+              "nom": "الأصل",
+              "texte": "كورسيكا، وخاصة السهل الشرقي"
+            },
+            {
+              "nom": "علامة الجودة",
+              "texte": "IGP: indication géographique protégée"
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "على المائدة",
-          "debut": 4,
+          "etiquette": "في المطبخ",
+          "debut": 1,
           "elements": [
             {
-              "nom": "طازجة",
-              "texte": "تُقشَّر باليد في ختام الوجبة."
-            },
-            {
-              "nom": "القشر",
-              "texte": "يُبشر في عجينة الكيك أو الكريمة."
+              "nom": "القشر المبشور",
+              "texte": "يمنح عجينة البريوش والبسكويت وكريمات الحلويات رائحة زكية."
             },
             {
               "nom": "العصير",
-              "texte": "يُعصر لتتبيلة السلطة أو للسوربيه."
+              "texte": "ينعش صلصات السلطة، ويرافق الأسماك، ويدخل في السوربيه."
             },
             {
-              "nom": "في السلطة",
-              "texte": "مع الشمر أو الهندباء لطبق شتوي منعش."
+              "nom": "القشر المُسكَّر",
+              "texte": "يُطهى بهدوء في الشيرة ثم يُغطّى بالشوكولاتة الداكنة."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "قشر أم شرائح؟",
-          "texte": "شاركونا طريقتكم في طهيها خلال كانون الأول.",
+          "titre": "قشر أم عصير؟",
+          "texte": "شاركونا كيف تطبخون بها مع بداية الشتاء.",
           "bouton": "تابعوا @isfrac_ar"
         }
       ],
-      "legende": "تصل كليمنتين كورسيكا إلى الأسواق في عزّ الشتاء، حين تكون الحمضيات أهلًا بها على موائد الأعياد.\n\nهي ثمرة ناتجة عن تهجين اليوسفي والبرتقال، وتُزرع في الجزيرة منذ القرن العشرين. يمتد حصادها من تشرين الثاني إلى كانون الثاني، وتحمل بيانًا جغرافيًا محميًا (IGP) يضمن مصدرها.\n\nفي المطبخ كل جزء له استعمال: الشرائح للحلوى أو لسلطة الشمر، والقشر المبشور لعجينة الكيك، والعصير لتتبيلة السلطة أو السوربيه. اختاروا ثمرة متماسكة وثقيلة في اليد وذات رائحة زكية.\n\nوأنتم، كيف تفضلونها؟\n\n#كليمنتين #كورسيكا #منتج_الموسم #المطبخ_الفرنسي #حمضيات #مطبخ_الشتاء"
+      "legende": "تصل كليمنتين كورسيكا إلى الأسواق في نوفمبر، وتبقى في موسمها حتى يناير. وهي تحمل علامة IGP، أي «البيان الجغرافي المحمي»، التي تربط الثمرة بأرضها وبدفتر شروط واضح.\n\nيعود اسم الكليمنتين إلى الأب كليمان رودييه، الذي حصل على هذا الصنف في الجزائر في مطلع القرن العشرين. ثم وجد لنفسه في كورسيكا موطنًا معروفًا للزراعة.\n\nفي المطبخ، يستفيد الحرفيون من الثمرة كلها: القشر المبشور يعطّر العجائن والكريمات، والعصير يضيف نضارة إلى الصلصات، أما القشر فيُسكَّر ثم يُغطّى بالشوكولاتة.\n\n#كليمنتين #كورسيكا #منتج_الموسم #المطبخ_الفرنسي #فن_الطهي_الفرنسي"
     }
   },
   "source_photo": "https://pixabay.com/photos/clementines-oranges-fruit-healthy-4704519/"
