@@ -1,0 +1,265 @@
+{
+  "rubrique": "presentation",
+  "sujet": "Présentation du compte ISFRAC : la gastronomie française chaque jour",
+  "requete_photo": "chef hands plating dish",
+  "requete_photo_secours": "french pastry chef kitchen",
+  "mots_cles_photo": [
+    "presentation-isfrac"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Bienvenue",
+          "titre": "La gastronomie française, chaque jour",
+          "texte": "ISFRAC, un média consacré aux métiers de bouche et à celles et ceux qui les font vivre.",
+          "photo": "photo.jpg",
+          "credit": "Photo : herryway / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ce que vous trouverez ici",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Des métiers",
+              "texte": "Ce qu'ils demandent, ce qu'ils transmettent."
+            },
+            {
+              "nom": "Des gestes",
+              "texte": "Une technique, expliquée simplement."
+            },
+            {
+              "nom": "Des produits",
+              "texte": "La saison, l'origine, l'usage."
+            },
+            {
+              "nom": "Des portraits",
+              "texte": "Des chefs et des artisans, leur parcours."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "La semaine d'ISFRAC",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Lundi",
+              "texte": "Le portrait : un chef, un artisan."
+            },
+            {
+              "nom": "Mardi",
+              "texte": "Le geste : une technique de métier."
+            },
+            {
+              "nom": "Mercredi",
+              "texte": "Un métier, vu de près."
+            },
+            {
+              "nom": "Jeudi",
+              "texte": "Le produit de saison."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "La semaine d'ISFRAC",
+          "debut": 5,
+          "elements": [
+            {
+              "nom": "Vendredi",
+              "texte": "Le quiz, pour tester vos connaissances."
+            },
+            {
+              "nom": "Samedi",
+              "texte": "De saison : une spécialité, une tradition."
+            },
+            {
+              "nom": "Dimanche",
+              "texte": "Le saviez-vous ? Un pan de notre patrimoine."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Suivez-nous pour ne rien manquer",
+          "texte": "Et dites-nous en commentaire ce que vous aimeriez voir.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Bienvenue sur ISFRAC.\n\nIci, la gastronomie française est à l'honneur, chaque jour : des métiers, des gestes, des produits et des portraits de celles et ceux qui la font vivre.\n\nChaque jour de la semaine a son rendez-vous : le portrait du lundi, le geste du mardi, un métier le mercredi, le produit de saison le jeudi, le quiz du vendredi, une spécialité de saison le samedi et un « saviez-vous » le dimanche.\n\nAbonnez-vous pour ne rien manquer, et dites-nous en commentaire ce que vous aimeriez voir.\n\n#gastronomiefrancaise #metiersdebouche #patisserie #boulangerie #cuisine #savoirfaire"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Welcome",
+          "titre": "French gastronomy, every day",
+          "texte": "ISFRAC, a media dedicated to French food crafts and the people behind them.",
+          "photo": "photo.jpg",
+          "credit": "Photo: herryway / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "What you'll find here",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Crafts",
+              "texte": "What they demand, what they pass on."
+            },
+            {
+              "nom": "Gestures",
+              "texte": "One technique, simply explained."
+            },
+            {
+              "nom": "Products",
+              "texte": "Season, origin and use."
+            },
+            {
+              "nom": "Portraits",
+              "texte": "Chefs and artisans, and their paths."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "The ISFRAC week",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Monday",
+              "texte": "The portrait: a chef, an artisan."
+            },
+            {
+              "nom": "Tuesday",
+              "texte": "The gesture: a technique of the trade."
+            },
+            {
+              "nom": "Wednesday",
+              "texte": "A craft, up close."
+            },
+            {
+              "nom": "Thursday",
+              "texte": "The seasonal product."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "The ISFRAC week",
+          "debut": 5,
+          "elements": [
+            {
+              "nom": "Friday",
+              "texte": "The quiz, to test what you know."
+            },
+            {
+              "nom": "Saturday",
+              "texte": "In season: a speciality, a tradition."
+            },
+            {
+              "nom": "Sunday",
+              "texte": "Did you know? A piece of French heritage."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Follow us so you don't miss a thing",
+          "texte": "And tell us in the comments what you'd like to see.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Welcome to ISFRAC.\n\nHere, French gastronomy takes centre stage every day: crafts, gestures, products and portraits of the people who keep it alive.\n\nEach day of the week has its own feature: a portrait on Monday, a gesture on Tuesday, a craft on Wednesday, a seasonal product on Thursday, a quiz on Friday, a seasonal speciality on Saturday and a \"did you know\" on Sunday.\n\nFollow us so you don't miss a thing, and tell us in the comments what you'd like to see.\n\n#frenchgastronomy #frenchcuisine #frenchpastry #bakery #foodcrafts #savoirfaire"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "أهلًا بكم",
+          "titre": "المطبخ الفرنسي، كل يوم",
+          "texte": "ISFRAC منصة إعلامية تحتفي بحِرف الطعام الفرنسية وبمن يصنعونها.",
+          "photo": "photo.jpg",
+          "credit": "صورة: herryway / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "ما ستجدونه هنا",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الحِرف",
+              "texte": "ما تتطلبه وما تنقله من خبرة."
+            },
+            {
+              "nom": "المهارات",
+              "texte": "تقنية واحدة، بشرح مبسّط."
+            },
+            {
+              "nom": "المنتجات",
+              "texte": "الموسم والمنشأ وطريقة الاستعمال."
+            },
+            {
+              "nom": "الوجوه",
+              "texte": "طهاة وحرفيون ومسيرتهم."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "أسبوع ISFRAC",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الاثنين",
+              "texte": "بورتريه: طاهٍ أو حرفيّ."
+            },
+            {
+              "nom": "الثلاثاء",
+              "texte": "المهارة: تقنية من تقنيات المهنة."
+            },
+            {
+              "nom": "الأربعاء",
+              "texte": "حرفة عن قرب."
+            },
+            {
+              "nom": "الخميس",
+              "texte": "منتج الموسم."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "أسبوع ISFRAC",
+          "debut": 5,
+          "elements": [
+            {
+              "nom": "الجمعة",
+              "texte": "اختبار لمعلوماتكم."
+            },
+            {
+              "nom": "السبت",
+              "texte": "من وحي الموسم: طبق وتقليد."
+            },
+            {
+              "nom": "الأحد",
+              "texte": "هل تعلمون؟ صفحة من تراث المطبخ الفرنسي."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "تابعونا حتى لا يفوتكم شيء",
+          "texte": "وأخبرونا في التعليقات بما تودّون رؤيته.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "أهلًا بكم في ISFRAC.\n\nهنا نحتفي بالمطبخ الفرنسي كل يوم: حِرف ومهارات ومنتجات، وبورتريهات لمن يصنعونه.\n\nلكل يوم من الأسبوع موعده: بورتريه يوم الاثنين، مهارة يوم الثلاثاء، حرفة يوم الأربعاء، منتج الموسم يوم الخميس، اختبار يوم الجمعة، طبق من وحي الموسم يوم السبت، و«هل تعلمون؟» يوم الأحد.\n\nتابعونا حتى لا يفوتكم شيء، وأخبرونا في التعليقات بما تودّون رؤيته.\n\n#المطبخ_الفرنسي #حلويات_فرنسية #شيف #فن_الطهي #حرف_الطعام"
+    }
+  },
+  "date": "2026-12-07",
+  "source_photo": "https://pixabay.com/photos/bread-croissant-food-breakfast-101636/"
+}
