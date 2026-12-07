@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-13",
+  "rubrique": "saviez-vous",
+  "sujet": "Le saviez-vous : Auguste Escoffier et l'organisation en brigade des cuisines",
+  "requete_photo": "chefs working restaurant kitchen",
+  "requete_photo_secours": "professional kitchen team cooking",
+  "mots_cles_photo": [
+    "brigade",
+    "cuisine",
+    "chef",
+    "restaurant",
+    "plating"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le saviez-vous",
+          "titre": "Pourquoi une cuisine fonctionne en brigade",
+          "texte": "Un cuisinier du XIXe siècle a donné son organisation à la cuisine professionnelle.",
+          "photo": "photo.jpg",
+          "credit": "Photo : subhro_vision / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Trois dates",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "1846",
+              "texte": "Naissance d'Auguste Escoffier à Villeneuve-Loubet, dans les Alpes-Maritimes."
+            },
+            {
+              "nom": "1903",
+              "texte": "Publication du Guide culinaire, qui rassemble recettes et techniques."
+            },
+            {
+              "nom": "1935",
+              "texte": "Décès du cuisinier à Monte-Carlo."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Un poste, un rôle",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Saucier",
+              "texte": "Il prépare les fonds et les sauces."
+            },
+            {
+              "nom": "Rôtisseur",
+              "texte": "Il cuit les viandes rôties et les grillades."
+            },
+            {
+              "nom": "Garde-manger",
+              "texte": "Il s'occupe des préparations froides."
+            },
+            {
+              "nom": "Pâtissier",
+              "texte": "Il réalise desserts et pâtes."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Et en cuisine, quel poste choisiriez-vous ?",
+          "texte": "Retrouvez chaque jour un fait de l'histoire de la gastronomie française.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Dans une cuisine de restaurant, chacun a son poste. Cette organisation en brigade doit beaucoup à Auguste Escoffier, cuisinier né en 1846 à Villeneuve-Loubet, dans les Alpes-Maritimes.\n\nÀ la fin du XIXe siècle, il structure le travail en parties : le saucier s'occupe des sauces, le rôtisseur des viandes rôties, le garde-manger des préparations froides, le pâtissier des desserts. Le service gagne en fluidité, les gestes en précision.\n\nEn 1903, il publie Le Guide culinaire, ouvrage de référence qui codifie recettes et techniques. Une partie de ce vocabulaire se retrouve encore dans les cuisines professionnelles d'aujourd'hui.\n\nEn cette période de repas de fête, une pensée pour toutes les mains qui travaillent en coulisses.\n\n#Gastronomie #CuisineFrancaise #Escoffier #Brigade #Patrimoine #SaviezVous"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Did you know?",
+          "titre": "Why professional kitchens run in brigades",
+          "texte": "A 19th-century French cook shaped how restaurant kitchens are organised.",
+          "photo": "photo.jpg",
+          "credit": "Photo: subhro_vision / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Three dates",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "1846",
+              "texte": "Auguste Escoffier is born in Villeneuve-Loubet, in the Alpes-Maritimes."
+            },
+            {
+              "nom": "1903",
+              "texte": "Le Guide culinaire is published, gathering recipes and techniques."
+            },
+            {
+              "nom": "1935",
+              "texte": "The chef dies in Monte-Carlo."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "One station, one role",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Saucier",
+              "texte": "Prepares stocks and sauces."
+            },
+            {
+              "nom": "Rôtisseur",
+              "texte": "Cooks roasts and grilled dishes."
+            },
+            {
+              "nom": "Garde-manger",
+              "texte": "Handles cold preparations."
+            },
+            {
+              "nom": "Pâtissier",
+              "texte": "Makes desserts and pastry."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which station would you take?",
+          "texte": "Every day, discover a story from French gastronomy.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "In a restaurant kitchen, everyone has a station. This brigade system owes a great deal to Auguste Escoffier, a French cook born in 1846 in Villeneuve-Loubet, in the Alpes-Maritimes.\n\nTowards the end of the 19th century, he organised the work into sections: the saucier looks after sauces, the rôtisseur roasted meats, the garde-manger cold dishes, and the pâtissier desserts. Service runs more smoothly, and each gesture becomes more precise.\n\nIn 1903 he published Le Guide culinaire, a reference book that set down recipes and techniques. Part of its vocabulary is still heard in professional kitchens today.\n\nAs holiday meals approach, spare a thought for all the hands working behind the scenes.\n\n#FrenchFood #Gastronomy #Escoffier #KitchenBrigade #CulinaryHeritage #DidYouKnow"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "هل تعلمون؟",
+          "titre": "لماذا يعمل المطبخ بنظام الفِرقة؟",
+          "texte": "طاهٍ فرنسي من القرن التاسع عشر رسم تنظيم المطابخ المهنية.",
+          "photo": "photo.jpg",
+          "credit": "صورة: subhro_vision / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "ثلاثة تواريخ",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "1846",
+              "texte": "ولادة أوغست إسكوفييه في فيلنوف-لوبي بمنطقة الألب البحرية."
+            },
+            {
+              "nom": "1903",
+              "texte": "صدور «دليل الطهي» الذي جمع الوصفات والتقنيات."
+            },
+            {
+              "nom": "1935",
+              "texte": "وفاة الطاهي في موناكو."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "لكل محطة دورها",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الصلصات",
+              "texte": "يُعدّ المرق والصلصات."
+            },
+            {
+              "nom": "المشويات",
+              "texte": "يتولّى اللحوم المشوية في الفرن وعلى النار."
+            },
+            {
+              "nom": "الأطباق الباردة",
+              "texte": "يحضّر الأطباق التي تُقدَّم باردة."
+            },
+            {
+              "nom": "الحلويات",
+              "texte": "يصنع الحلويات والعجائن."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "أي محطة تختارون في المطبخ؟",
+          "texte": "كل يوم، حكاية من تاريخ فن الطهي الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "في مطبخ المطعم، لكل واحد محطته. ويعود تنظيم العمل بنظام الفِرقة في جانب كبير منه إلى أوغست إسكوفييه، الطاهي الفرنسي المولود عام 1846 في فيلنوف-لوبي بمنطقة الألب البحرية.\n\nفي أواخر القرن التاسع عشر قسّم العمل إلى محطات: محطة للصلصات، وأخرى للّحوم المشوية، وثالثة للأطباق الباردة، ورابعة للحلويات. فصار سير الخدمة أكثر سلاسة، والحركات أدقّ.\n\nوفي عام 1903 نشر «دليل الطهي»، وهو مرجع دوّن الوصفات والتقنيات. ولا يزال جزء من مصطلحاته حاضرًا في المطابخ المهنية اليوم.\n\nومع اقتراب موائد الأعياد، نتذكّر الأيدي الكثيرة التي تعمل في الخلفية.\n\n#المطبخ_الفرنسي #فن_الطهي #إسكوفييه #تراث #هل_تعلمون"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/tea-tea-pot-smoke-india-morning-8083484/"
+}
