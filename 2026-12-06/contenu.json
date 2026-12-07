@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-06",
+  "rubrique": "saviez-vous",
+  "sujet": "Le saviez-vous : les étoiles du guide Michelin, nées en 1926",
+  "requete_photo": "chef hands plating dish",
+  "requete_photo_secours": "restaurant kitchen chef",
+  "mots_cles_photo": [
+    "chef",
+    "plating",
+    "dish",
+    "restaurant",
+    "kitchen"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le saviez-vous",
+          "titre": "Les étoiles Michelin sont nées en 1926",
+          "texte": "À l'origine, le guide Michelin était un livret offert aux automobilistes, pas un classement de tables.",
+          "photo": "photo.jpg",
+          "credit": "Photo : guillermomuro00 / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "En dates",
+          "elements": [
+            {
+              "nom": "1900",
+              "texte": "Premier guide Michelin, offert aux automobilistes : cartes, garages, hôtels."
+            },
+            {
+              "nom": "1926",
+              "texte": "L'étoile apparaît pour signaler les bonnes tables."
+            },
+            {
+              "nom": "1931",
+              "texte": "La hiérarchie à une, deux et trois étoiles est mise en place."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Aujourd'hui",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Une étoile",
+              "texte": "Une cuisine de grande qualité, qui mérite l'arrêt."
+            },
+            {
+              "nom": "Deux étoiles",
+              "texte": "Une cuisine d'excellence, qui mérite le détour."
+            },
+            {
+              "nom": "Trois étoiles",
+              "texte": "Une cuisine exceptionnelle, qui justifie le voyage."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Une table gravée dans votre mémoire ?",
+          "texte": "Racontez-la nous en commentaire.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Avant d'être une référence pour les tables, le guide Michelin était un petit livret offert aux automobilistes, publié pour la première fois en 1900.\n\nLes étoiles apparaissent en 1926 pour signaler les bonnes tables. Cinq ans plus tard, en 1931, la hiérarchie à une, deux et trois étoiles est en place.\n\nAujourd'hui encore, une étoile désigne une cuisine de grande qualité qui mérite l'arrêt, deux étoiles une cuisine d'excellence qui mérite le détour, trois étoiles une cuisine exceptionnelle qui justifie le voyage.\n\nUne table que vous avez gardée en mémoire ? Racontez-la en commentaire.\n\n#GastronomieFrancaise #GuideMichelin #HistoireDeLaCuisine #Patrimoine #CuisineFrancaise #Restaurant"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Did you know",
+          "titre": "Michelin stars date back to 1926",
+          "texte": "The Michelin guide began as a free booklet for motorists, not as a ranking of restaurants.",
+          "photo": "photo.jpg",
+          "credit": "Photo: guillermomuro00 / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "Key dates",
+          "elements": [
+            {
+              "nom": "1900",
+              "texte": "First Michelin guide, given free to motorists: maps, garages, hotels."
+            },
+            {
+              "nom": "1926",
+              "texte": "The star appears to flag good restaurants."
+            },
+            {
+              "nom": "1931",
+              "texte": "The one, two and three-star hierarchy is introduced."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Today",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "One star",
+              "texte": "High-quality cooking, worth a stop."
+            },
+            {
+              "nom": "Two stars",
+              "texte": "Excellent cooking, worth a detour."
+            },
+            {
+              "nom": "Three stars",
+              "texte": "Exceptional cuisine, worth a special journey."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "A table you still remember?",
+          "texte": "Tell us about it in the comments.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Before it became a reference for restaurants, the Michelin guide was a small booklet given to motorists, first published in 1900.\n\nThe stars appeared in 1926 to point out good tables. Five years later, in 1931, the hierarchy of one, two and three stars was in place.\n\nToday, one star still means high-quality cooking worth a stop, two stars excellent cooking worth a detour, and three stars exceptional cuisine worth a special journey.\n\nIs there a table you have never forgotten? Tell us about it in the comments.\n\n#FrenchFood #MichelinGuide #FoodHistory #FrenchCuisine #Gastronomy #Heritage"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "هل تعلمون؟",
+          "titre": "نجوم ميشلان ظهرت عام 1926",
+          "texte": "بدأ دليل ميشلان كراسةً مجانية للسائقين، لا تصنيفًا للمطاعم.",
+          "photo": "photo.jpg",
+          "credit": "صورة: guillermomuro00 / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "في تواريخ",
+          "elements": [
+            {
+              "nom": "1900",
+              "texte": "صدور أول دليل ميشلان مجانًا للسائقين: خرائط وورش ونُزُل."
+            },
+            {
+              "nom": "1926",
+              "texte": "ظهور النجمة للإشارة إلى المطاعم الجيدة."
+            },
+            {
+              "nom": "1931",
+              "texte": "اعتماد التدرّج من نجمة إلى نجمتين وثلاث نجوم."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "اليوم",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "نجمة واحدة",
+              "texte": "مطبخ رفيع الجودة يستحق التوقف."
+            },
+            {
+              "nom": "نجمتان",
+              "texte": "مطبخ ممتاز يستحق عناء الطريق."
+            },
+            {
+              "nom": "ثلاث نجوم",
+              "texte": "مطبخ استثنائي يستحق رحلة خاصة."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "مائدة بقيت في ذاكرتكم؟",
+          "texte": "شاركونا حكايتها في التعليقات.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "قبل أن يصبح مرجعًا للمطاعم، كان دليل ميشلان كراسة صغيرة تُقدَّم مجانًا للسائقين، وقد صدر أول مرة عام 1900.\n\nظهرت النجوم عام 1926 للإشارة إلى المطاعم الجيدة. وبعد خمس سنوات، في عام 1931، استقر التدرّج من نجمة إلى نجمتين إلى ثلاث نجوم.\n\nوحتى اليوم، تدل النجمة الواحدة على مطبخ رفيع الجودة يستحق التوقف، والنجمتان على مطبخ ممتاز يستحق عناء الطريق، والنجوم الثلاث على مطبخ استثنائي يستحق رحلة خاصة.\n\nهل من مائدة لا تزال في ذاكرتكم؟ شاركونا حكايتها في التعليقات.\n\n#المطبخ_الفرنسي #دليل_ميشلان #تاريخ_الطبخ #التراث #الطبخ #فرنسا"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/platting-food-michelin-fine-dining-4282017/"
+}
