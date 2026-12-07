@@ -1,16 +1,16 @@
 {
   "date": "2026-12-12",
   "rubrique": "saison",
-  "sujet": "De saison : les treize desserts de Provence, tradition de Noël",
-  "requete_photo": "Provence Christmas dried fruits table",
-  "requete_photo_secours": "Christmas dried fruits and nuts",
+  "sujet": "Les treize desserts de Provence",
+  "requete_photo": "Provencal Christmas nougat dried fruits",
+  "requete_photo_secours": "Christmas dried fruits table",
   "mots_cles_photo": [
-    "treize desserts",
-    "Provence",
-    "Noël",
-    "fruits secs",
     "nougat",
-    "pompe à l'huile"
+    "dried fruits",
+    "figs",
+    "almonds",
+    "Christmas",
+    "Provence"
   ],
   "comptes": {
     "fr": {
@@ -19,252 +19,147 @@
           "type": "couverture",
           "etiquette": "De saison",
           "titre": "Les treize desserts de Provence",
-          "texte": "La table de Noël provençale se termine par une tradition aussi simple que généreuse.",
+          "texte": "Le 24 décembre, la table provençale se referme sur une tradition à partager.",
           "photo": "photo.jpg",
-          "credit": "Photo : xtinefaustino / Pixabay"
+          "credit": "Photo : husien_pro / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "Le chiffre",
+          "chiffre": "13",
+          "titre": "desserts sur la table de Noël",
+          "texte": "Ils sont servis après le gros souper du 24 décembre : un pour le Christ, douze pour les apôtres, selon la tradition."
         },
         {
           "type": "liste",
-          "etiquette": "Les quatre mendiants",
+          "etiquette": "Sur la table",
           "debut": 1,
-          "elements": [
-            {
-              "nom": "Raisins secs",
-              "texte": "Un des fruits secs incontournables de la table."
-            },
-            {
-              "nom": "Figues sèches",
-              "texte": "Moelleuses, elles apportent une douceur de miel."
-            },
-            {
-              "nom": "Amandes",
-              "texte": "Croquantes, souvent servies entières."
-            },
-            {
-              "nom": "Noisettes",
-              "texte": "Leur goût rond complète le plateau."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "Et aussi",
-          "debut": 5,
           "elements": [
             {
               "nom": "Pompe à l'huile",
-              "texte": "Une brioche plate à l'huile d'olive et à la fleur d'oranger."
+              "texte": "Brioche plate à l'huile d'olive, parfumée à la fleur d'oranger."
+            },
+            {
+              "nom": "Quatre mendiants",
+              "texte": "Raisins secs, figues sèches, amandes et noisettes."
             },
             {
               "nom": "Nougats",
-              "texte": "Le blanc, tendre, et le noir, au miel caramélisé."
-            },
-            {
-              "nom": "Pâte de coing",
-              "texte": "Un fruit d'automne transformé en confiserie."
+              "texte": "Un blanc et un noir, tous deux préparés avec du miel et des amandes."
             },
             {
               "nom": "Fruits frais",
-              "texte": "Oranges, mandarines, poires : la récolte du moment."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "Le rituel",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "Le 24 décembre",
-              "texte": "Ils sont servis à la fin du repas de Noël."
-            },
-            {
-              "nom": "Treize",
-              "texte": "Un chiffre qui évoque le Christ et les douze apôtres."
-            },
-            {
-              "nom": "Trois jours",
-              "texte": "Ils restent traditionnellement sur la table jusqu'au 26."
+              "texte": "Pommes, poires, raisins ou melon d'hiver, selon les terroirs."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Quel dessert chez vous ?",
-          "texte": "Dites-nous lequel ne manque jamais sur votre table de fêtes.",
+          "titre": "Et chez vous, que sert-on ?",
+          "texte": "Dites-nous quel dessert ne manque jamais à votre table de Noël.",
           "bouton": "Suivre @isfrac_fr"
         }
       ],
-      "legende": "Dans de nombreux foyers provençaux, le repas du 24 décembre se termine par les treize desserts. Une tradition simple, qui réunit les produits de la région et de la saison.\n\nTreize, comme le Christ et les douze apôtres, selon l'usage. On y trouve les quatre mendiants (raisins secs, figues sèches, amandes, noisettes), la pompe à l'huile, des nougats blanc et noir, de la pâte de coing et des fruits frais.\n\nLes desserts restent traditionnellement sur la table pendant trois jours, et chacun goûte un peu de tout. La liste varie d'un village à l'autre, et c'est ce qui fait sa richesse.\n\nEt chez vous, quel dessert ne peut pas manquer à Noël ?\n\n#TreizeDesserts #Provence #NoelEnFrance #TraditionFrancaise #GastronomieFrancaise #DeSaison"
+      "legende": "Le soir du 24 décembre, en Provence, le repas de Noël s'achève par les treize desserts. Selon la tradition, ce nombre rappelle le Christ et les douze apôtres.\n\nSur la table, on trouve une pompe à l'huile parfumée à la fleur d'oranger, des nougats blanc et noir, des fruits frais et secs, des fruits confits, de la pâte de coing. La liste change d'un village à l'autre, parfois d'une famille à l'autre, et c'est ce qui la garde vivante.\n\nLes quatre mendiants (raisins secs, figues sèches, amandes, noisettes) évoquent, par leurs couleurs, la robe de quatre ordres religieux.\n\nUne tradition simple, faite de produits du terroir que chacun compose à sa façon. Et chez vous, qu'y a-t-il sur la table ?\n\n#TreizeDesserts #Provence #Noel #GastronomieFrancaise #TraditionsDeNoel #DeSaison"
     },
     "en": {
       "diapos": [
         {
           "type": "couverture",
           "etiquette": "In season",
-          "titre": "Provence's thirteen Christmas desserts",
-          "texte": "A Provençal Christmas meal ends with a tradition as simple as it is generous.",
+          "titre": "Provence's Thirteen Desserts",
+          "texte": "On December 24, the Provençal table ends with a tradition made for sharing.",
           "photo": "photo.jpg",
-          "credit": "Photo: xtinefaustino / Pixabay"
+          "credit": "Photo: husien_pro / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "The number",
+          "chiffre": "13",
+          "titre": "desserts on the Christmas table",
+          "texte": "They follow the gros souper on December 24: one for Christ, twelve for the apostles, as tradition has it."
         },
         {
           "type": "liste",
-          "etiquette": "The four mendicants",
+          "etiquette": "On the table",
           "debut": 1,
-          "elements": [
-            {
-              "nom": "Raisins",
-              "texte": "One of the dried fruits no table is without."
-            },
-            {
-              "nom": "Dried figs",
-              "texte": "Soft and honeyed in flavour."
-            },
-            {
-              "nom": "Almonds",
-              "texte": "Crunchy, often served whole."
-            },
-            {
-              "nom": "Hazelnuts",
-              "texte": "Their round flavour completes the plate."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "And also",
-          "debut": 5,
           "elements": [
             {
               "nom": "Pompe à l'huile",
               "texte": "A flat olive oil brioche scented with orange blossom."
             },
             {
-              "nom": "Nougats",
-              "texte": "White and tender, or black with caramelised honey."
+              "nom": "Four mendiants",
+              "texte": "Raisins, dried figs, almonds and hazelnuts."
             },
             {
-              "nom": "Quince paste",
-              "texte": "An autumn fruit turned into a sweet."
+              "nom": "Nougats",
+              "texte": "One white, one black, both made with honey and almonds."
             },
             {
               "nom": "Fresh fruit",
-              "texte": "Oranges, mandarins, pears: whatever is in season."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "The ritual",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "December 24",
-              "texte": "Served at the end of the Christmas Eve meal."
-            },
-            {
-              "nom": "Thirteen",
-              "texte": "A number recalling Christ and the twelve apostles."
-            },
-            {
-              "nom": "Three days",
-              "texte": "Traditionally left on the table until the 26th."
+              "texte": "Apples, pears, grapes or winter melon, depending on the region."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Which dessert is yours?",
-          "texte": "Tell us which one is never missing from your holiday table.",
+          "titre": "What's on your table?",
+          "texte": "Tell us which dessert is never missing from your Christmas table.",
           "bouton": "Follow @isfrac_en"
         }
       ],
-      "legende": "In many Provençal homes, the Christmas Eve meal ends with the thirteen desserts. It is a simple tradition built around the region's produce and the season.\n\nThirteen, as custom has it, for Christ and the twelve apostles. The table usually includes the four mendicants (raisins, dried figs, almonds, hazelnuts), pompe à l'huile, white and black nougat, quince paste and fresh fruit.\n\nThe desserts traditionally stay on the table for three days, and everyone tastes a little of everything. The list changes from one village to the next, which is part of its charm.\n\nWhat would you never leave off your Christmas table?\n\n#ThirteenDesserts #Provence #FrenchChristmas #FrenchTradition #FrenchGastronomy #InSeason"
+      "legende": "On the evening of December 24, a Christmas meal in Provence ends with the thirteen desserts. According to tradition, the number recalls Christ and the twelve apostles.\n\nOn the table you will find pompe à l'huile, a flat brioche scented with orange blossom, white and black nougat, fresh and dried fruit, candied fruit and quince paste. The list changes from village to village, sometimes from one family to the next, which keeps the custom alive.\n\nThe four mendiants (raisins, dried figs, almonds and hazelnuts) echo, through their colours, the habits of four religious orders.\n\nIt is a simple tradition built on local produce, and everyone composes it in their own way. What is on your table?\n\n#ThirteenDesserts #Provence #Christmas #FrenchFood #ChristmasTraditions #InSeason"
     },
     "ar": {
       "diapos": [
         {
           "type": "couverture",
-          "etiquette": "موسمنا",
-          "titre": "حلويات الميلاد الثلاث عشرة في بروفانس",
-          "texte": "تختتم مائدة الميلاد في بروفانس بتقليد بسيط وسخي.",
+          "etiquette": "حسب الموسم",
+          "titre": "حلويات بروفانس الثلاث عشرة",
+          "texte": "في 24 ديسمبر تُختتم المائدة البروفانسية بتقليد يُتقاسم مع الأحباب.",
           "photo": "photo.jpg",
-          "credit": "صورة: xtinefaustino / Pixabay"
+          "credit": "صورة: husien_pro / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "الرقم",
+          "chiffre": "13",
+          "titre": "حلوى على مائدة عيد الميلاد",
+          "texte": "تُقدَّم بعد العشاء الكبير ليلة 24 ديسمبر: واحدة للمسيح واثنتا عشرة للحواريين، وفق التقليد."
         },
         {
           "type": "liste",
-          "etiquette": "الأربعة التقليدية",
+          "etiquette": "على المائدة",
           "debut": 1,
           "elements": [
             {
-              "nom": "الزبيب",
-              "texte": "من الفواكه المجففة التي لا تغيب عن المائدة."
+              "nom": "بومب بالزيت",
+              "texte": "خبز محلى مسطح بزيت الزيتون ومعطّر بماء زهر البرتقال."
             },
             {
-              "nom": "التين المجفف",
-              "texte": "طري، بحلاوة تشبه العسل."
+              "nom": "المتسولون الأربعة",
+              "texte": "زبيب وتين مجفف ولوز وبندق."
             },
             {
-              "nom": "اللوز",
-              "texte": "مقرمش، ويُقدَّم غالبًا حبّات كاملة."
-            },
-            {
-              "nom": "البندق",
-              "texte": "نكهته المستديرة تكمل الطبق."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "وأيضًا",
-          "debut": 5,
-          "elements": [
-            {
-              "nom": "خبز الزيت",
-              "texte": "بريوش مسطح بزيت الزيتون وماء الزهر."
-            },
-            {
-              "nom": "النوغا",
-              "texte": "البيضاء الطرية، والسوداء بعسل مُكرمل."
-            },
-            {
-              "nom": "معجون السفرجل",
-              "texte": "فاكهة الخريف في صورة حلوى."
+              "nom": "النوغة",
+              "texte": "نوع أبيض وآخر أسود، يُحضَّر كلاهما بالعسل واللوز."
             },
             {
               "nom": "فاكهة طازجة",
-              "texte": "برتقال ويوسفي وإجاص من موسمها."
-            }
-          ]
-        },
-        {
-          "type": "liste",
-          "etiquette": "الطقس",
-          "debut": 1,
-          "elements": [
-            {
-              "nom": "24 ديسمبر",
-              "texte": "تُقدَّم في ختام عشاء ليلة الميلاد."
-            },
-            {
-              "nom": "ثلاث عشرة",
-              "texte": "عدد يرمز إلى المسيح وتلاميذه الاثني عشر."
-            },
-            {
-              "nom": "ثلاثة أيام",
-              "texte": "تبقى عادةً على المائدة حتى اليوم السادس والعشرين."
+              "texte": "تفاح وكمثرى وعنب أو شمام الشتاء، بحسب المنطقة."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "وما حلواكم المفضلة؟",
-          "texte": "شاركونا الحلوى التي لا تغيب عن مائدة أعيادكم.",
-          "bouton": "تابِعوا @isfrac_ar"
+          "titre": "وعلى مائدتكم، ماذا يُقدَّم؟",
+          "texte": "شاركونا الحلوى التي لا تغيب عن مائدة العيد عندكم.",
+          "bouton": "تابعوا @isfrac_ar"
         }
       ],
-      "legende": "في كثير من بيوت بروفانس، يُختتم عشاء 24 ديسمبر بحلويات الميلاد الثلاث عشرة. تقليد بسيط يجمع منتجات المنطقة وثمار الموسم.\n\nالعدد ثلاثة عشر يرمز، بحسب العرف، إلى المسيح وتلاميذه الاثني عشر. وتضم المائدة عادةً الفواكه الأربع التقليدية (الزبيب والتين المجفف واللوز والبندق)، وخبز الزيت، والنوغا البيضاء والسوداء، ومعجون السفرجل، وفاكهة طازجة.\n\nتبقى الحلويات على المائدة ثلاثة أيام في العادة، ويتذوق كل واحد منها قليلًا. وتختلف القائمة من قرية إلى أخرى، وهذا ما يمنحها غناها.\n\nوأنتم، ما الحلوى التي لا تغيب عن مائدة الميلاد عندكم؟\n\n#حلويات_الميلاد #بروفانس #المطبخ_الفرنسي #تقاليد_فرنسية #ذوق_فرنسي"
+      "legende": "مساء 24 ديسمبر، تُختتم وجبة عيد الميلاد في بروفانس بالحلويات الثلاث عشرة. وفق التقليد، يذكّر هذا العدد بالمسيح وحواريّيه الاثني عشر.\n\nعلى المائدة نجد خبز البومب بالزيت المعطّر بماء زهر البرتقال، والنوغة البيضاء والسوداء، وفاكهة طازجة وأخرى مجففة، وفاكهة مسكّرة ومعجون السفرجل. تختلف القائمة من قرية إلى أخرى، وأحيانًا من عائلة إلى أخرى، وهذا ما يُبقي التقليد حيًّا.\n\nأما «المتسولون الأربعة» (الزبيب والتين المجفف واللوز والبندق) فتذكّر ألوانها بأثواب أربع طوائف دينية.\n\nتقليد بسيط قوامه منتجات الأرض، ولكل بيت طريقته في تركيبه. فماذا على مائدتكم؟\n\n#حلويات_بروفانس #بروفانس #عيد_الميلاد #المطبخ_الفرنسي #تقاليد #حسب_الموسم"
     }
   },
-  "source_photo": "https://pixabay.com/photos/apple-pie-afternoon-tea-table-setup-10071302/"
+  "source_photo": "https://pixabay.com/photos/dates-dried-fruit-silver-tray-10260413/"
 }
