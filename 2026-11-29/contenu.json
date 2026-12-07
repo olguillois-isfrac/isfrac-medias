@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-29",
+  "rubrique": "saviez-vous",
+  "sujet": "Le repas gastronomique des Français, inscrit au patrimoine culturel immatériel de l'UNESCO en 2010",
+  "requete_photo": "hands serving festive dinner table",
+  "requete_photo_secours": "family dinner table",
+  "mots_cles_photo": [
+    "table",
+    "repas",
+    "fête",
+    "famille",
+    "plats"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le saviez-vous",
+          "titre": "Le repas des Français, patrimoine UNESCO",
+          "texte": "Depuis 2010, l'UNESCO reconnaît le repas gastronomique des Français comme patrimoine culturel immatériel.",
+          "photo": "photo.jpg",
+          "credit": "Photo : pau_noia0 / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "En dates",
+          "elements": [
+            {
+              "nom": "2003",
+              "texte": "L'UNESCO adopte la Convention pour la sauvegarde du patrimoine culturel immatériel."
+            },
+            {
+              "nom": "2006",
+              "texte": "La Convention entre en vigueur, après sa ratification par trente États."
+            },
+            {
+              "nom": "2010",
+              "texte": "Le repas gastronomique des Français est inscrit sur la liste représentative, le 16 novembre."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Aujourd'hui",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Quatre plats",
+              "texte": "Un menu structuré : au moins quatre plats, de l'entrée au dessert."
+            },
+            {
+              "nom": "Bons produits",
+              "texte": "Des produits choisis, de préférence locaux, pour des saveurs harmonieuses."
+            },
+            {
+              "nom": "Art de la table",
+              "texte": "Une table soignée, des gestes et une conversation : un moment partagé."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Quel repas vous a marqué ?",
+          "texte": "Racontez-nous un repas de fête dont vous vous souvenez encore.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Depuis le 16 novembre 2010, le repas gastronomique des Français figure sur la liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO.\n\nCe qui est reconnu n'est ni une recette ni un plat, mais une pratique sociale : se réunir pour célébrer les moments importants de la vie, autour d'un menu structuré, de produits choisis avec soin et d'une table soignée.\n\nSelon l'UNESCO, ce repas comprend au moins quatre plats, de l'entrée au dessert, et renforce le lien social. À l'approche des fêtes de fin d'année, c'est une belle occasion d'y penser.\n\nSource : UNESCO, liste représentative du patrimoine culturel immatériel.\n\n#gastronomiefrancaise #patrimoine #UNESCO #repasdefete #savoirfaire #artdelatable"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Did you know",
+          "titre": "The French meal, a UNESCO heritage",
+          "texte": "Since 2010, UNESCO has recognised the gastronomic meal of the French as intangible cultural heritage.",
+          "photo": "photo.jpg",
+          "credit": "Photo: pau_noia0 / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "Key dates",
+          "elements": [
+            {
+              "nom": "2003",
+              "texte": "UNESCO adopts the Convention for the Safeguarding of the Intangible Cultural Heritage."
+            },
+            {
+              "nom": "2006",
+              "texte": "The Convention comes into force once thirty states have ratified it."
+            },
+            {
+              "nom": "2010",
+              "texte": "The gastronomic meal of the French joins the Representative List on 16 November."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Today",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Four courses",
+              "texte": "A structured menu: at least four courses, from starter to dessert."
+            },
+            {
+              "nom": "Good produce",
+              "texte": "Carefully chosen ingredients, preferably local, for harmonious flavours."
+            },
+            {
+              "nom": "The table",
+              "texte": "A well-laid table, gestures and conversation: a moment to share."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which meal stayed with you?",
+          "texte": "Tell us about a festive meal you still remember.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Since 16 November 2010, the gastronomic meal of the French has been on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.\n\nWhat is recognised is neither a recipe nor a single dish, but a social practice: gathering to mark the important moments of life around a structured menu, carefully chosen ingredients and a well-set table.\n\nAccording to UNESCO, this meal includes at least four courses, from starter to dessert, and strengthens social bonds. With the festive season approaching, it is a good moment to think about it.\n\nSource: UNESCO, Representative List of the Intangible Cultural Heritage of Humanity.\n\n#frenchgastronomy #heritage #UNESCO #festivemeal #savoirfaire #tablearts"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "هل تعلم؟",
+          "titre": "الوجبة الفرنسية تراث عالمي",
+          "texte": "منذ عام 2010، تعترف اليونسكو بالوجبة الغاسترونومية للفرنسيين تراثًا ثقافيًا غير مادي.",
+          "photo": "photo.jpg",
+          "credit": "صورة: pau_noia0 / Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "في تواريخ",
+          "elements": [
+            {
+              "nom": "2003",
+              "texte": "اعتماد اتفاقية اليونسكو لصون التراث الثقافي غير المادي."
+            },
+            {
+              "nom": "2006",
+              "texte": "دخول الاتفاقية حيز التنفيذ بعد مصادقة ثلاثين دولة عليها."
+            },
+            {
+              "nom": "2010",
+              "texte": "إدراج الوجبة الغاسترونومية للفرنسيين في القائمة التمثيلية في 16 نوفمبر."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "اليوم",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "أربعة أطباق",
+              "texte": "قائمة منظمة تضم أربعة أطباق على الأقل، من المقبلات إلى الحلوى."
+            },
+            {
+              "nom": "منتجات جيدة",
+              "texte": "مكونات مختارة بعناية، محلية ما أمكن، لنكهات متناغمة."
+            },
+            {
+              "nom": "فن المائدة",
+              "texte": "مائدة مرتبة وحديث ودود: لحظة تُقتسم مع الآخرين."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "أي وجبة بقيت في ذاكرتك؟",
+          "texte": "شاركونا وجبة احتفالية ما زلتم تذكرونها.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "منذ 16 نوفمبر 2010، تحتل الوجبة الغاسترونومية للفرنسيين مكانها في القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية لدى اليونسكو.\n\nما جرى الاعتراف به ليس وصفة ولا طبقًا واحدًا، بل ممارسة اجتماعية: أن يجتمع الناس للاحتفاء بلحظات الحياة المهمة حول قائمة طعام منظمة، ومكونات مختارة بعناية، ومائدة مرتبة.\n\nوبحسب اليونسكو، تضم هذه الوجبة أربعة أطباق على الأقل، من المقبلات إلى الحلوى، وتعزز الروابط الاجتماعية. ومع اقتراب أعياد نهاية السنة، تستحق هذه اللحظات أن نتأمل فيها.\n\nالمصدر: اليونسكو، القائمة التمثيلية للتراث الثقافي غير المادي للإنسانية.\n\n#المطبخ_الفرنسي #تراث #اليونسكو #مائدة #غاسترونومية #isfrac"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/wine-glass-pour-red-wine-bottle-850337/"
+}
