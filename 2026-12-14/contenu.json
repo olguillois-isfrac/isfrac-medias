@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-14",
+  "rubrique": "portrait",
+  "sujet": "Le portrait : pâtissier, la précision qui régale (métier, saison de la bûche de Noël)",
+  "requete_photo": "pastry chef piping cream",
+  "requete_photo_secours": "hands decorating cake",
+  "mots_cles_photo": [
+    "pâtissier",
+    "bûche",
+    "crème",
+    "atelier",
+    "Noël"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le portrait",
+          "titre": "Pâtissier : la précision qui régale",
+          "texte": "En décembre, son atelier tourne autour de la bûche et des desserts de fête.",
+          "photo": "photo.jpg",
+          "credit": "Photo : ivyeirlys / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ce que demande le métier",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Précision",
+              "texte": "Les grammes et les degrés comptent autant que la main."
+            },
+            {
+              "nom": "Patience",
+              "texte": "Pâtes, crèmes et biscuits ont besoin de leur temps de repos."
+            },
+            {
+              "nom": "Régularité",
+              "texte": "Même gâteau, même résultat, jour après jour."
+            },
+            {
+              "nom": "Sens du détail",
+              "texte": "Un nappage lisse, un décor net, une coupe franche."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "La bûche en quatre gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Biscuit",
+              "texte": "Une pâte légère, cuite en fine plaque."
+            },
+            {
+              "nom": "Garniture",
+              "texte": "Crème au beurre, ganache ou crème légère, étalée avec régularité."
+            },
+            {
+              "nom": "Roulage",
+              "texte": "Le biscuit se roule serré, sans se fendre."
+            },
+            {
+              "nom": "Décor",
+              "texte": "Écorce de crème, givre de sucre glace : le dressage fait la bûche."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Quel dessert fait votre Noël ?",
+          "texte": "Racontez-le en commentaire, nous présenterons bientôt un autre métier.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Derrière chaque bûche de Noël, il y a un pâtissier qui a pesé, cuit, refroidi, garni et décoré avec la même attention. Ce portrait est celui d'un métier plus que d'une personne : celui de l'exactitude au service du plaisir.\n\nEn décembre, l'atelier change de rythme. Le biscuit roulé, la crème au beurre ou la ganache, le décor de sucre : chaque étape demande de la précision et un temps de repos que rien ne remplace.\n\nPrécision, patience, régularité et sens du détail : ces qualités se voient dans la finition d'un gâteau autant qu'elles se goûtent.\n\nQuel dessert fait votre Noël ? Racontez-le en commentaire.\n\n#Patisserie #BucheDeNoel #GastronomieFrancaise #SavoirFaire #Noel #ISFRAC"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Portrait",
+          "titre": "The pastry chef: precision you can taste",
+          "texte": "In December, the workshop revolves around the Christmas log and festive desserts.",
+          "photo": "photo.jpg",
+          "credit": "Photo: ivyeirlys / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "What the craft demands",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Precision",
+              "texte": "Grams and degrees matter as much as a steady hand."
+            },
+            {
+              "nom": "Patience",
+              "texte": "Doughs, creams and sponges all need time to rest."
+            },
+            {
+              "nom": "Consistency",
+              "texte": "The same cake, the same result, day after day."
+            },
+            {
+              "nom": "Eye for detail",
+              "texte": "A smooth glaze, a clean finish, a sharp cut."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "The Christmas log in four steps",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Sponge",
+              "texte": "A light batter baked in a thin sheet."
+            },
+            {
+              "nom": "Filling",
+              "texte": "Buttercream, ganache or light cream, spread evenly."
+            },
+            {
+              "nom": "Rolling",
+              "texte": "The sponge is rolled tightly, without cracking."
+            },
+            {
+              "nom": "Decoration",
+              "texte": "A bark of cream, a dusting of icing sugar: the finish makes the log."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which dessert makes your Christmas?",
+          "texte": "Tell us in the comments. Another craft is coming soon.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Behind every Christmas log, there is a pastry chef who weighed, baked, cooled, filled and decorated with the same care. This portrait is of a craft rather than one person: precision in the service of pleasure.\n\nDecember changes the rhythm of the workshop. A rolled sponge, buttercream or ganache, a dusting of icing sugar: each step calls for accuracy and for resting time that nothing can replace.\n\nPrecision, patience, consistency and an eye for detail show in the finish of a cake as much as they can be tasted.\n\nWhich dessert makes your Christmas? Tell us in the comments.\n\n#Patisserie #YuleLog #FrenchCuisine #Craftsmanship #Christmas #ISFRAC"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "بورتريه",
+          "titre": "الحلواني: دقّة تُتذوَّق",
+          "texte": "في ديسمبر، تدور الورشة حول جذع الميلاد وحلويات الأعياد.",
+          "photo": "photo.jpg",
+          "credit": "صورة: ivyeirlys / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "ما تتطلبه الحرفة",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الدقة",
+              "texte": "الغرامات والدرجات تهمّ بقدر ما تهمّ اليد."
+            },
+            {
+              "nom": "الصبر",
+              "texte": "العجين والكريمة والبسكويت تحتاج إلى وقت للراحة."
+            },
+            {
+              "nom": "الانتظام",
+              "texte": "الحلوى نفسها والنتيجة نفسها يومًا بعد يوم."
+            },
+            {
+              "nom": "عين للتفاصيل",
+              "texte": "طبقة ناعمة، وزينة نظيفة، وقطعة واضحة."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "جذع الميلاد في أربع حركات",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "البسكويت",
+              "texte": "عجينة خفيفة تُخبز في طبقة رقيقة."
+            },
+            {
+              "nom": "الحشوة",
+              "texte": "كريمة الزبدة أو الغاناش أو كريمة خفيفة، تُفرد بانتظام."
+            },
+            {
+              "nom": "اللفّ",
+              "texte": "يُلفّ البسكويت بإحكام دون أن يتشقق."
+            },
+            {
+              "nom": "الزينة",
+              "texte": "قشرة من الكريمة وسكر ناعم: التقديم هو ما يصنع الجذع."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "أي حلوى تصنع عيدكم؟",
+          "texte": "شاركونا في التعليقات، وسنقدّم قريبًا حرفة أخرى.",
+          "bouton": "تابعونا @isfrac_ar"
+        }
+      ],
+      "legende": "خلف كل جذع ميلاد (بوش دي نويل) حلواني وزن وخبز وبرّد وحشا وزيّن بالعناية نفسها. هذه البطاقة ليست عن شخص بعينه، بل عن حرفة كاملة: الدقة في خدمة المتعة.\n\nفي ديسمبر يتغيّر إيقاع الورشة. بسكويت يُلفّ، وكريمة زبدة أو غاناش، وطبقة خفيفة من السكر الناعم: كل مرحلة تتطلب دقة ووقتًا للراحة لا بديل عنه.\n\nالدقة والصبر والانتظام وعين ترى التفاصيل: صفات تظهر في إتقان الحلوى بقدر ما تُتذوَّق.\n\nأي حلوى تصنع عيد الميلاد عندكم؟ شاركونا في التعليقات.\n\n#حلويات #بوش_دي_نويل #المطبخ_الفرنسي #حرفة #عيد_الميلاد #ISFRAC"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/shanghai-cupcakes-sieve-sugar-5978060/"
+}
