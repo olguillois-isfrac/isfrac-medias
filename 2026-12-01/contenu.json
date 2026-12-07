@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-01",
+  "rubrique": "geste",
+  "sujet": "Le geste : ouvrir une huître",
+  "requete_photo": "hands opening oyster knife",
+  "requete_photo_secours": "fresh oysters on ice",
+  "mots_cles_photo": [
+    "oyster",
+    "knife",
+    "hands",
+    "shell",
+    "ice"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le geste",
+          "titre": "Ouvrir une huître",
+          "texte": "Un geste de saison pour les tables de fin d'année : précis, simple, à la portée de tous.",
+          "photo": "photo.jpg",
+          "credit": "Photo : cskkkk / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 1,
+          "titre": "Caler l'huître",
+          "texte": "Tenez-la dans un torchon, coquille creuse dessous, charnière tournée vers vous. La main qui tient reste toujours à l'écart de la lame."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 2,
+          "titre": "Forcer la charnière",
+          "texte": "Enfoncez la pointe du couteau dans la charnière et tournez le poignet jusqu'à ce que la coquille cède. C'est la rotation qui ouvre, pas la force."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 3,
+          "titre": "Sectionner le muscle",
+          "texte": "Glissez la lame le long de la coquille plate pour couper le muscle qui la retient, puis retirez le couvercle."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 4,
+          "titre": "Détacher la chair",
+          "texte": "Passez la lame sous l'huître pour la décoller, sans renverser son eau. Retirez les éventuels éclats de coquille avant de servir."
+        },
+        {
+          "type": "fin",
+          "titre": "Et vous, l'avez-vous déjà tenté ?",
+          "texte": "Chaque jour, un geste, un produit ou un mot de la gastronomie française.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Décembre approche, et avec lui les plateaux de fruits de mer des repas de fête. Ouvrir une huître est un geste que l'on apprend en quelques essais, à condition de respecter quelques principes.\n\nTout tient dans la position et la rotation. L'huître est calée dans un torchon, côté creux dessous. La pointe du couteau entre dans la charnière, puis le poignet tourne : la coquille cède sans effort excessif.\n\nIl reste à couper le muscle sous la coquille plate, puis à détacher la chair en conservant son eau. Un dernier regard pour écarter les petits éclats, et l'huître est prête à être servie.\n\nPrenez toujours un couteau à huître, à lame courte et robuste, et un torchon épais : la main qui tient ne doit jamais se trouver dans la trajectoire de la lame.\n\n#ISFRAC #gestetechnique #huitre #cuisinefrancaise #gastronomie #tablesdefete"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The technique",
+          "titre": "Opening an oyster",
+          "texte": "A seasonal skill for year-end tables: precise, simple, and within everyone's reach.",
+          "photo": "photo.jpg",
+          "credit": "Photo: cskkkk / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 1,
+          "titre": "Steady the oyster",
+          "texte": "Hold it in a folded cloth, rounded shell down, hinge pointing towards you. Keep the holding hand well clear of the blade."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 2,
+          "titre": "Work the hinge",
+          "texte": "Push the tip of the knife into the hinge and twist your wrist until the shell gives way. Twisting opens it, not brute force."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 3,
+          "titre": "Cut the muscle",
+          "texte": "Slide the blade along the flat upper shell to cut the muscle holding it shut, then lift off the lid."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 4,
+          "titre": "Free the oyster",
+          "texte": "Run the blade under the oyster to loosen it, without spilling its liquor. Pick out any shell fragments before serving."
+        },
+        {
+          "type": "fin",
+          "titre": "Have you ever tried it?",
+          "texte": "Every day, a technique, a product or a word from French gastronomy.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "December is almost here, and with it the seafood platters of the festive table. Opening an oyster takes only a few attempts to learn, as long as a few principles are respected.\n\nEverything rests on position and rotation. The oyster is wedged in a cloth, rounded side down. The knife tip goes into the hinge, then the wrist turns: the shell yields without excessive force.\n\nNext, cut the muscle under the flat shell and free the oyster while keeping its liquor. One last check for stray fragments, and it is ready to serve.\n\nAlways use a proper oyster knife with a short, sturdy blade, and a thick cloth: the holding hand should never sit in the path of the blade.\n\n#ISFRAC #FrenchCuisine #oysters #cookingtechnique #gastronomy #festivefood"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الحركة",
+          "titre": "كيف تُفتح المحارة",
+          "texte": "حركة تناسب موائد نهاية السنة: دقيقة وبسيطة وفي متناول الجميع.",
+          "photo": "photo.jpg",
+          "credit": "صورة: cskkkk / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 1,
+          "titre": "ثبّتوا المحارة",
+          "texte": "أمسكوها بمنشفة، والقشرة المقعّرة إلى الأسفل والمفصل في اتجاهكم. وأبعدوا اليد الماسكة عن مسار السكين."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 2,
+          "titre": "أدخلوا الرأس في المفصل",
+          "texte": "أدخلوا رأس السكين في المفصل وأدِيروا المعصم حتى تنفتح القشرة. الفتح يأتي من الدوران لا من القوة."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 3,
+          "titre": "اقطعوا العضلة",
+          "texte": "مرّروا الشفرة على القشرة العلوية المسطحة لقطع العضلة التي تُبقيها مغلقة، ثم ارفعوا الغطاء."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 4,
+          "titre": "افصلوا اللحم عن القشرة",
+          "texte": "مرّروا الشفرة تحت المحارة لفصلها دون سكب مائها، وأزيلوا أي شظايا قشرة قبل التقديم."
+        },
+        {
+          "type": "fin",
+          "titre": "هل جرّبتموها من قبل؟",
+          "texte": "كل يوم، حركة أو منتج أو كلمة من عالم فن الطهي الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "يقترب شهر ديسمبر، وتقترب معه أطباق المأكولات البحرية على موائد الأعياد. وفتح المحارة حركة تُتقَن بعد محاولات قليلة، شرط احترام بعض المبادئ.\n\nيعتمد كل شيء على وضعية اليد والدوران. تُثبَّت المحارة في منشفة والجهة المقعّرة إلى الأسفل. يدخل رأس السكين في المفصل ثم يدور المعصم، فتنفتح القشرة دون جهد مفرط.\n\nبعد ذلك تُقطع العضلة تحت القشرة المسطحة، ثم يُفصل اللحم مع الحفاظ على مائه. وبعد نظرة أخيرة لإزالة الشظايا الصغيرة تصبح المحارة جاهزة للتقديم.\n\nاستعملوا دائماً سكين محار بشفرة قصيرة متينة ومنشفة سميكة، ولا تضعوا اليد الماسكة في مسار الشفرة.\n\n#ISFRAC #المطبخ_الفرنسي #المحار #فن_الطهي #حركات_الطهاة #موائد_الأعياد"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/raw-oyster-seafood-clam-food-fresh-7679167/"
+}
