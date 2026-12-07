@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-09",
+  "rubrique": "metier",
+  "sujet": "Le chocolatier : un métier de précision à l'approche de Noël",
+  "requete_photo": "chocolatier hands tempering chocolate",
+  "mots_cles_photo": [
+    "chocolatier",
+    "chocolate",
+    "truffles",
+    "workshop",
+    "Christmas"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Un métier",
+          "titre": "Chocolatier : l'art de la précision",
+          "texte": "Un artisan qui domine une matière aussi délicate que gourmande.",
+          "photo": "photo.jpg",
+          "credit": "Photo : 526663 / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ce que le métier demande",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Patience",
+              "texte": "Chaque étape a son temps de repos."
+            },
+            {
+              "nom": "Précision",
+              "texte": "Quelques degrés suffisent à changer le résultat."
+            },
+            {
+              "nom": "Sens du goût",
+              "texte": "Équilibrer amertume, douceur et texture."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Tempérer",
+              "texte": "Fondre, refroidir, réchauffer pour un chocolat brillant."
+            },
+            {
+              "nom": "Mouler",
+              "texte": "Tapisser les moules d'une fine couche de chocolat."
+            },
+            {
+              "nom": "Ganacher",
+              "texte": "Émulsionner chocolat et crème en une pâte lisse."
+            },
+            {
+              "nom": "Enrober",
+              "texte": "Plonger puis déposer chaque bonbon, un à un."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses produits emblématiques",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Truffes",
+              "texte": "Boules de ganache roulées dans le cacao."
+            },
+            {
+              "nom": "Mendiants",
+              "texte": "Palets de chocolat garnis de fruits secs."
+            },
+            {
+              "nom": "Orangettes",
+              "texte": "Écorces d'orange confites enrobées de chocolat."
+            },
+            {
+              "nom": "Rochers",
+              "texte": "Bouchées croquantes de praliné et de fruits secs."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Quel est votre chocolat de fête ?",
+          "texte": "Dites-nous en commentaire celui que vous attendez chaque hiver.",
+          "bouton": "Suivre @isfrac"
+        }
+      ],
+      "legende": "À quelques semaines de Noël, les vitrines des chocolatiers se garnissent de mendiants, d'orangettes et de truffes. Derrière ces douceurs, un métier de patience et de rigueur. Le chocolatier travaille une matière sensible à la température et au geste : il la fait fondre, la refroidit, la réchauffe avec soin pour obtenir un chocolat brillant, net à la cassure. Il prépare ses ganaches, remplit ses moules, enrobe ses bonbons un à un. En boutique, il conseille, fait goûter et aide à composer la boîte que l'on offrira. Et vous, quel chocolat de fête attendez-vous chaque année ? Dites-le en commentaire. #chocolatier #chocolat #gastronomiefrançaise #métiersdebouche #Noël #artisanat"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "A craft",
+          "titre": "The chocolatier: precision at work",
+          "texte": "An artisan who masters a material as delicate as it is delicious.",
+          "photo": "photo.jpg",
+          "credit": "Photo: 526663 / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "What the craft demands",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Patience",
+              "texte": "Every stage has its own resting time."
+            },
+            {
+              "nom": "Precision",
+              "texte": "A few degrees can change the result."
+            },
+            {
+              "nom": "A fine palate",
+              "texte": "Balancing bitterness, sweetness and texture."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "The gestures",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Tempering",
+              "texte": "Melt, cool and rewarm for a glossy finish."
+            },
+            {
+              "nom": "Moulding",
+              "texte": "Coat each mould with a thin layer of chocolate."
+            },
+            {
+              "nom": "Ganache",
+              "texte": "Emulsify chocolate and cream into a smooth paste."
+            },
+            {
+              "nom": "Enrobing",
+              "texte": "Dip and set each chocolate, one by one."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Emblematic products",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Truffles",
+              "texte": "Balls of ganache rolled in cocoa powder."
+            },
+            {
+              "nom": "Mendiants",
+              "texte": "Chocolate discs topped with dried fruit and nuts."
+            },
+            {
+              "nom": "Orangettes",
+              "texte": "Candied orange peel coated in chocolate."
+            },
+            {
+              "nom": "Rochers",
+              "texte": "Crunchy bites of praline and nuts."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which festive chocolate is yours?",
+          "texte": "Tell us in the comments which one you look forward to each winter.",
+          "bouton": "Follow @isfrac.en"
+        }
+      ],
+      "legende": "A few weeks before Christmas, French chocolatiers fill their windows with mendiants, orangettes and truffles. Behind these treats lies a craft of patience and rigour. The chocolatier works with a material that responds to temperature and to touch: it is melted, cooled and gently rewarmed to give a glossy chocolate with a clean snap. Ganaches are prepared, moulds are filled, and each chocolate is coated by hand, one at a time. In the shop, the chocolatier advises, offers tastings and helps compose the box you will give. Which festive chocolate do you look forward to every year? Tell us in the comments. #chocolatier #chocolate #frenchgastronomy #frenchfood #Christmas #craftsmanship"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "مهنة",
+          "titre": "صانع الشوكولاتة: فنّ الدقة",
+          "texte": "حِرفيّ يتقن مادة رقيقة بقدر ما هي لذيذة.",
+          "photo": "photo.jpg",
+          "credit": "صورة: 526663 / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "ما تتطلبه المهنة",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الصبر",
+              "texte": "لكل مرحلة وقتها الذي لا يُختصر."
+            },
+            {
+              "nom": "الدقة",
+              "texte": "بضع درجات كافية لتغيير النتيجة."
+            },
+            {
+              "nom": "الذائقة",
+              "texte": "موازنة المرارة والحلاوة والقوام."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "حركاته",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "التقسية",
+              "texte": "إذابة وتبريد وإعادة تسخين لتلمع الشوكولاتة."
+            },
+            {
+              "nom": "التقولب",
+              "texte": "تغطية القوالب بطبقة رقيقة من الشوكولاتة."
+            },
+            {
+              "nom": "الغاناش",
+              "texte": "مزج الشوكولاتة والقشدة في عجينة ناعمة."
+            },
+            {
+              "nom": "التغطيس",
+              "texte": "تغطية كل قطعة على حدة بالشوكولاتة."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "منتجاته المميزة",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الترفل",
+              "texte": "كرات غاناش مدحرجة في مسحوق الكاكاو."
+            },
+            {
+              "nom": "المندیان",
+              "texte": "أقراص شوكولاتة تزيّنها الفواكه المجففة والمكسرات."
+            },
+            {
+              "nom": "أورنجيت",
+              "texte": "قشور برتقال مسكّرة مغطاة بالشوكولاتة."
+            },
+            {
+              "nom": "الروشيه",
+              "texte": "لقيمات مقرمشة من البرالين والمكسرات."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "ما شوكولاتتكم في الأعياد؟",
+          "texte": "شاركونا في التعليقات الشوكولاتة التي تنتظرونها كل شتاء.",
+          "bouton": "تابعوا @isfrac.ar"
+        }
+      ],
+      "legende": "قبل أسابيع من عيد الميلاد، تمتلئ واجهات صانعي الشوكولاتة في فرنسا بالمندیان والأورنجيت والترفل. وخلف هذه الحلويات مهنة تقوم على الصبر والدقة. يعمل صانع الشوكولاتة بمادة تتأثر بالحرارة وبحركة اليد، فيذيبها ويبرّدها ثم يعيد تسخينها بعناية ليحصل على شوكولاتة لامعة وقرمشة نظيفة عند الكسر. يحضّر الغاناش، ويملأ القوالب، ويغطّي كل قطعة بيده. وفي المحل ينصح الزبائن ويدعوهم إلى التذوق ويساعدهم على تنسيق علبة تصلح هدية. وأنتم، أي شوكولاتة تنتظرونها كل عام في الأعياد؟ شاركونا في التعليقات. #شوكولاتة #صانع_الشوكولاتة #فن_الطبخ_الفرنسي #مهن_الطهي #عيد_الميلاد #حرفة"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/cocoa-beans-hands-sack-cocoa-cacao-499970/"
+}
