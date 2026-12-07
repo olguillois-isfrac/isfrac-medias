@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-26",
+  "rubrique": "produit",
+  "sujet": "Le produit : la châtaigne d'Ardèche AOP",
+  "requete_photo": "hands peeling roasted chestnuts",
+  "requete_photo_secours": "chestnuts autumn basket",
+  "mots_cles_photo": [
+    "châtaigne",
+    "Ardèche",
+    "automne",
+    "marron",
+    "récolte"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le produit",
+          "titre": "La châtaigne d'Ardèche AOP",
+          "texte": "Le fruit d'automne des Cévennes ardéchoises, de la poêle à la pâtisserie.",
+          "photo": "photo.jpg",
+          "credit": "Photo : ozaytseva / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "La fiche",
+          "elements": [
+            {
+              "nom": "Saison",
+              "texte": "Récolte d'octobre à novembre"
+            },
+            {
+              "nom": "Origine",
+              "texte": "Ardèche, Auvergne-Rhône-Alpes"
+            },
+            {
+              "nom": "Signe de qualité",
+              "texte": "AOP Châtaigne d'Ardèche"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "En cuisine",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Farine",
+              "texte": "Moulue, elle parfume pains, crêpes et gâteaux moelleux."
+            },
+            {
+              "nom": "Confiserie",
+              "texte": "Confite au sirop, elle devient marron glacé ou crème de marrons."
+            },
+            {
+              "nom": "Plat de fête",
+              "texte": "Entière, elle accompagne volaille, gibier et légumes d'automne."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Rôtie ou en dessert ?",
+          "texte": "Dites-nous comment vous aimez la châtaigne.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "La châtaigne d'Ardèche est l'un des fruits d'automne les plus attachés à son territoire. Dans les Cévennes ardéchoises, le châtaignier a longtemps nourri les familles, au point d'être surnommé « l'arbre à pain ».\n\nElle bénéficie d'une AOP, qui garantit un fruit cultivé dans une zone délimitée. La récolte a lieu d'octobre à novembre : c'est maintenant que la châtaigne arrive sur les tables.\n\nLes artisans l'emploient en farine pour la boulangerie et la pâtisserie, en confiserie sous forme de marron glacé ou de crème, et en cuisine, pour accompagner la volaille ou le gibier des repas de fête.\n\nEt chez vous, la châtaigne se mange plutôt rôtie ou en dessert ?\n\n#chataigne #Ardeche #AOP #produitdesaison #gastronomiefrancaise #terroir"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The product",
+          "titre": "Ardèche chestnut, AOP",
+          "texte": "The autumn fruit of the Ardèche Cévennes, from the pan to the pastry counter.",
+          "photo": "photo.jpg",
+          "credit": "Photo: ozaytseva / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "The essentials",
+          "elements": [
+            {
+              "nom": "Season",
+              "texte": "Harvested from October to November"
+            },
+            {
+              "nom": "Origin",
+              "texte": "Ardèche, Auvergne-Rhône-Alpes"
+            },
+            {
+              "nom": "Quality label",
+              "texte": "AOP Châtaigne d'Ardèche"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "In the kitchen",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Flour",
+              "texte": "Milled, it flavours breads, crêpes and soft cakes."
+            },
+            {
+              "nom": "Confectionery",
+              "texte": "Candied in syrup, it becomes marron glacé or chestnut cream."
+            },
+            {
+              "nom": "Festive dishes",
+              "texte": "Whole, it sits alongside poultry, game and autumn vegetables."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Roasted or for dessert?",
+          "texte": "Tell us how you like your chestnuts.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The Ardèche chestnut is one of the autumn fruits most closely tied to its land. In the Cévennes of Ardèche, the chestnut tree fed families for generations and was nicknamed \"the bread tree\".\n\nIt carries an AOP, a protected designation of origin guaranteeing a fruit grown within a defined area. The harvest runs from October to November, so right now chestnuts are reaching the table.\n\nArtisans use them as flour in bakeries and pastry kitchens, in confectionery as marron glacé or sweet cream, and in the kitchen alongside poultry or game for festive meals.\n\nHow do you prefer yours: roasted, or in a dessert?\n\n#chestnut #Ardeche #AOP #seasonalproduce #frenchgastronomy #terroir"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "المنتج",
+          "titre": "كستناء أرديش (AOP)",
+          "texte": "ثمرة الخريف في جبال سيفين بمنطقة أرديش، من المقلاة إلى الحلوى.",
+          "photo": "photo.jpg",
+          "credit": "صورة: ozaytseva / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "البطاقة",
+          "elements": [
+            {
+              "nom": "الموسم",
+              "texte": "الحصاد من أكتوبر إلى نوفمبر"
+            },
+            {
+              "nom": "المنشأ",
+              "texte": "أرديش، أوفيرني رون ألب"
+            },
+            {
+              "nom": "علامة الجودة",
+              "texte": "AOP كستناء أرديش"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "في المطبخ",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الدقيق",
+              "texte": "يُطحن فيعطي نكهة للخبز والفطائر والكعك الهش."
+            },
+            {
+              "nom": "الحلويات",
+              "texte": "تُطهى بالسكر لتصير مارون غلاسيه أو كريمة الكستناء."
+            },
+            {
+              "nom": "أطباق الأعياد",
+              "texte": "تُقدَّم كاملة مع الدواجن والصيد والخضار الخريفية."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "مشوية أم في الحلوى؟",
+          "texte": "أخبرونا كيف تفضلون الكستناء.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "الكستناء من أكثر ثمار الخريف ارتباطًا بأرضها. في جبال سيفين بمنطقة أرديش، أطعمت شجرة الكستناء العائلات زمنًا طويلًا حتى لُقّبت بـ«شجرة الخبز».\n\nتحمل كستناء أرديش علامة AOP، أي تسمية المنشأ المحمية، وهي تضمن أن الثمرة نمت في منطقة محددة. يمتد الحصاد من أكتوبر إلى نوفمبر، ولهذا تصل الكستناء إلى الموائد في هذه الأيام.\n\nيستعملها الحرفيون دقيقًا في المخابز والحلويات، وفي صناعة الحلويات على شكل مارون غلاسيه أو كريمة، وفي المطبخ مع الدواجن والصيد في وجبات الأعياد.\n\nوأنتم، هل تفضلون الكستناء مشوية أم في الحلوى؟\n\n#كستناء #فرنسا #المطبخ_الفرنسي #منتج_الموسم #أرديش #AOP"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/picnic-food-snack-pastries-bread-5651581/"
+}
