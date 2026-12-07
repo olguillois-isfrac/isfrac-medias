@@ -1,15 +1,15 @@
 {
   "date": "2026-12-09",
   "rubrique": "metier",
-  "sujet": "Un métier : chocolatier, l'art du tempérage",
-  "requete_photo": "chocolatier hands tempering chocolate",
-  "requete_photo_secours": "handmade chocolates workshop",
+  "sujet": "Le métier de chocolatier",
+  "requete_photo": "chocolatier tempering chocolate marble",
+  "requete_photo_secours": "hands making handmade chocolates",
   "mots_cles_photo": [
     "chocolatier",
-    "chocolat",
-    "atelier",
-    "mains",
-    "bonbons"
+    "chocolate",
+    "tempering",
+    "hands",
+    "ganache"
   ],
   "comptes": {
     "fr": {
@@ -17,171 +17,171 @@
         {
           "type": "couverture",
           "etiquette": "Un métier",
-          "titre": "Chocolatier, l'art du tempérage",
-          "texte": "Patience, précision et sens du détail : le quotidien de celles et ceux qui travaillent le cacao.",
+          "titre": "Le chocolatier",
+          "texte": "Entre rigueur et gourmandise, il transforme le cacao en bouchées brillantes et croquantes.",
           "photo": "photo.jpg",
           "credit": "Photo : blandinejoannic / Pixabay"
         },
         {
           "type": "liste",
-          "etiquette": "Les gestes",
+          "etiquette": "Ses gestes",
           "debut": 1,
           "elements": [
             {
               "nom": "Tempérer",
-              "texte": "Chauffer, refroidir, puis réchauffer le chocolat pour un beau brillant et un croquant net."
+              "texte": "Chauffer, refroidir, réchauffer le chocolat : c'est ce qui le rend brillant et croquant."
             },
             {
               "nom": "Mouler",
-              "texte": "Tapisser un moule d'une fine coque de chocolat, puis la laisser prendre."
+              "texte": "Couler le chocolat dans des moules pour former des coques fines et régulières."
             },
             {
-              "nom": "Garnir",
-              "texte": "Couler la garniture, puis recouvrir chaque bonbon de chocolat."
+              "nom": "Enrober",
+              "texte": "Plonger les centres dans le chocolat pour les recouvrir d'une couche lisse."
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "Les produits",
+          "etiquette": "Ses produits",
           "debut": 4,
           "elements": [
             {
               "nom": "Ganache",
-              "texte": "Un mélange de chocolat et de crème, base de nombreux bonbons."
+              "texte": "Crème et chocolat émulsionnés : le cœur fondant de nombreuses bouchées."
             },
             {
               "nom": "Praliné",
-              "texte": "Une pâte de fruits secs caramélisés, finement broyés."
+              "texte": "Pâte de noisettes ou d'amandes caramélisées, au parfum intense."
             },
             {
-              "nom": "Mendiants",
-              "texte": "Des palets de chocolat garnis de fruits secs, liés aux treize desserts provençaux."
+              "nom": "Orangettes",
+              "texte": "Écorces d'orange confites, enrobées de chocolat."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Ganache ou praliné ?",
-          "texte": "Dites-nous en commentaire quel est votre bonbon de chocolat préféré.",
+          "titre": "Votre bouchée préférée ?",
+          "texte": "Dites-nous en commentaire quelle création au chocolat vous fait fondre.",
           "bouton": "Suivre @isfrac_fr"
         }
       ],
-      "legende": "En décembre, l'atelier du chocolatier tourne à plein régime. Derrière chaque bonbon, un geste central : le tempérage, qui consiste à chauffer, refroidir puis réchauffer légèrement le chocolat pour obtenir une surface brillante et un croquant net.\n\nVient ensuite le moulage, le garnissage à la ganache ou au praliné, puis l'enrobage. Chaque étape demande de la patience, un plan de travail propre et une attention constante à la température.\n\nÀ cette période, les mendiants trouvent leur place sur les tables : des palets de chocolat garnis de fruits secs, que la tradition provençale rattache aux treize desserts de Noël.\n\nQuel est votre bonbon de chocolat préféré ?\n\n#chocolatier #metier #gastronomiefrancaise #chocolat #noel #artisanat"
+      "legende": "Le chocolatier travaille une matière exigeante. Entre la fève de cacao et la bouchée, il y a de la patience, une maîtrise des températures et beaucoup de justesse.\n\nSon geste central est le tempérage : on fait fondre le chocolat, on le refroidit, puis on le remonte doucement en température. C'est ce qui lui donne un aspect brillant et une cassure nette. Viennent ensuite le moulage et l'enrobage des centres.\n\nÀ l'approche des fêtes de fin d'année, ses ganaches, ses pralinés et ses orangettes trouvent naturellement leur place sur les tables.\n\nQuelle bouchée au chocolat préférez-vous ? Dites-le-nous en commentaire.\n\n#chocolatier #chocolat #gastronomiefrancaise #metierdebouche #artisanat #savoirfaire"
     },
     "en": {
       "diapos": [
         {
           "type": "couverture",
           "etiquette": "A craft",
-          "titre": "The chocolatier and the art of tempering",
-          "texte": "Patience, precision and an eye for detail: a day in the life of those who work with cocoa.",
+          "titre": "The chocolatier",
+          "texte": "Part rigour, part indulgence: turning cocoa into glossy, crisp-snapping chocolates.",
           "photo": "photo.jpg",
           "credit": "Photo: blandinejoannic / Pixabay"
         },
         {
           "type": "liste",
-          "etiquette": "The gestures",
+          "etiquette": "Key gestures",
           "debut": 1,
           "elements": [
             {
               "nom": "Tempering",
-              "texte": "Heating, cooling, then gently rewarming chocolate for a glossy finish and a clean snap."
+              "texte": "Melting, cooling and gently rewarming chocolate gives it its shine and its clean snap."
             },
             {
               "nom": "Moulding",
-              "texte": "Lining a mould with a thin chocolate shell and letting it set."
+              "texte": "Pouring chocolate into moulds to form thin, even shells."
             },
             {
-              "nom": "Filling",
-              "texte": "Piping in the filling, then sealing each bonbon with chocolate."
+              "nom": "Enrobing",
+              "texte": "Dipping fillings in chocolate to coat them in a smooth layer."
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "The classics",
+          "etiquette": "Signature products",
           "debut": 4,
           "elements": [
             {
               "nom": "Ganache",
-              "texte": "Chocolate and cream, the base of many bonbons."
+              "texte": "Cream and chocolate emulsified: the soft heart of many chocolates."
             },
             {
               "nom": "Praliné",
-              "texte": "A paste of caramelised nuts, finely ground."
+              "texte": "A paste of caramelised hazelnuts or almonds with an intense aroma."
             },
             {
-              "nom": "Mendiants",
-              "texte": "Chocolate discs topped with dried fruit and nuts, tied to Provence's thirteen Christmas desserts."
+              "nom": "Orangettes",
+              "texte": "Candied orange peel coated in chocolate."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "Ganache or praliné?",
-          "texte": "Tell us in the comments which chocolate is your favourite.",
+          "titre": "Your favourite chocolate?",
+          "texte": "Tell us in the comments which chocolate creation you can't resist.",
           "bouton": "Follow @isfrac_en"
         }
       ],
-      "legende": "December is the busiest month in a chocolatier's workshop. Behind every bonbon lies one key gesture: tempering. The chocolate is heated, cooled and gently rewarmed to give it a glossy surface and a clean snap.\n\nThen come moulding, filling with ganache or praliné, and coating. Each step calls for patience, a spotless work surface and constant attention to temperature.\n\nThis time of year, mendiants appear on many tables: chocolate discs topped with dried fruit and nuts, which Provençal tradition links to the thirteen Christmas desserts.\n\nWhich chocolate would you pick first from the box?\n\n#chocolatier #frenchfood #chocolate #craftsmanship #christmas #isfrac"
+      "legende": "The chocolatier works with a demanding material. Between the cocoa bean and the finished chocolate lie patience, careful temperature control and a great deal of precision.\n\nThe central gesture is tempering: the chocolate is melted, cooled, then gently brought back up in temperature. This is what gives it a glossy finish and a clean snap. Moulding and enrobing the fillings follow.\n\nAs the festive season approaches, ganaches, pralinés and orangettes find their natural place on French tables.\n\nWhich chocolate would you pick first? Tell us in the comments.\n\n#chocolatier #chocolate #frenchgastronomy #frenchcuisine #craftsmanship #savoirfaire"
     },
     "ar": {
       "diapos": [
         {
           "type": "couverture",
           "etiquette": "حرفة",
-          "titre": "صانع الشوكولاتة وفن التقسية",
-          "texte": "صبر ودقة وعين على التفاصيل: يوميات من يعمل بالكاكاو.",
+          "titre": "صانع الشوكولاتة",
+          "texte": "بين الدقة والمتعة، يحوّل الكاكاو إلى قطع لامعة ذات قرمشة نظيفة.",
           "photo": "photo.jpg",
           "credit": "صورة: blandinejoannic / Pixabay"
         },
         {
           "type": "liste",
-          "etiquette": "الحركات",
+          "etiquette": "حركاته",
           "debut": 1,
           "elements": [
             {
-              "nom": "التقسية",
-              "texte": "تسخين الشوكولاتة ثم تبريدها ثم تدفئتها قليلاً لتلمع وتُقرمش بنقاء."
+              "nom": "التبريد المضبوط",
+              "texte": "إذابة الشوكولاتة ثم تبريدها وإعادة تسخينها برفق تمنحها لمعانها وقرمشتها."
             },
             {
-              "nom": "القولبة",
-              "texte": "تغطية القالب بطبقة رقيقة من الشوكولاتة وتركها لتتماسك."
+              "nom": "التقولب",
+              "texte": "سكب الشوكولاتة في قوالب لتشكيل أغلفة رقيقة ومتساوية."
             },
             {
-              "nom": "الحشو",
-              "texte": "سكب الحشوة ثم تغطية كل قطعة بالشوكولاتة."
+              "nom": "التغليف",
+              "texte": "غمس الحشوات في الشوكولاتة لتُغطّى بطبقة ناعمة."
             }
           ]
         },
         {
           "type": "liste",
-          "etiquette": "المنتجات",
+          "etiquette": "منتجاته",
           "debut": 4,
           "elements": [
             {
               "nom": "الغاناش",
-              "texte": "مزيج من الشوكولاتة والكريمة، أساس كثير من الحلوى."
+              "texte": "كريمة وشوكولاتة ممزوجتان: القلب الطري لكثير من القطع."
             },
             {
               "nom": "البرالين",
-              "texte": "عجينة من المكسرات المكرمَلة المطحونة جيداً."
+              "texte": "معجون البندق أو اللوز المكرمل ذو نكهة قوية."
             },
             {
-              "nom": "المندْيان",
-              "texte": "أقراص شوكولاتة بالمكسرات والفواكه المجففة، ترتبط بحلوى عيد الميلاد الثلاث عشرة في بروفانس."
+              "nom": "أورانجيت",
+              "texte": "قشور برتقال مسكّرة مغطاة بالشوكولاتة."
             }
           ]
         },
         {
           "type": "fin",
-          "titre": "غاناش أم برالين؟",
-          "texte": "شاركونا في التعليقات قطعة الشوكولاتة المفضلة لديكم.",
+          "titre": "ما قطعتك المفضلة؟",
+          "texte": "أخبرونا في التعليقات أي حلوى بالشوكولاتة لا تقاومونها.",
           "bouton": "تابعوا @isfrac_ar"
         }
       ],
-      "legende": "في كانون الأول/ديسمبر يبلغ نشاط مشغل صانع الشوكولاتة ذروته. وراء كل قطعة حركة أساسية هي التقسية: تُسخَّن الشوكولاتة ثم تُبرَّد ثم تُدفأ قليلاً لتكتسب سطحاً لامعاً وقرمشة واضحة.\n\nبعد ذلك تأتي القولبة، ثم الحشو بالغاناش أو البرالين، ثم التغطية. وتتطلب كل مرحلة صبراً وسطح عمل نظيفاً وانتباهاً دائماً لدرجة الحرارة.\n\nوفي هذه الفترة تحضر أقراص المندْيان على الموائد، وهي شوكولاتة تزينها المكسرات والفواكه المجففة، وتربطها تقاليد بروفانس بحلوى عيد الميلاد الثلاث عشرة.\n\nما هي قطعة الشوكولاتة التي تختارونها أولاً؟\n\n#شوكولاتة #حرفة #المطبخ_الفرنسي #حلويات #الميلاد #isfrac"
+      "legende": "يعمل صانع الشوكولاتة بمادة تتطلب دقة كبيرة. بين حبة الكاكاو والقطعة الجاهزة، هناك صبر وضبط للحرارة وإتقان في كل خطوة.\n\nحركته الأساسية هي التبريد المضبوط: تُذاب الشوكولاتة ثم تُبرَّد ثم تُسخَّن مجددًا بلطف. بهذا تكتسب لمعانًا وقرمشة نظيفة. بعد ذلك تأتي مرحلتا التقولب وتغليف الحشوات.\n\nومع اقتراب أعياد نهاية السنة، تجد الغاناش والبرالين وقشور البرتقال المغطاة بالشوكولاتة مكانها الطبيعي على الموائد الفرنسية.\n\nأي قطعة شوكولاتة تختارون أولًا؟ شاركونا في التعليقات.\n\n#صانع_الشوكولاتة #شوكولاتة #المطبخ_الفرنسي #حرف_الطعام #حرفية #فن_الطهي"
     }
   },
   "source_photo": "https://pixabay.com/photos/cinnamon-sticks-chocolate-star-anise-5828241/"
