@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-15",
+  "rubrique": "geste",
+  "sujet": "Le geste : monter des blancs en neige, base des meringues, soufflés et bûches des fêtes",
+  "requete_photo": "whisking egg whites copper bowl",
+  "requete_photo_secours": "pastry chef whisking eggs",
+  "mots_cles_photo": [
+    "egg whites",
+    "whisk",
+    "meringue",
+    "pastry",
+    "bowl",
+    "baking"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le geste",
+          "titre": "Monter des blancs en neige",
+          "texte": "Aérer des blancs d'œufs jusqu'à obtenir une mousse ferme, base des meringues, des soufflés et des bûches.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Heshidayat / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 1,
+          "titre": "Séparer les œufs proprement",
+          "texte": "Cassez chaque œuf à part, puis versez le blanc dans un bol propre et sec. Une trace de jaune ou de gras empêche la mousse de bien monter."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 2,
+          "titre": "Fouetter par paliers",
+          "texte": "Commencez à vitesse modérée jusqu'à obtenir une mousse blanche et fine, puis accélérez. Les bulles restent ainsi petites et régulières."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 3,
+          "titre": "Serrer avec le sucre",
+          "texte": "Ajoutez le sucre peu à peu, sans cesser de fouetter. La masse devient lisse, brillante et plus stable."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 4,
+          "titre": "Vérifier le bec d'oiseau",
+          "texte": "Soulevez le fouet : la mousse doit former un bec courbé et tenir ferme. Incorporez-la ensuite délicatement, à la spatule."
+        },
+        {
+          "type": "fin",
+          "titre": "Quel geste ensuite ?",
+          "texte": "Dites-nous en commentaire quel geste de métier vous souhaitez voir expliqué.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Un blanc d'œuf bien monté, c'est une mousse légère qui garde sa forme. C'est le point de départ des meringues, des îles flottantes, des soufflés et de nombreuses bûches de fin d'année.\n\nLa réussite tient à peu de choses : un bol propre et sec, des blancs sans trace de jaune, un fouettage progressif. Le sucre, ajouté peu à peu, rend la mousse plus lisse, plus brillante et plus stable.\n\nLe test est simple : quand on soulève le fouet, la mousse forme un bec d'oiseau et ne retombe pas. Il reste alors à l'incorporer avec délicatesse pour conserver tout son air.\n\nQuel dessert de fête allez-vous préparer avec ?\n\n#blancsenneige #meringue #patisserie #gestetechnique #gastronomiefrancaise #cuisinedefetes"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The technique",
+          "titre": "Whisking egg whites to stiff peaks",
+          "texte": "Aerating egg whites into a firm foam, the base of meringues, soufflés and festive yule logs.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Heshidayat / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 1,
+          "titre": "Separate the eggs cleanly",
+          "texte": "Crack each egg on its own, then pour the white into a clean, dry bowl. A trace of yolk or grease keeps the foam from rising properly."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 2,
+          "titre": "Whisk in stages",
+          "texte": "Start at a moderate speed until the whites are white and finely foamy, then speed up. The bubbles stay small and even."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 3,
+          "titre": "Add the sugar gradually",
+          "texte": "Sprinkle in the sugar little by little, whisking all the while. The mixture turns smooth, glossy and more stable."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 4,
+          "titre": "Check for a bird's beak",
+          "texte": "Lift the whisk: the foam should form a curved peak and hold firm. Then fold it in gently with a spatula."
+        },
+        {
+          "type": "fin",
+          "titre": "Which technique next?",
+          "texte": "Tell us in the comments which skill of the trade you would like explained.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "A well-whipped egg white is a light foam that holds its shape. It is the starting point for meringues, floating islands, soufflés and many French yule logs served at the end of the year.\n\nSuccess comes down to a few details: a clean, dry bowl, whites free of any yolk, and gradual whisking. Sugar, added bit by bit, makes the foam smoother, glossier and more stable.\n\nThe test is simple. Lift the whisk, and the foam should form a bird's beak, a soft curved peak that does not fall. All that remains is to fold it in gently so it keeps its air.\n\nWhich festive dessert will you make with it?\n\n#eggwhites #meringue #frenchpastry #frenchcuisine #cookingtechnique #holidaybaking"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الحركة",
+          "titre": "خفق بياض البيض حتى يتماسك",
+          "texte": "تهوية بياض البيض للحصول على رغوة متماسكة، أساس المرنغ والسوفليه وحلوى جذع الميلاد.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Heshidayat / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 1,
+          "titre": "افصلوا البيض بعناية",
+          "texte": "اكسروا كل بيضة على حدة، ثم اسكبوا البياض في وعاء نظيف وجاف. أثر بسيط من الصفار أو الدهن يمنع الرغوة من الارتفاع."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 2,
+          "titre": "اخفقوا على مراحل",
+          "texte": "ابدؤوا بسرعة معتدلة حتى تظهر رغوة بيضاء ناعمة، ثم زيدوا السرعة. هكذا تبقى الفقاعات صغيرة ومتجانسة."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 3,
+          "titre": "أضيفوا السكر تدريجياً",
+          "texte": "انثروا السكر شيئاً فشيئاً دون أن تتوقفوا عن الخفق. يصبح الخليط أملس ولامعاً وأكثر ثباتاً."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 4,
+          "titre": "تحققوا من قوام الرغوة",
+          "texte": "ارفعوا المخفقة: يجب أن تشكّل الرغوة قمة منحنية وتبقى ثابتة. ثم اخلطوها برفق بالملعقة المسطحة."
+        },
+        {
+          "type": "fin",
+          "titre": "أي حركة نشرح بعدها؟",
+          "texte": "أخبرونا في التعليقات أي حركة من حركات الحرفة تودّون أن نشرحها.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "بياض البيض المخفوق جيداً رغوة خفيفة تحافظ على شكلها. وهو نقطة الانطلاق للمرنغ والسوفليه والجزر العائم والعديد من حلويات جذع الميلاد في نهاية العام.\n\nيعتمد النجاح على تفاصيل قليلة: وعاء نظيف وجاف، وبياض خالٍ من أي أثر للصفار، وخفق تدريجي. أما السكر، حين يُضاف شيئاً فشيئاً، فيجعل الرغوة أكثر نعومة ولمعاناً وثباتاً.\n\nوالاختبار بسيط: عند رفع المخفقة تشكّل الرغوة قمة منحنية لا تسقط. بعدها يبقى أن نخلطها برفق حتى تحتفظ بكامل هوائها.\n\nأي حلوى احتفالية ستحضّرونها بها؟\n\n#بياض_البيض #مرنغ #حلويات_فرنسية #المطبخ_الفرنسي #تقنيات_الطبخ #حلويات_الأعياد"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/egg-flour-foodphotography-2325943/"
+}
