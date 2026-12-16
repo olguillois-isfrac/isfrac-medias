@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-16",
+  "rubrique": "metier",
+  "sujet": "Le métier de pâtissier, à l'approche des fêtes de fin d'année",
+  "requete_photo": "pastry chef piping cream dessert",
+  "requete_photo_secours": "hands preparing pastry",
+  "mots_cles_photo": [
+    "pastry",
+    "piping",
+    "cream",
+    "hands",
+    "dessert"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Un métier",
+          "titre": "Pâtissier",
+          "texte": "Précision, température maîtrisée et patience : le métier derrière les desserts des fêtes.",
+          "photo": "photo.jpg",
+          "credit": "Photo : MiVargof / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Peser",
+              "texte": "Chaque gramme compte : en pâtisserie, la précision des quantités fonde la réussite d'une recette."
+            },
+            {
+              "nom": "Cuire",
+              "texte": "Crèmes et sucres se cuisent à la bonne température, que le pâtissier surveille de près."
+            },
+            {
+              "nom": "Dresser",
+              "texte": "Pocher une crème, lisser un glaçage : le geste final donne sa forme au dessert."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses produits",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Éclair",
+              "texte": "Pâte à choux garnie de crème et glacée : un classique des vitrines françaises."
+            },
+            {
+              "nom": "Paris-Brest",
+              "texte": "Couronne de pâte à choux garnie d'une crème pralinée, souvent parsemée d'amandes effilées."
+            },
+            {
+              "nom": "Mille-feuille",
+              "texte": "Couches de pâte feuilletée en alternance avec de la crème pâtissière."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Votre dessert préféré ?",
+          "texte": "Dites-nous en commentaire quel classique de pâtissier vous retrouvez à table en fin d'année.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le pâtissier travaille la précision autant que la gourmandise. Pesées exactes, températures surveillées, gestes répétés jusqu'à devenir sûrs : c'est ce qui rend une pâte régulière et une crème lisse.\n\nÀ l'approche des fêtes, son atelier tourne à plein régime. Bûches, tartes, entremets et petits gâteaux demandent de l'organisation et du temps, car chaque préparation se construit en plusieurs étapes.\n\nÉclair, Paris-Brest, mille-feuille : ces classiques des vitrines françaises reposent sur des bases simples, pâte à choux, pâte feuilletée, crème pâtissière, mais ils exigent de la rigueur pour être réussis. Quel dessert attendez-vous le plus à la fin de l'année ?\n\n#patisserie #patissier #gastronomiefrancaise #metiersdebouche #fetesdefinannee #savoirfaire"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "A craft",
+          "titre": "Pastry chef",
+          "texte": "Exact weights, controlled temperatures and patience: the craft behind the festive-season desserts.",
+          "photo": "photo.jpg",
+          "credit": "Photo: MiVargof / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Its gestures",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Weigh",
+              "texte": "Every gram counts: in pastry, precise quantities are the foundation of a successful recipe."
+            },
+            {
+              "nom": "Cook",
+              "texte": "Creams and sugars are cooked at exactly the right temperature, closely watched by the pastry chef."
+            },
+            {
+              "nom": "Pipe",
+              "texte": "Piping a cream, smoothing an icing: the final gesture gives the dessert its shape."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Its products",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Éclair",
+              "texte": "Choux pastry filled with cream and glazed: a staple of French pastry shop windows."
+            },
+            {
+              "nom": "Paris-Brest",
+              "texte": "A ring of choux pastry filled with praline cream, often scattered with flaked almonds."
+            },
+            {
+              "nom": "Mille-feuille",
+              "texte": "Layers of puff pastry alternating with pastry cream."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Your favourite classic?",
+          "texte": "Tell us in the comments which pastry classic finds its way to your table at the end of the year.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "A pastry chef works with precision as much as with indulgence. Exact weighing, carefully watched temperatures, gestures repeated until they become second nature: this is what makes a dough even and a cream smooth.\n\nAs the festive season approaches, the workshop runs at full pace. Yule logs, tarts, layered cakes and small pastries all take planning and time, since each preparation is built in several stages.\n\nÉclair, Paris-Brest, mille-feuille: these classics of French pastry shop windows rest on simple foundations, choux pastry, puff pastry and pastry cream, yet they demand rigour to turn out well. Which dessert do you look forward to most at the end of the year?\n\n#frenchpastry #pastrychef #frenchcuisine #foodcraft #festiveseason #savoirfaire"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "حرفة",
+          "titre": "طاهي الحلويات",
+          "texte": "دقة في الوزن وضبط للحرارة وصبر: حرفة تقف وراء حلويات الأعياد.",
+          "photo": "photo.jpg",
+          "credit": "صورة: MiVargof / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "حركاته",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الوزن",
+              "texte": "كل غرام له حسابه: دقة المقادير أساس نجاح أي وصفة حلوى."
+            },
+            {
+              "nom": "الطهي",
+              "texte": "تُطهى الكريمات والسكر عند الحرارة المناسبة، وطاهي الحلويات يراقبها عن كثب."
+            },
+            {
+              "nom": "التزيين",
+              "texte": "تعبئة الكريمة بالكيس وتسوية الطبقة السكرية: لمسة أخيرة تمنح الحلوى شكلها."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "منتجاته",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "الإكلير",
+              "texte": "عجينة الشو محشوة بالكريمة ومغطاة بطبقة سكرية، من كلاسيكيات الواجهات الفرنسية."
+            },
+            {
+              "nom": "باريس-بريست",
+              "texte": "حلقة من عجينة الشو محشوة بكريمة البرالين، وغالبًا ما تُزيَّن بشرائح اللوز."
+            },
+            {
+              "nom": "ميلفاي",
+              "texte": "طبقات من العجين الرقائقي تتخللها كريمة الحلواني."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "ما حلواكم المفضلة؟",
+          "texte": "شاركونا في التعليقات الحلوى الكلاسيكية التي تنتظرونها على مائدة آخر السنة.",
+          "بوتون": "x",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "يعمل طاهي الحلويات بالدقة بقدر ما يعمل بالشغف. أوزان مضبوطة، وحرارة تحت المراقبة، وحركات تتكرر حتى تصبح راسخة: هذا ما يجعل العجينة متجانسة والكريمة ناعمة.\n\nمع اقتراب الأعياد، يعمل مشغله بأقصى وتيرته. فالكعكات والفطائر والحلويات الصغيرة تتطلب تنظيمًا ووقتًا، إذ يُبنى كل تحضير على عدة مراحل.\n\nالإكلير وباريس-بريست وميلفاي من كلاسيكيات واجهات الحلويات الفرنسية. تقوم على أسس بسيطة هي عجينة الشو والعجين الرقائقي وكريمة الحلواني، لكنها تتطلب صرامة لتنجح. فأي حلوى تنتظرونها أكثر في نهاية العام؟\n\n#حلويات #فرنسا #المطبخ_الفرنسي #حرف #باتيسري #أعياد"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/dessert-cake-slice-sweet-chocolate-4071142/"
+}
