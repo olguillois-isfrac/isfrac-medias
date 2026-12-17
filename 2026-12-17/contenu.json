@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-17",
+  "rubrique": "produit",
+  "sujet": "Le produit : la poularde de Bresse AOP",
+  "requete_photo": "roast chicken golden skin kitchen",
+  "requete_photo_secours": "roasted poultry festive table",
+  "mots_cles_photo": [
+    "poularde",
+    "volaille rôtie",
+    "fêtes",
+    "Bresse"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le produit",
+          "titre": "La poularde de Bresse",
+          "texte": "Plumage blanc, pattes bleues, crête rouge : la volaille de Bresse a sa place sur les tables de fêtes.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Aviavlad / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "La fiche",
+          "elements": [
+            {
+              "nom": "Saison",
+              "texte": "Fin d'année, avec un pic avant Noël"
+            },
+            {
+              "nom": "Origine",
+              "texte": "La Bresse : Ain, Saône-et-Loire et Jura"
+            },
+            {
+              "nom": "Signe de qualité",
+              "texte": "AOP, anciennement AOC depuis 1957"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "En cuisine",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Rôtie",
+              "texte": "Entière au four, la peau dorée, avec un jus court et des pommes de terre."
+            },
+            {
+              "nom": "Demi-deuil",
+              "texte": "Des lamelles de truffe glissées sous la peau, puis pochée dans un bouillon."
+            },
+            {
+              "nom": "À la crème",
+              "texte": "Mijotée en sauce crémée, souvent accompagnée de morilles."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Rôtie ou pochée ?",
+          "texte": "Dites-nous en commentaire comment vous la préférez.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "La poularde de Bresse est un produit emblématique de la fin d'année : plumage blanc, pattes bleues, crête rouge, soit les trois couleurs du drapeau.\n\nElle vient de la Bresse, un territoire à cheval sur l'Ain, la Saône-et-Loire et le Jura. Elle porte une AOP, anciennement AOC depuis 1957, dont le cahier des charges encadre l'élevage, notamment le parcours en plein air.\n\nEn cuisine, les artisans la rôtissent entière, la pochent avec des lamelles de truffe glissées sous la peau, ou la servent en sauce crémée avec des morilles. Sa chair fine demande surtout une cuisson juste.\n\nEt chez vous, rôtie ou pochée ?\n\n#gastronomiefrancaise #poulardedebresse #bresse #aop #produitdesaison #noel #cuisinefrancaise"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The product",
+          "titre": "The Bresse poularde",
+          "texte": "White feathers, blue feet, red comb: Bresse poultry has long been a fixture of festive tables.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Aviavlad / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "At a glance",
+          "elements": [
+            {
+              "nom": "Season",
+              "texte": "Year-end, peaking just before Christmas"
+            },
+            {
+              "nom": "Origin",
+              "texte": "The Bresse area: Ain, Saône-et-Loire and Jura"
+            },
+            {
+              "nom": "Quality label",
+              "texte": "AOP, formerly AOC since 1957"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "In the kitchen",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Roasted",
+              "texte": "Whole in the oven, golden skin, served with a short jus and potatoes."
+            },
+            {
+              "nom": "Demi-deuil",
+              "texte": "Slices of truffle slipped under the skin, then gently poached in broth."
+            },
+            {
+              "nom": "In cream",
+              "texte": "Simmered in a cream sauce, often with morel mushrooms."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Roasted or poached?",
+          "texte": "Tell us in the comments how you like it best.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The Bresse poularde is a year-end classic of French cooking: white feathers, blue feet and a red comb, the three colours of the French flag.\n\nIt comes from the Bresse, an area spread across the Ain, Saône-et-Loire and Jura departments. It carries an AOP label, formerly AOC since 1957, and its specification sets out how the birds are raised, including free-range access outdoors.\n\nIn the kitchen, craftspeople roast it whole, poach it with slices of truffle slipped under the skin, or serve it in a cream sauce with morels. Its fine meat mostly asks for one thing: precise cooking.\n\nHow do you prefer yours, roasted or poached?\n\n#frenchcuisine #bresse #poularde #aop #seasonalproduce #christmas #frenchfood"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "المنتج",
+          "titre": "دجاجة بريس",
+          "texte": "ريش أبيض وأرجل زرقاء وعُرف أحمر: دجاج بريس حاضر على موائد الأعياد.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Aviavlad / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "البطاقة",
+          "elements": [
+            {
+              "nom": "الموسم",
+              "texte": "نهاية العام، مع ذروة قبيل عيد الميلاد"
+            },
+            {
+              "nom": "المنشأ",
+              "texte": "منطقة بريس: آن وسون إي لوار وجورا"
+            },
+            {
+              "nom": "علامة الجودة",
+              "texte": "AOP، وكانت AOC منذ عام 1957"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "في المطبخ",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "مشوية",
+              "texte": "كاملة في الفرن بجلد ذهبي، تُقدَّم مع مرق خفيف وبطاطس."
+            },
+            {
+              "nom": "بالكمأة",
+              "texte": "شرائح كمأة تحت الجلد، ثم تُسلق بهدوء في المرق."
+            },
+            {
+              "nom": "بالكريمة",
+              "texte": "تُطهى في صلصة كريمة، وغالباً مع فطر المورِل."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "مشوية أم مسلوقة؟",
+          "texte": "شاركونا في التعليقات طريقتكم المفضلة.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "دجاجة بريس من أبرز منتجات نهاية العام في المطبخ الفرنسي: ريش أبيض وأرجل زرقاء وعُرف أحمر، وهي ألوان العلم الفرنسي الثلاثة.\n\nتأتي من منطقة بريس التي تمتد على مقاطعات آن وسون إي لوار وجورا. وتحمل علامة AOP، وكانت AOC منذ عام 1957، ويحدد دفتر الشروط طريقة التربية، ومنها الخروج إلى الهواء الطلق.\n\nفي المطبخ يشويها الطهاة كاملة في الفرن، أو يسلقونها مع شرائح من الكمأة تحت الجلد، أو يقدمونها بصلصة الكريمة مع فطر المورِل. لحمها رقيق، وأهم ما يحتاجه طهيٌ مضبوط.\n\nوأنتم، تفضلونها مشوية أم مسلوقة؟\n\n#المطبخ_الفرنسي #دجاجة_بريس #منتج_الموسم #الأعياد #فرنسا #gastronomiefrancaise"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/chicken-kitchen-food-close-up-8266951/"
+}
