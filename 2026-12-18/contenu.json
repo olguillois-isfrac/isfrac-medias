@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-18",
+  "rubrique": "quiz",
+  "sujet": "Le quiz : le tempérage du chocolat, geste du chocolatier",
+  "requete_photo": "chocolatier tempering chocolate marble",
+  "requete_photo_secours": "hands working with melted chocolate",
+  "mots_cles_photo": [
+    "chocolat",
+    "chocolatier",
+    "tempérage",
+    "marbre",
+    "spatule"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le quiz",
+          "titre": "Le chocolat et son brillant",
+          "texte": "Une question, trois réponses : à vous de jouer.",
+          "photo": "photo.jpg",
+          "credit": "Photo : jan_photo / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "La question",
+          "titre": "Quelle étape donne au chocolat fondu son brillant et sa cassure nette ?",
+          "reponses": [
+            "Le conchage",
+            "Le tempérage",
+            "Le concassage"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "La réponse",
+          "numero": 2,
+          "titre": "Le tempérage",
+          "texte": "Le chocolat est fondu, refroidi puis légèrement réchauffé pour stabiliser le beurre de cacao. Résultat : une surface brillante et une cassure nette."
+        },
+        {
+          "type": "fin",
+          "titre": "Quel est votre score ?",
+          "texte": "Dites-nous en commentaire si vous avez trouvé, et retrouvez bientôt un nouveau quiz.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le quiz du jour porte sur un geste que tout chocolatier maîtrise, et qui compte beaucoup au moment de préparer les chocolats des fêtes.\n\nLa question : quelle étape donne au chocolat fondu son brillant et sa cassure nette ? Trois réponses sont proposées, une seule est juste. Donnez votre choix en commentaire avant de passer à la suite.\n\nLa réponse et son explication se trouvent sur la diapositive suivante. Un petit indice : tout se joue avec la température et le temps.\n\nÀ quelques jours de Noël, c'est l'occasion de regarder autrement une tablette ou un bonbon de chocolat. Partagez ce quiz avec un gourmand.\n\n#quiz #chocolat #chocolatier #gastronomiefrancaise #noel #metiersdebouche"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The quiz",
+          "titre": "Chocolate and its shine",
+          "texte": "One question, three answers: ready to play?",
+          "photo": "photo.jpg",
+          "credit": "Photo: jan_photo / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "The question",
+          "titre": "Which step gives melted chocolate its gloss and clean snap?",
+          "reponses": [
+            "Conching",
+            "Tempering",
+            "Crushing"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "The answer",
+          "numero": 2,
+          "titre": "Tempering",
+          "texte": "The chocolate is melted, cooled, then gently rewarmed to stabilise the cocoa butter. The result is a glossy surface and a clean snap."
+        },
+        {
+          "type": "fin",
+          "titre": "What's your score?",
+          "texte": "Tell us in the comments if you got it right, and look out for the next quiz soon.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Today's quiz is about a technique every chocolatier masters, and one that matters a great deal when festive chocolates are being made.\n\nThe question: which step gives melted chocolate its gloss and clean snap? Three answers are offered and only one is right. Share your guess in the comments before you swipe.\n\nThe answer and its explanation are on the next slide. A small hint: it all comes down to temperature and timing.\n\nWith Christmas only days away, it is a good moment to look at a chocolate bar or a bonbon in a new way. Share this quiz with a fellow food lover.\n\n#quiz #chocolate #chocolatier #frenchfood #christmas #foodcraft"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الاختبار",
+          "titre": "الشوكولاتة ولمعانها",
+          "texte": "سؤال وثلاثة أجوبة: هل أنتم مستعدون للعب؟",
+          "photo": "photo.jpg",
+          "credit": "صورة: jan_photo / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "السؤال",
+          "titre": "أي مرحلة تمنح الشوكولاتة المذابة لمعانها وانكسارها النظيف؟",
+          "reponses": [
+            "الكونشينغ",
+            "التمبرة (ضبط الحرارة)",
+            "التكسير"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "الجواب",
+          "numero": 2,
+          "titre": "التمبرة",
+          "texte": "تُذاب الشوكولاتة ثم تُبرَّد وتُسخَّن قليلًا لتثبيت زبدة الكاكاو. فيكون السطح لامعًا والانكسار نظيفًا."
+        },
+        {
+          "type": "fin",
+          "titre": "كم نقطة حصلتم عليها؟",
+          "texte": "أخبرونا في التعليقات إن أصبتم الجواب، وانتظروا اختبارًا جديدًا قريبًا.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "اختبار اليوم عن حركة يتقنها كل صانع شوكولاتة، وتزداد أهميتها عند إعداد حلوى الأعياد.\n\nالسؤال: أي مرحلة تمنح الشوكولاتة المذابة لمعانها وانكسارها النظيف؟ أمامكم ثلاثة أجوبة، واحد منها فقط صحيح. اكتبوا اختياركم في التعليقات قبل الانتقال إلى الشريحة التالية.\n\nستجدون الجواب وشرحه في الشريحة الأخيرة قبل الختام. وهذا تلميح بسيط: كل شيء يتوقف على الحرارة والوقت.\n\nقبل أيام قليلة من عيد الميلاد، فرصة لننظر بعين مختلفة إلى لوح الشوكولاتة أو قطعتها الصغيرة. شاركوا الاختبار مع أحد محبي الطعام الجيد.\n\n#اختبار #شوكولاتة #صانع_شوكولاتة #المطبخ_الفرنسي #عيد_الميلاد #حرف_الطعام"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/chocolate-sweet-dessert-cocoa-4455840/"
+}
