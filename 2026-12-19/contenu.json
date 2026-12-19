@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-19",
+  "rubrique": "saison",
+  "sujet": "De saison : la galette des rois, gâteau de l'Épiphanie (6 janvier)",
+  "requete_photo": "hands cutting golden puff pastry galette",
+  "requete_photo_secours": "puff pastry almond cake baking",
+  "mots_cles_photo": [
+    "galette",
+    "puff pastry",
+    "almond cream",
+    "frangipane",
+    "epiphany",
+    "king cake"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "De saison",
+          "titre": "La galette des rois",
+          "texte": "Le gâteau de l'Épiphanie, qui se partage en début d'année.",
+          "photo": "photo.jpg",
+          "credit": "Photo : blandinejoannic / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "Le chiffre",
+          "chiffre": "6",
+          "titre": "Le 6 janvier, jour de l'Épiphanie",
+          "texte": "La galette célèbre l'Épiphanie, fixée au 6 janvier. En France, on la fête le dimanche entre le 2 et le 8 janvier, et on la déguste souvent tout le mois."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Trois repères",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Au nord",
+              "texte": "Une galette de pâte feuilletée, garnie de crème d'amande ou de frangipane."
+            },
+            {
+              "nom": "Au sud",
+              "texte": "Une brioche en couronne, parfumée à la fleur d'oranger et ornée de fruits confits."
+            },
+            {
+              "nom": "La fève",
+              "texte": "Cachée dans le gâteau, elle désigne le roi ou la reine, qui porte la couronne."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Feuilletée ou brioche ?",
+          "texte": "Dites-nous quelle galette trouve sa place sur votre table.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "La galette des rois arrive sur les tables dans quelques semaines, avec l'Épiphanie, fixée au 6 janvier.\n\nSelon les régions, elle change de visage : au nord, une pâte feuilletée garnie de crème d'amande ; au sud, une brioche en couronne parfumée à la fleur d'oranger et parsemée de fruits confits.\n\nDans les deux cas, le principe est le même : une fève est cachée dans le gâteau, et celui ou celle qui la trouve devient roi ou reine, couronne sur la tête.\n\nEt chez vous, plutôt feuilletée ou brioche ?\n\n#galettedesrois #epiphanie #patisserie #traditionfrancaise #gastronomiefrancaise #desaison"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "In season",
+          "titre": "The galette des rois",
+          "texte": "The Epiphany cake, shared at the start of the year in France.",
+          "photo": "photo.jpg",
+          "credit": "Photo: blandinejoannic / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "The number",
+          "chiffre": "6",
+          "titre": "January 6, the day of Epiphany",
+          "texte": "The galette marks Epiphany, set on January 6. In France it is celebrated on the Sunday between January 2 and 8, and often enjoyed all month long."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Three things to know",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "In the north",
+              "texte": "A puff pastry galette filled with almond cream or frangipane."
+            },
+            {
+              "nom": "In the south",
+              "texte": "A crown-shaped brioche scented with orange blossom and topped with candied fruit."
+            },
+            {
+              "nom": "The fève",
+              "texte": "Hidden inside the cake, this small charm makes its finder king or queen, crown included."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Puff pastry or brioche?",
+          "texte": "Tell us which galette gets a place on your table.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The galette des rois will soon be on French tables, with Epiphany, set on January 6.\n\nIt looks different depending on the region. In the north, it is made of puff pastry filled with almond cream. In the south, it is a crown-shaped brioche scented with orange blossom and decorated with candied fruit.\n\nThe idea is the same everywhere: a small charm, the fève, is hidden in the cake. Whoever finds it becomes king or queen and wears the paper crown.\n\nWhich would you choose, puff pastry or brioche?\n\n#galettedesrois #epiphany #frenchpastry #frenchtradition #frenchgastronomy #inseason"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "حسب الموسم",
+          "titre": "غاليت الملوك",
+          "texte": "كعكة عيد الظهور التي يتقاسمها الفرنسيون مع بداية العام.",
+          "photo": "photo.jpg",
+          "credit": "صورة: blandinejoannic / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "الرقم",
+          "chiffre": "6",
+          "titre": "السادس من يناير، موعد عيد الظهور",
+          "texte": "ترتبط الغاليت بعيد الظهور (الإبيفانيا) المحدّد في 6 يناير. وفي فرنسا يُحتفل به يوم الأحد بين 2 و8 يناير، وتُقدَّم الكعكة غالبًا طوال الشهر."
+        },
+        {
+          "type": "liste",
+          "etiquette": "ثلاثة معالم",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "في الشمال",
+              "texte": "قرص من العجين الورقي المنتفخ، محشو بكريمة اللوز أو الفرانجيبان."
+            },
+            {
+              "nom": "في الجنوب",
+              "texte": "بريوش على شكل تاج، معطّر بماء الزهر ومزيّن بالفواكه المسكّرة."
+            },
+            {
+              "nom": "الحبّة المخبأة",
+              "texte": "تُخفى داخل الكعكة، ومن تصله تصبح ملكًا أو ملكة ويضع التاج."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "عجين ورقي أم بريوش؟",
+          "texte": "أخبرونا أيّ الغاليت تختارون لمائدتكم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "تصل غاليت الملوك إلى الموائد الفرنسية بعد أسابيع قليلة، مع عيد الظهور المحدّد في 6 يناير.\n\nيختلف شكلها من منطقة إلى أخرى: في الشمال عجين ورقي منتفخ محشو بكريمة اللوز، وفي الجنوب بريوش على شكل تاج معطّر بماء الزهر ومزيّن بالفواكه المسكّرة.\n\nوالفكرة واحدة في الحالتين: حبّة صغيرة تُسمّى «الفيف» تُخبأ داخل الكعكة، ومن تجدها في حصّتها يصبح ملكًا أو ملكة ويضع التاج على رأسه.\n\nوأنتم، أيّ النوعين تفضّلون؟\n\n#غاليت_الملوك #عيد_الظهور #حلويات_فرنسية #تقاليد_فرنسية #المطبخ_الفرنسي #حسب_الموسم"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/king-cake-pastry-food-dish-cake-5900100/"
+}
