@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-21",
+  "rubrique": "mot",
+  "sujet": "Le mot : la dorure, l'œuf battu badigeonné sur la pâte avant cuisson (feuilletés et brioches des fêtes)",
+  "requete_photo": "brushing egg wash on pastry",
+  "requete_photo_secours": "baker hands pastry dough",
+  "mots_cles_photo": [
+    "egg wash",
+    "pastry brush",
+    "puff pastry",
+    "baker",
+    "dough"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le mot",
+          "titre": "La dorure",
+          "texte": "Le badigeon d'œuf qui donne aux pâtes cuites leur belle couleur dorée.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "Définition",
+          "mot": "dorure",
+          "nature": "nom féminin · pâtisserie, boulangerie",
+          "texte": "Œuf battu, parfois allongé de lait ou d'eau, appliqué au pinceau sur une pâte avant cuisson pour lui donner couleur et brillance.",
+          "exemple": "Le pâtissier passe la dorure au pinceau sur chaque pâton avant de l'enfourner."
+        },
+        {
+          "type": "liste",
+          "etiquette": "À retenir",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Origine",
+              "texte": "Dérivé de dorer, lui-même issu du latin deaurare : couvrir d'or."
+            },
+            {
+              "nom": "Usage",
+              "texte": "Colore et fait briller viennoiseries, feuilletés et pâtés en croûte à la cuisson."
+            },
+            {
+              "nom": "À distinguer",
+              "texte": "Ne pas la confondre avec le glaçage, qui se pose après la cuisson."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Quel mot ensuite ?",
+          "texte": "Dites-nous en commentaire quel terme du métier vous intrigue.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le mot du jour : la dorure.\n\nEn pâtisserie et en boulangerie, c'est le mélange d'œuf battu, parfois allongé de lait ou d'eau, que l'on étale au pinceau sur une pâte avant de l'enfourner. À la cuisson, il donne une couleur dorée et une surface brillante.\n\nLe terme vient du verbe dorer, issu du latin deaurare, « couvrir d'or ». On la retrouve sur les viennoiseries, les feuilletés, les pâtés en croûte et de nombreuses préparations de fête.\n\nÀ ne pas confondre avec le glaçage, qui s'applique après la cuisson. Un geste simple, qui demande surtout de la régularité.\n\nQuel mot du métier aimeriez-vous voir défini prochainement ?\n\n#LeMot #Dorure #Patisserie #Boulangerie #GastronomieFrancaise #ISFRAC"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The word",
+          "titre": "La dorure",
+          "texte": "The egg wash that gives baked pastry its golden colour.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "Definition",
+          "mot": "dorure",
+          "nature": "feminine noun · pastry, baking",
+          "texte": "Beaten egg, sometimes loosened with milk or water, brushed onto dough before baking to give it colour and a glossy finish.",
+          "exemple": "The pastry chef brushes the dorure over each piece of dough before it goes into the oven."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Worth knowing",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Origin",
+              "texte": "From dorer, itself from Latin deaurare: to cover with gold."
+            },
+            {
+              "nom": "Use",
+              "texte": "Colours and polishes viennoiseries, puff pastry and pâtés en croûte as they bake."
+            },
+            {
+              "nom": "Don't confuse",
+              "texte": "Not the same as glaçage, a glaze applied after baking."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which word next?",
+          "texte": "Tell us in the comments which kitchen term you would like explained.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Word of the day: la dorure, the French egg wash.\n\nIn pastry and bread baking, it is beaten egg, sometimes mixed with a little milk or water, brushed onto dough just before it goes into the oven. As it bakes, it turns golden and gives the surface a gentle shine.\n\nThe word comes from the verb dorer, which goes back to the Latin deaurare, \"to cover with gold\". You will see it on croissants, puff pastry, pâtés en croûte and many festive bakes.\n\nDon't mistake it for glaçage, a glaze that is applied after baking. A simple gesture, but one that rewards a steady hand.\n\nWhich French kitchen word should we define next?\n\n#TheWord #Dorure #Pastry #Baking #FrenchCuisine #ISFRAC"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الكلمة",
+          "titre": "La dorure",
+          "texte": "خليط البيض الذي يمنح المعجنات لونها الذهبي ولمعانها.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "التعريف",
+          "mot": "dorure",
+          "nature": "اسم مؤنث · الحلويات والمخبوزات",
+          "texte": "بيض مخفوق، يُضاف إليه أحيانًا الحليب أو الماء، يُدهن بالفرشاة على العجين قبل الخبز ليكسبه لونًا ذهبيًا وبريقًا.",
+          "exemple": "يدهن الحلواني قطع العجين بالـ dorure قبل إدخالها إلى الفرن."
+        },
+        {
+          "type": "liste",
+          "etiquette": "للتذكير",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الأصل",
+              "texte": "من الفعل dorer ومن اللاتينية deaurare، أي «كسا بالذهب»."
+            },
+            {
+              "nom": "الاستعمال",
+              "texte": "تمنح الكرواسان والعجين المورّق والفطائر لونًا ولمعانًا في الفرن."
+            },
+            {
+              "nom": "تنبيه",
+              "texte": "لا تختلط بالـ glaçage، وهو طبقة تُوضع بعد الخبز."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "أي كلمة نشرح لاحقًا؟",
+          "texte": "أخبرونا في التعليقات بمصطلح من المطبخ تودّون معرفة معناه.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "كلمة اليوم: la dorure.\n\nفي صناعة الحلويات والمخبوزات، هي بيض مخفوق، يُضاف إليه أحيانًا قليل من الحليب أو الماء، يُدهن بالفرشاة على العجين قبل دخوله الفرن. وعند الخبز يكتسب سطح العجين لونًا ذهبيًا ولمعانًا لطيفًا.\n\nتعود الكلمة إلى الفعل الفرنسي dorer، المشتق من اللاتينية deaurare بمعنى «كسا بالذهب». وتُستعمل مع الكرواسان والعجين المورّق والفطائر وكثير من تحضيرات الأعياد.\n\nولا ينبغي الخلط بينها وبين الـ glaçage، وهو طبقة تُوضع بعد الخبز. حركة بسيطة، لكنها تتطلب يدًا ثابتة.\n\nأي مصطلح من مطبخ الحرفيين تودّون أن نشرحه قريبًا؟\n\n#LeMot #Dorure #Patisserie #Boulangerie #CuisineFrancaise #ISFRAC"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/cookies-food-snack-breakfast-baked-5711139/"
+}
