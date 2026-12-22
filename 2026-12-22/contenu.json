@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-22",
+  "rubrique": "geste",
+  "sujet": "Le geste : découper une volaille rôtie (chapon, poularde, dinde des fêtes)",
+  "requete_photo": "carving roast chicken hands knife",
+  "requete_photo_secours": "roast poultry carving board",
+  "mots_cles_photo": [
+    "carving",
+    "roast",
+    "poultry",
+    "knife",
+    "hands",
+    "cutting board"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le geste",
+          "titre": "Découper une volaille rôtie",
+          "texte": "Le dernier geste avant de passer à table : méthode et lame bien affûtée.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Aviavlad / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 1,
+          "titre": "Laisser reposer la volaille",
+          "texte": "Sortez la volaille du four et couvrez-la sans serrer d'aluminium. Quinze à vingt minutes de repos gardent les jus dans la chair."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 2,
+          "titre": "Détacher les cuisses",
+          "texte": "Incisez la peau entre la cuisse et le corps, faites pivoter la cuisse pour déboîter l'articulation, puis coupez le long de l'os."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 3,
+          "titre": "Lever les suprêmes",
+          "texte": "Incisez de part et d'autre du bréchet, puis suivez la carcasse avec la lame pour détacher chaque blanc d'un seul tenant."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 4,
+          "titre": "Trancher en travers des fibres",
+          "texte": "Coupez les blancs en tranches régulières, perpendiculaires aux fibres : la chair reste tendre. Dressez avec les cuisses et les jus."
+        },
+        {
+          "type": "fin",
+          "titre": "Qui découpe chez vous ?",
+          "texte": "Retrouvez chaque jour un geste, un produit ou un mot de la gastronomie française.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le chapon, la poularde ou la dinde sortent du four, dorés à point. Reste un dernier geste, celui qui se fait sous les yeux des convives : la découpe.\n\nQuelques repères suffisent. Un temps de repos pour que les jus se répartissent, puis les cuisses détachées à l'articulation, les blancs levés le long de l'os, et des tranches coupées en travers des fibres.\n\nUne lame bien affûtée et une planche stable font le reste. Ce geste demande de la méthode plus que de la force.\n\nEt chez vous, qui tient le couteau le soir du réveillon ?\n\n#gastronomiefrancaise #legeste #decoupe #volaille #noel #cuisinefrancaise"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The technique",
+          "titre": "Carving a roast bird",
+          "texte": "The last step before everyone sits down: a sharp knife and a clear method.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Aviavlad / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 1,
+          "titre": "Let the bird rest",
+          "texte": "Take it out of the oven and cover it loosely with foil. Fifteen to twenty minutes of resting keeps the juices in the meat."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 2,
+          "titre": "Remove the legs",
+          "texte": "Cut the skin between leg and body, pivot the leg to free the joint, then cut along the bone to detach it."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 3,
+          "titre": "Lift off the breasts",
+          "texte": "Cut down each side of the breastbone, then follow the carcass with the blade to free each breast in one piece."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 4,
+          "titre": "Slice across the grain",
+          "texte": "Cut the breasts into even slices across the fibres so the meat stays tender. Serve with the legs and the pan juices."
+        },
+        {
+          "type": "fin",
+          "titre": "Who carves at your table?",
+          "texte": "Every day, discover a technique, a product or a word from French gastronomy.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The capon, the poularde or the turkey comes out of the oven, golden and glistening. One last step remains, and it happens in front of your guests: carving.\n\nA few landmarks are enough. Let the bird rest so the juices settle, then remove the legs at the joint, lift the breasts off along the bone, and slice them across the grain.\n\nA well-sharpened knife and a steady board do the rest. This technique calls for method far more than strength.\n\nWho holds the knife at your Christmas Eve dinner?\n\n#frenchgastronomy #cookingtechnique #carving #poultry #christmas #frenchcuisine"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الحركة",
+          "titre": "تقطيع الدجاجة المشوية",
+          "texte": "آخر حركة قبل الجلوس إلى المائدة: طريقة واضحة وسكين حادّة.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Aviavlad / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 1,
+          "titre": "اتركوها ترتاح",
+          "texte": "أخرجوا الدجاجة من الفرن وغطّوها برفق بورق الألمنيوم. راحة من 15 إلى 20 دقيقة تحفظ العصارة داخل اللحم."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 2,
+          "titre": "افصلوا الأفخاذ",
+          "texte": "اقطعوا الجلد بين الفخذ والجسم، ثم أدِيروا الفخذ لفكّ المفصل، واقطعوا بمحاذاة العظم."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 3,
+          "titre": "انزعوا الصدرين",
+          "texte": "اقطعوا على جانبي عظمة الصدر، ثم اتبعوا الهيكل بالنصل لفصل كل صدر قطعة واحدة."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 4,
+          "titre": "قطّعوا عكس الألياف",
+          "texte": "قطّعوا الصدر إلى شرائح متساوية بعمودية على الألياف ليبقى اللحم طريًّا. قدّموه مع الأفخاذ وعصارة الطهي."
+        },
+        {
+          "type": "fin",
+          "titre": "من يقطّع الدجاجة عندكم؟",
+          "texte": "كل يوم، حركة أو منتج أو كلمة من عالم المطبخ الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "تخرج الدجاجة أو الديك الرومي من الفرن ذهبيّة اللون، وتبقى حركة أخيرة تتم أمام الضيوف: التقطيع.\n\nتكفي بضعة معالم: وقت راحة لتتوزّع العصارة، ثم فصل الأفخاذ عند المفصل، ثم نزع الصدرين بمحاذاة العظم، وأخيرًا تقطيعهما إلى شرائح عكس اتجاه الألياف.\n\nسكين حادّة ولوح ثابت يكملان العمل. هذه الحركة تحتاج إلى طريقة أكثر مما تحتاج إلى قوة.\n\nومن يمسك السكين على مائدتكم في ليلة رأس السنة؟\n\n#المطبخ_الفرنسي #حركة_الطبخ #تقطيع #دواجن #الأعياد #فن_الطهي"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/chicken-kitchen-food-close-up-8266951/"
+}
