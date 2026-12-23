@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-23",
+  "rubrique": "metier",
+  "sujet": "Le métier d'ostréiculteur, à l'approche du réveillon",
+  "requete_photo": "oyster farmer hands oyster bags",
+  "requete_photo_secours": "oyster farming coast",
+  "mots_cles_photo": [
+    "huître",
+    "ostréiculteur",
+    "poches",
+    "marée",
+    "claire"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Un métier",
+          "titre": "L'ostréiculteur",
+          "texte": "Il élève l'huître au rythme des marées, et nos tables de fin d'année dépendent de son travail.",
+          "photo": "photo.jpg",
+          "credit": "Photo : We-Lee / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Élever en poches",
+              "texte": "Les jeunes huîtres grandissent dans des poches grillagées, posées sur des tables à marée basse."
+            },
+            {
+              "nom": "Retourner",
+              "texte": "Il retourne les poches à intervalles réguliers pour éviter que les huîtres se collent entre elles."
+            },
+            {
+              "nom": "Trier, calibrer",
+              "texte": "Avant la vente, chaque huître est triée et classée selon son calibre."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses produits",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Fine de claire",
+              "texte": "Affinée en claire, un bassin peu profond du littoral atlantique, avant d'être vendue."
+            },
+            {
+              "nom": "Marennes-Oléron",
+              "texte": "Une indication géographique protégée pour les huîtres de ce bassin charentais."
+            },
+            {
+              "nom": "Belon",
+              "texte": "Huître plate élevée dans la rivière de Belon, dans le Finistère."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Une huître, combien de marées ?",
+          "texte": "Retrouvez chaque jour un métier, un geste, un produit de la gastronomie française.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "L'ostréiculteur : un métier qui se règle sur la mer.\n\nÀ l'approche du réveillon, les huîtres s'invitent sur de nombreuses tables. Avant d'arriver dans l'assiette, elles ont grandi au rythme des marées, dans des poches posées sur des tables d'élevage, sous le regard de celui qui les élève.\n\nSon travail est fait de gestes répétés : retourner les poches, trier, calibrer, puis affiner certaines huîtres en claire. Chaque région a ses appellations et ses habitudes, de la fine de claire à l'huître plate de Belon, en passant par les huîtres de Marennes-Oléron, protégées par une IGP.\n\nUne prochaine fois que vous ouvrirez une douzaine, pensez à ceux qui les ont soignées pendant des années.\n\n#ISFRAC #gastronomiefrancaise #ostreiculteur #huitres #metiersdebouche #reveillon"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "A craft",
+          "titre": "The oyster farmer",
+          "texte": "He raises oysters to the rhythm of the tides, and our year-end tables depend on his work.",
+          "photo": "photo.jpg",
+          "credit": "Photo: We-Lee / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "The gestures",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Growing in bags",
+              "texte": "Young oysters grow in mesh bags set on trestle tables, uncovered at low tide."
+            },
+            {
+              "nom": "Turning",
+              "texte": "He turns the bags at regular intervals so the oysters do not stick to one another."
+            },
+            {
+              "nom": "Sorting, grading",
+              "texte": "Before sale, each oyster is sorted and graded by size."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "The products",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Fine de claire",
+              "texte": "Finished in a claire, a shallow pond on the Atlantic coast, before it goes to market."
+            },
+            {
+              "nom": "Marennes-Oléron",
+              "texte": "Oysters from this Charente basin carry a protected geographical indication (PGI)."
+            },
+            {
+              "nom": "Belon",
+              "texte": "A flat oyster raised in the Belon river, in Finistère, Brittany."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "How many tides for one oyster?",
+          "texte": "Every day, discover a craft, a gesture or a product of French gastronomy.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The oyster farmer: a craft set by the sea.\n\nAs New Year's Eve approaches, oysters find their way onto many French tables. Before reaching the plate, they have grown with the tides, in bags set on farming tables, under the eye of the person who raises them.\n\nThe work is made of repeated gestures: turning the bags, sorting, grading, and finishing some oysters in a claire. Each region has its own names and habits, from the fine de claire to the flat Belon oyster, including the Marennes-Oléron oysters, protected by a PGI.\n\nNext time you open a dozen, spare a thought for those who looked after them for years.\n\n#ISFRAC #frenchgastronomy #oysterfarmer #oysters #frenchcraft #newyearseve"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "مهنة",
+          "titre": "مُربّي المحار",
+          "texte": "يرعى المحار مع حركة المدّ والجزر، وتعتمد موائد آخر السنة على عمله.",
+          "photo": "photo.jpg",
+          "credit": "صورة: We-Lee / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "حركاته",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "التربية في أكياس",
+              "texte": "ينمو المحار الصغير في أكياس شبكية موضوعة على طاولات تظهر عند انحسار المدّ."
+            },
+            {
+              "nom": "قلب الأكياس",
+              "texte": "يقلب الأكياس بانتظام كي لا يلتصق المحار ببعضه."
+            },
+            {
+              "nom": "الفرز والتصنيف",
+              "texte": "قبل البيع تُفرز كل محارة وتُصنَّف بحسب حجمها."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "منتجاته",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "فين دو كلير",
+              "texte": "يُصقَل في «كلير»، حوض قليل العمق على ساحل الأطلسي، قبل أن يُباع."
+            },
+            {
+              "nom": "ماران أولرون",
+              "texte": "محار هذا الحوض في شارانت يحمل بيانًا جغرافيًا محميًا."
+            },
+            {
+              "nom": "بيلون",
+              "texte": "محار مسطّح يُربّى في نهر بيلون في منطقة فينيستير."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "كم مدًّا تحتاج المحارة الواحدة؟",
+          "texte": "كل يوم مهنة أو حركة أو منتج من المطبخ الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "مُربّي المحار: مهنة تسير على إيقاع البحر.\n\nمع اقتراب ليلة رأس السنة، يحضر المحار على كثير من الموائد الفرنسية. وقبل أن يصل إلى الصحن، يكبر مع المدّ والجزر في أكياس موضوعة على طاولات التربية، تحت عناية من يرعاه.\n\nيقوم عمله على حركات متكررة: قلب الأكياس، والفرز، والتصنيف بحسب الحجم، ثم صقل بعض أنواع المحار في أحواض «كلير». ولكل منطقة أسماؤها وعاداتها، من «فين دو كلير» إلى المحار المسطّح «بيلون»، مرورًا بمحار ماران أولرون الذي يحمل بيانًا جغرافيًا محميًا.\n\nوفي المرة القادمة التي تفتحون فيها دزينة منه، تذكّروا من اعتنى به سنوات.\n\n#ISFRAC #المطبخ_الفرنسي #المحار #مهن_الطعام #ISFRAC_AR"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/shell-oyster-ocean-sea-5480130/"
+}
