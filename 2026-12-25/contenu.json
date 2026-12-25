@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-25",
+  "rubrique": "quiz",
+  "sujet": "Le quiz : le marron glacé, ouvrage de confiseur",
+  "requete_photo": "candied chestnuts confectioner hands",
+  "requete_photo_secours": "chestnuts sugar confectionery",
+  "mots_cles_photo": [
+    "marron glacé",
+    "confiseur",
+    "châtaigne",
+    "sucre",
+    "Noël"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le quiz",
+          "titre": "Le marron glacé, ouvrage de confiseur",
+          "texte": "Trois réponses, une seule juste : à vous de jouer.",
+          "photo": "photo.jpg",
+          "credit": "Photo : la-fontaine / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "La question",
+          "titre": "Comment le confiseur prépare-t-il un marron glacé ?",
+          "reponses": [
+            "Il le passe au chalumeau",
+            "Il l'imprègne de sirops de sucre successifs",
+            "Il l'enrobe de chocolat fondu"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "La réponse",
+          "numero": 2,
+          "titre": "Il l'imprègne de sirops de sucre successifs",
+          "texte": "Les marrons cuits sont plongés dans des sirops de sucre de plus en plus concentrés, sur plusieurs jours. Un glaçage final leur donne leur brillance."
+        },
+        {
+          "type": "fin",
+          "titre": "Un autre métier à deviner ?",
+          "texte": "Retrouvez chaque jour la gastronomie française, de l'atelier à la table.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le marron glacé fait partie des douceurs que l'on retrouve sur les tables de fin d'année. Derrière sa surface brillante se cache un travail de confiseur qui demande du temps et de la patience.\n\nPour ce quiz, une seule question : comment s'y prend-on pour le préparer ? Trois réponses sont proposées, une seule est juste. Faites défiler pour découvrir la réponse et son explication.\n\nEt vous, quelle était votre intuition ? Dites-le-nous en commentaire.\n\nJoyeux Noël à toutes et à tous.\n\n#quiz #marronglace #confiserie #noel #metiersdebouche #gastronomiefrancaise"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The quiz",
+          "titre": "The marron glacé, a confectioner's craft",
+          "texte": "Three answers, only one is right: your turn to play.",
+          "photo": "photo.jpg",
+          "credit": "Photo: la-fontaine / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "The question",
+          "titre": "How does a confectioner make a marron glacé?",
+          "reponses": [
+            "With a blowtorch",
+            "By steeping it in successive sugar syrups",
+            "By coating it in melted chocolate"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "The answer",
+          "numero": 2,
+          "titre": "By steeping it in successive sugar syrups",
+          "texte": "Cooked chestnuts are immersed in ever more concentrated sugar syrups over several days. A final glaze gives them their shine."
+        },
+        {
+          "type": "fin",
+          "titre": "Another craft to guess?",
+          "texte": "Discover French gastronomy every day, from the workshop to the table.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The marron glacé is one of those sweets that appear on tables at the end of the year. Behind its glossy surface lies the work of a confectioner, which takes time and patience.\n\nFor this quiz, one question: how is it made? Three answers are offered and only one is correct. Swipe to find the answer and its explanation.\n\nWhat was your instinct? Tell us in the comments.\n\nMerry Christmas to all of you.\n\n#quiz #marronglace #confectionery #christmas #frenchfood #frenchgastronomy"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الاختبار",
+          "titre": "الكستناء المسكّرة، صنعة الحلواني",
+          "texte": "ثلاث إجابات وواحدة صحيحة فقط: حان وقت اللعب.",
+          "photo": "photo.jpg",
+          "credit": "صورة: la-fontaine / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "السؤال",
+          "titre": "كيف يحضّر الحلواني الكستناء المسكّرة؟",
+          "reponses": [
+            "يمرّرها على لهب مباشر",
+            "يغمرها في شرابات سكر متعاقبة",
+            "يغطّيها بالشوكولاتة الذائبة"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "الإجابة",
+          "numero": 2,
+          "titre": "يغمرها في شرابات سكر متعاقبة",
+          "texte": "تُغمر حبات الكستناء المطبوخة في شرابات سكر تزداد تركيزًا يومًا بعد يوم. ثم تُغطّى بطبقة لامعة في المرحلة الأخيرة."
+        },
+        {
+          "type": "fin",
+          "titre": "هل تخمّنون صنعة أخرى؟",
+          "texte": "تابعوا كل يوم فنون المطبخ الفرنسي، من الورشة إلى المائدة.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "الكستناء المسكّرة من الحلوى التي تزيّن موائد نهاية العام. وخلف سطحها اللامع عمل حلواني يتطلب وقتًا وصبرًا.\n\nفي هذا الاختبار سؤال واحد: كيف تُحضَّر؟ أمامكم ثلاث إجابات، واحدة منها فقط صحيحة. مرّروا لتعرفوا الإجابة وشرحها.\n\nما هو تخمينكم؟ شاركونا به في التعليقات.\n\nعيد ميلاد مجيد للجميع.\n\n#اختبار #كستناء_مسكرة #حلويات #عيد_الميلاد #المطبخ_الفرنسي #isfrac"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/cake-mont-blanc-suites-autumn-462552/"
+}
