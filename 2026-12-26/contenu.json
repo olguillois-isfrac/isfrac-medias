@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-26",
+  "rubrique": "saison",
+  "sujet": "De saison : les bredele d'Alsace, petits biscuits de Noël (26 décembre, Saint-Étienne, férié en Alsace-Moselle)",
+  "requete_photo": "Christmas butter cookies cutters",
+  "requete_photo_secours": "Christmas biscuits baking",
+  "mots_cles_photo": [
+    "biscuits",
+    "Noël",
+    "Alsace",
+    "sablés",
+    "emporte-pièce"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "De saison",
+          "titre": "Les bredele d'Alsace",
+          "texte": "Ces petits biscuits de Noël parfument les maisons alsaciennes dès l'Avent.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "Le chiffre",
+          "chiffre": "26",
+          "titre": "décembre, second jour de Noël, férié en Alsace et en Moselle",
+          "texte": "En Alsace-Moselle, la Saint-Étienne est un jour férié. Les bredele, préparés pendant l'Avent, restent sur la table des fêtes."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Quatre bredele",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Zimtsterne",
+              "texte": "Étoiles à la cannelle et aux amandes, recouvertes d'un glaçage blanc."
+            },
+            {
+              "nom": "Anisbredele",
+              "texte": "Petits biscuits parfumés à l'anis."
+            },
+            {
+              "nom": "Butterbredele",
+              "texte": "Sablés au beurre, découpés à l'emporte-pièce en formes variées."
+            },
+            {
+              "nom": "Spritzbredele",
+              "texte": "Pâte façonnée à la poche à douille, en S, en couronnes ou en bâtonnets."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Et chez vous, quel est le biscuit de Noël ?",
+          "texte": "Dites-nous quelle recette de fêtes se transmet dans votre famille.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le 26 décembre, jour de la Saint-Étienne, est férié en Alsace et en Moselle. Une bonne occasion de prolonger la fête autour d'une assiette de bredele.\n\nCes petits biscuits de Noël alsaciens se préparent surtout pendant l'Avent. Chaque famille a ses recettes : étoiles à la cannelle et aux amandes, biscuits à l'anis, sablés au beurre découpés à l'emporte-pièce, pâtes pressées à la poche.\n\nLe geste compte autant que la liste d'ingrédients : abaisser la pâte avec régularité, découper, dorer, surveiller la cuisson. Des biscuits simples, qui demandent de la précision et un peu de patience.\n\nQuel est votre bredele préféré ?\n\n#bredele #Alsace #Noel #biscuits #patisserie #tradition #isfrac"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "In season",
+          "titre": "Bredele, Alsace's Christmas biscuits",
+          "texte": "These small Christmas biscuits fill Alsatian homes with their scent from Advent on.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "The number",
+          "chiffre": "26",
+          "titre": "December, the second day of Christmas, a public holiday in Alsace and Moselle",
+          "texte": "In Alsace-Moselle, St Stephen's Day is a public holiday. Bredele, baked during Advent, stay on the festive table."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Four bredele",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Zimtsterne",
+              "texte": "Cinnamon and almond stars, topped with a white icing."
+            },
+            {
+              "nom": "Anisbredele",
+              "texte": "Small biscuits scented with aniseed."
+            },
+            {
+              "nom": "Butterbredele",
+              "texte": "Butter shortbread, cut with cookie cutters into all kinds of shapes."
+            },
+            {
+              "nom": "Spritzbredele",
+              "texte": "Dough piped through a nozzle into S shapes, rings or short sticks."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "What is your family's Christmas biscuit?",
+          "texte": "Tell us which festive recipe is passed down at your table.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "December 26, St Stephen's Day, is a public holiday in Alsace and Moselle. A good reason to keep the celebration going with a plate of bredele.\n\nThese small Alsatian Christmas biscuits are mostly baked during Advent. Every family has its own recipes: cinnamon and almond stars, aniseed biscuits, butter shortbread cut into shapes, piped doughs.\n\nThe technique matters as much as the ingredients: rolling the dough evenly, cutting, glazing, watching the bake. Simple biscuits that call for precision and a little patience.\n\nWhich bredele is your favourite?\n\n#bredele #Alsace #Christmas #biscuits #baking #frenchfood #isfrac"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "موسمي",
+          "titre": "بريدلة ألزاس",
+          "texte": "بسكويت صغير لعيد الميلاد تفوح رائحته في بيوت ألزاس منذ بداية أسابيع التحضير للعيد.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "الرقم",
+          "chiffre": "26",
+          "titre": "ديسمبر، ثاني أيام عيد الميلاد، عطلة رسمية في ألزاس ومنطقة موزيل",
+          "texte": "في ألزاس وموزيل يوم القديس إتيان عطلة رسمية. وتبقى البريدلة، التي تُحضَّر قبل العيد، حاضرة على مائدة الاحتفال."
+        },
+        {
+          "type": "liste",
+          "etiquette": "أربعة أنواع من البريدلة",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "زيمتشترن",
+              "texte": "نجوم بالقرفة واللوز، مغطاة بطبقة بيضاء من الغلازور."
+            },
+            {
+              "nom": "أنيسبريدلة",
+              "texte": "بسكويت صغير بنكهة اليانسون."
+            },
+            {
+              "nom": "بوتربريدلة",
+              "texte": "بسكويت هش بالزبدة، يُقطَّع بقوالب على أشكال متنوعة."
+            },
+            {
+              "nom": "شبريتزبريدلة",
+              "texte": "عجين يُشكَّل بكيس التزيين على هيئة حرف S أو أكاليل أو أعواد قصيرة."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "وما بسكويت العيد في عائلتك؟",
+          "texte": "شاركونا وصفة الاحتفالات التي تنتقل من جيل إلى جيل في بيتكم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "يوافق 26 ديسمبر يوم القديس إتيان، وهو عطلة رسمية في ألزاس ومنطقة موزيل. مناسبة جميلة لإطالة أجواء العيد حول طبق من البريدلة.\n\nهذا البسكويت الصغير من تقاليد ألزاس في عيد الميلاد، ويُحضَّر خصوصًا خلال الأسابيع التي تسبق العيد. لكل عائلة وصفاتها: نجوم بالقرفة واللوز، وبسكويت باليانسون، وبسكويت بالزبدة يُقطَّع بالقوالب، وعجائن تُشكَّل بكيس التزيين.\n\nالحركة المتقنة لا تقل أهمية عن المقادير: فرد العجين بانتظام، والتقطيع، والتلميع، ومراقبة الخَبز. بسكويت بسيط يتطلب دقة وقليلًا من الصبر.\n\nما نوع البريدلة المفضل لديكم؟\n\n#bredele #Alsace #Noel #biscuits #patisserie #tradition #isfrac"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/cookies-stars-christmas-pastry-5847940/"
+}
