@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-27",
+  "rubrique": "saviez-vous",
+  "sujet": "Le saviez-vous : la baguette, savoir-faire inscrit à l'UNESCO en 2022",
+  "requete_photo": "baker scoring baguette dough",
+  "requete_photo_secours": "fresh baked bread bakery",
+  "mots_cles_photo": [
+    "baguette",
+    "boulanger",
+    "pain",
+    "farine",
+    "fournil"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le saviez-vous",
+          "titre": "La baguette inscrite à l'UNESCO en 2022",
+          "texte": "L'UNESCO a reconnu en 2022 le savoir-faire artisanal et la culture de la baguette de pain.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "En dates",
+          "elements": [
+            {
+              "nom": "1993",
+              "texte": "Un décret fixe les règles du « pain de tradition française », sans surgélation."
+            },
+            {
+              "nom": "1994",
+              "texte": "Paris lance son Grand Prix de la baguette, concours annuel entre boulangers."
+            },
+            {
+              "nom": "2022",
+              "texte": "L'UNESCO inscrit le savoir-faire artisanal et la culture de la baguette de pain."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Aujourd'hui",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Quatre bases",
+              "texte": "Farine, eau, sel, levure ou levain : la base d'une baguette."
+            },
+            {
+              "nom": "Coup de lame",
+              "texte": "Les entailles sur la pâte guident son ouverture à la cuisson."
+            },
+            {
+              "nom": "Un geste transmis",
+              "texte": "Pétrissage, pousse, façonnage, cuisson : le boulanger les transmet."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Et vous, quel bout croquez-vous en premier ?",
+          "texte": "Retrouvez chaque jour un fait, un geste ou un produit de la gastronomie française.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "En 2022, l'UNESCO a inscrit « le savoir-faire artisanal et la culture de la baguette de pain » sur la liste du patrimoine culturel immatériel de l'humanité. Ce qui est reconnu, ce n'est pas seulement un produit : ce sont des gestes et une culture du quotidien.\n\nQuelques repères : en 1993, un décret a fixé les règles du « pain de tradition française », qui exclut notamment la surgélation. Depuis 1994, un concours parisien récompense chaque année des boulangers pour leur baguette.\n\nFarine, eau, sel, levure ou levain, puis du temps : pétrir, laisser pousser, façonner, inciser, cuire. En cette fin d'année, la baguette reste sur toutes les tables, des plus simples aux plus festives.\n\nSource : UNESCO, liste du patrimoine culturel immatériel.\n\n#baguette #boulangerie #patrimoine #gastronomiefrancaise #savoirfaire #UNESCO"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Did you know",
+          "titre": "The baguette, on UNESCO's list since 2022",
+          "texte": "In 2022, UNESCO recognised the artisanal know-how and culture of baguette bread.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "Key dates",
+          "elements": [
+            {
+              "nom": "1993",
+              "texte": "A decree sets the rules for « pain de tradition française », which rules out deep-freezing."
+            },
+            {
+              "nom": "1994",
+              "texte": "Paris launches its Grand Prix de la baguette, a yearly contest between bakers."
+            },
+            {
+              "nom": "2022",
+              "texte": "UNESCO lists the artisanal know-how and culture of baguette bread."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Today",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Four basics",
+              "texte": "Flour, water, salt, yeast or sourdough: the foundation of a baguette."
+            },
+            {
+              "nom": "The scoring",
+              "texte": "Cuts in the dough guide how the loaf opens up as it bakes."
+            },
+            {
+              "nom": "Handed down",
+              "texte": "Kneading, proving, shaping, baking: bakers pass these steps on."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which end do you bite into first?",
+          "texte": "Every day, a fact, a gesture or a product from French gastronomy.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "In 2022, UNESCO added \"the artisanal know-how and culture of baguette bread\" to its list of the Intangible Cultural Heritage of Humanity. What is recognised is not just a product, but everyday gestures and a way of life.\n\nA few landmarks: in 1993, a decree set the rules for \"pain de tradition française\", which rules out deep-freezing among other things. Since 1994, a yearly Paris contest has rewarded bakers for their baguettes.\n\nFlour, water, salt, yeast or sourdough, and above all time: kneading, proving, shaping, scoring, baking. At the end of the year, the baguette is still on every table, from the simplest meal to the most festive.\n\nSource: UNESCO, Intangible Cultural Heritage list.\n\n#baguette #bakery #frenchfood #heritage #craftsmanship #UNESCO"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "هل تعلم؟",
+          "titre": "الباغيت على قائمة اليونسكو منذ 2022",
+          "texte": "في عام 2022 اعترفت اليونسكو بالمهارة الحرفية وثقافة خبز الباغيت.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Pixabay"
+        },
+        {
+          "type": "frise",
+          "etiquette": "في تواريخ",
+          "elements": [
+            {
+              "nom": "1993",
+              "texte": "مرسوم يحدد قواعد «الخبز التقليدي الفرنسي» ويمنع فيه التجميد العميق."
+            },
+            {
+              "nom": "1994",
+              "texte": "باريس تطلق الجائزة الكبرى للباغيت، مسابقة سنوية بين الخبّازين."
+            },
+            {
+              "nom": "2022",
+              "texte": "اليونسكو تدرج المهارة الحرفية وثقافة خبز الباغيت في قائمة التراث."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "اليوم",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "أربعة مكوّنات",
+              "texte": "طحين وماء وملح وخميرة أو عجينة مخمّرة: أساس الباغيت."
+            },
+            {
+              "nom": "الشقّ بالشفرة",
+              "texte": "الشقوق على العجين توجّه انفتاح الرغيف أثناء الخَبز."
+            },
+            {
+              "nom": "حركات تُورَّث",
+              "texte": "عجن وتخمير وتشكيل وخَبز: خطوات ينقلها الخبّاز لمن بعده."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "من أي طرف تبدؤون بقضم الباغيت؟",
+          "texte": "كل يوم معلومة أو حركة أو منتج من المطبخ الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "في عام 2022 أدرجت اليونسكو «المهارة الحرفية وثقافة خبز الباغيت» في قائمة التراث الثقافي غير المادي للإنسانية. والمقصود هنا ليس منتجاً فحسب، بل حركات وثقافة ترافق الحياة اليومية.\n\nبعض المحطات: في عام 1993 حدد مرسوم قواعد «الخبز التقليدي الفرنسي» الذي يمنع التجميد العميق، ومنذ عام 1994 تكافئ مسابقة سنوية في باريس خبّازين على أجود ما يصنعونه من الباغيت.\n\nطحين وماء وملح وخميرة أو عجينة مخمّرة، ثم الكثير من الوقت: عجن وتخمير وتشكيل وشقّ وخَبز. وفي نهاية العام تبقى الباغيت حاضرة على كل المائدة، من أبسطها إلى أكثرها احتفاءً.\n\nالمصدر: اليونسكو، قائمة التراث الثقافي غير المادي.\n\n#باغيت #مخبز #المطبخ_الفرنسي #تراث #حرفة #اليونسكو"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/dough-pizza-food-delicious-cheese-5349412/"
+}
