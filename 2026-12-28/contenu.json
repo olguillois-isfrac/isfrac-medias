@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-28",
+  "rubrique": "mot",
+  "sujet": "Le mot : brider, maintenir une volaille à la ficelle avant de la rôtir",
+  "requete_photo": "hands tying chicken with string",
+  "requete_photo_secours": "trussed roast chicken kitchen",
+  "mots_cles_photo": [
+    "chicken",
+    "string",
+    "trussing",
+    "kitchen",
+    "hands"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le mot",
+          "titre": "Brider",
+          "texte": "Avant d'entrer au four, la volaille des fêtes reçoit un dernier geste : un tour de ficelle.",
+          "photo": "photo.jpg",
+          "credit": "Photo : AsterXC / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "Définition",
+          "mot": "Brider",
+          "nature": "verbe transitif · cuisine",
+          "texte": "Maintenir les membres d'une volaille contre le corps avec de la ficelle, pour qu'elle cuise de façon régulière et garde une belle forme.",
+          "exemple": "Le cuisinier bride la volaille avant de l'enfourner."
+        },
+        {
+          "type": "liste",
+          "etiquette": "À retenir",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Origine",
+              "texte": "Dérivé de « bride », la courroie qui retient la tête du cheval : même idée de lien qui maintient."
+            },
+            {
+              "nom": "Utilité",
+              "texte": "Cuisses et ailes restent serrées : cuisson plus homogène et pièce plus nette à découper."
+            },
+            {
+              "nom": "Ne pas confondre",
+              "texte": "On ficelle un rôti de viande ; on bride une volaille, en suivant la forme de l'animal."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Un mot, un geste, chaque jour",
+          "texte": "Retrouvez ici le vocabulaire des métiers de bouche, expliqué simplement.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le mot du jour : brider.\n\nBrider une volaille, c'est maintenir cuisses et ailes contre le corps avec de la ficelle de cuisine, parfois à l'aide d'une aiguille. Le geste donne à la pièce une forme compacte, qui cuit de façon plus régulière.\n\nLe verbe vient de « bride », la courroie qui retient la tête du cheval : on retrouve l'idée d'un lien qui tient en place. À ne pas confondre avec ficeler, qui s'emploie plutôt pour les rôtis de viande.\n\nÀ l'approche du réveillon du Nouvel An, c'est le dernier geste avant d'enfourner chapon, poularde ou dinde.\n\n#ISFRAC #LeMot #Brider #CuisineFrancaise #Volaille #MetiersDeBouche"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The word",
+          "titre": "Brider",
+          "texte": "Before the festive bird goes into the oven, it gets one last touch: a few turns of string.",
+          "photo": "photo.jpg",
+          "credit": "Photo: AsterXC / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "Definition",
+          "mot": "Brider",
+          "nature": "transitive verb · cooking",
+          "texte": "To truss a bird: to tie its legs and wings close to the body with kitchen string, so it cooks evenly and keeps a neat shape.",
+          "exemple": "« Le cuisinier bride la volaille. » The cook trusses the bird."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Worth knowing",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Origin",
+              "texte": "From « bride », the strap that holds a horse's head: the same idea of a tie that keeps things in place."
+            },
+            {
+              "nom": "Purpose",
+              "texte": "Legs and wings stay tight: more even cooking and a bird that is easier to carve."
+            },
+            {
+              "nom": "Not to confuse",
+              "texte": "One ties up a meat roast (ficeler); one trusses a bird (brider), following its shape."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "One word, one gesture, every day",
+          "texte": "Come back for the vocabulary of French food trades, explained simply.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The word of the day: brider.\n\nTo brider a bird is to truss it: legs and wings are held against the body with kitchen string, sometimes using a trussing needle. The bird takes a compact shape and cooks more evenly.\n\nThe verb comes from « bride », the strap that holds a horse's head, so the idea of a tie that holds things in place is the same. Not to be confused with ficeler, which is used more for meat roasts.\n\nAs New Year's Eve approaches, it is the last step before a capon, a poularde or a turkey goes into the oven.\n\n#ISFRAC #WordOfTheDay #Brider #FrenchCuisine #Poultry #CulinaryVocabulary"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الكلمة",
+          "titre": "Brider",
+          "texte": "قبل دخول طائر الأعياد إلى الفرن، تأتي لمسة أخيرة: بضع لفّات من الخيط.",
+          "photo": "photo.jpg",
+          "credit": "صورة: AsterXC / Pixabay"
+        },
+        {
+          "type": "definition",
+          "etiquette": "التعريف",
+          "mot": "Brider",
+          "nature": "فعل متعدٍّ · الطبخ",
+          "texte": "ربط أجنحة الطائر وأفخاذه وتثبيتها إلى جسمه بخيط المطبخ، ليُطهى بالتساوي ويحافظ على شكل متناسق.",
+          "exemple": "Le cuisinier bride la volaille. — يربط الطباخ الطائر قبل إدخاله إلى الفرن."
+        },
+        {
+          "type": "liste",
+          "etiquette": "للتذكّر",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "الأصل",
+              "texte": "مشتقّ من « bride » أي اللجام الذي يمسك رأس الحصان: الفكرة نفسها، رباط يثبّت."
+            },
+            {
+              "nom": "الفائدة",
+              "texte": "تبقى الأفخاذ والأجنحة متلاصقة، فيُطهى الطائر بانتظام ويسهل تقطيعه."
+            },
+            {
+              "nom": "تجنّب الخلط",
+              "texte": "نقول ficeler لربط قطعة لحم مشوية، و brider للطائر، بحسب شكله."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "كلمة وحركة كل يوم",
+          "texte": "تابعونا لاكتشاف مفردات مهن الطعام الفرنسية ببساطة.",
+          "bouton": "تابِعوا @isfrac_ar"
+        }
+      ],
+      "legende": "كلمة اليوم: brider.\n\nتعني brider ربط الطائر قبل الشيّ: تُثبَّت الأفخاذ والأجنحة إلى الجسم بخيط المطبخ، وأحيانًا بإبرة خاصة. بهذه الحركة تصبح القطعة متراصّة وتُطهى بالتساوي.\n\nيعود الفعل إلى كلمة « bride » أي اللجام الذي يمسك رأس الحصان، والفكرة واحدة: رباط يثبّت الشيء في مكانه. ولا يُخلط بينه وبين ficeler الذي يُستعمل عادةً لقطع اللحم المشوية.\n\nومع اقتراب ليلة رأس السنة، هي آخر خطوة قبل إدخال الطائر إلى الفرن.\n\n#ISFRAC #Brider #CuisineFrancaise #Volaille #MotDuJour #MetiersDeBouche"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/roast-chicken-dinner-spiced-dish-10248797/"
+}
