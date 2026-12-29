@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-29",
+  "rubrique": "geste",
+  "sujet": "Le geste : monter une crème chantilly, pour les desserts de fin d'année",
+  "requete_photo": "whisking cream in bowl",
+  "requete_photo_secours": "whipped cream dessert",
+  "mots_cles_photo": [
+    "cream",
+    "whisk",
+    "bowl",
+    "dessert"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le geste",
+          "titre": "Monter une crème chantilly",
+          "texte": "Quatre points pour une crème légère et bien tenue, parfaite pour accompagner les desserts de fête.",
+          "photo": "photo.jpg",
+          "credit": "Photo : PhotoloungeOne / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 1,
+          "titre": "Refroidir le matériel",
+          "texte": "Placer la crème entière (30 % de matières grasses au moins), le bol et le fouet au réfrigérateur. Le froid aide la crème à retenir l'air."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 2,
+          "titre": "Fouetter par paliers",
+          "texte": "Commencer à vitesse modérée, puis accélérer quand la crème épaissit. Les bulles d'air s'installent ainsi régulièrement."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 3,
+          "titre": "Sucrer en cours de route",
+          "texte": "Quand le fouet laisse des traces, ajouter le sucre glace et, si l'on veut, des graines de vanille. Poursuivre sans excès."
+        },
+        {
+          "type": "etape",
+          "etiquette": "Le geste",
+          "numero": 4,
+          "titre": "Stopper au bon moment",
+          "texte": "Arrêter quand la crème forme un bec d'oiseau au bout du fouet. Au-delà, elle devient granuleuse et tourne vers le beurre."
+        },
+        {
+          "type": "fin",
+          "titre": "Chantilly maison, et vous ?",
+          "texte": "Quel dessert de fête accompagnerez-vous d'une chantilly montée à la main ?",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "La chantilly accompagne les bûches, les tartes et les fruits de la fin d'année. Elle demande peu d'ingrédients, mais un geste précis.\n\nTout se joue dans le froid : une crème entière bien froide, un bol et un fouet refroidis. Le fouet fait entrer l'air peu à peu, d'abord doucement, puis plus vite à mesure que la crème épaissit.\n\nLe sucre se glisse en cours de route, quand les traces du fouet apparaissent. Reste l'essentiel : savoir s'arrêter. Une chantilly trop fouettée devient granuleuse et finit par tourner en beurre.\n\nQuel dessert de fête accompagnerez-vous d'une chantilly maison ?\n\n#chantilly #gestedecuisine #patisserie #dessertsdefete #cuisinefrancaise #savoirfaire"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The technique",
+          "titre": "Whipping Chantilly cream",
+          "texte": "Four points for a light, well-held cream that suits every festive dessert.",
+          "photo": "photo.jpg",
+          "credit": "Photo: PhotoloungeOne / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 1,
+          "titre": "Chill everything first",
+          "texte": "Put the heavy cream (at least 30% fat), the bowl and the whisk in the fridge. Cold helps the cream hold the air you whisk into it."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 2,
+          "titre": "Whisk in stages",
+          "texte": "Start at a moderate speed, then go faster as the cream thickens. The air bubbles settle in evenly."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 3,
+          "titre": "Sweeten along the way",
+          "texte": "Once the whisk leaves trails, add icing sugar and, if you like, vanilla seeds. Keep going, but gently."
+        },
+        {
+          "type": "etape",
+          "etiquette": "The technique",
+          "numero": 4,
+          "titre": "Stop at the right moment",
+          "texte": "Stop when the cream forms a soft peak, like a bird's beak, on the whisk. Go further and it turns grainy, then to butter."
+        },
+        {
+          "type": "fin",
+          "titre": "Homemade Chantilly, anyone?",
+          "texte": "Which festive dessert will you serve with hand-whipped cream?",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Chantilly cream goes with yule logs, tarts and fruit all through the festive season. It needs few ingredients, but a precise touch.\n\nIt all comes down to cold: well-chilled heavy cream, and a bowl and whisk chilled too. The whisk works air into the cream bit by bit, slowly at first, then faster as it thickens.\n\nSugar goes in along the way, once the whisk starts leaving trails. What matters most is knowing when to stop. Over-whipped cream turns grainy and ends up as butter.\n\nWhich festive dessert will you serve with homemade Chantilly?\n\n#chantilly #frenchcooking #pastry #festivedesserts #frenchcuisine #kitchentechnique"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الحركة",
+          "titre": "كيف تخفقون كريمة شانتيي",
+          "texte": "أربع نقاط للحصول على كريمة خفيفة ومتماسكة تزيّن حلويات الأعياد.",
+          "photo": "photo.jpg",
+          "credit": "صورة: PhotoloungeOne / Pixabay"
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 1,
+          "titre": "برّدوا الأدوات أولاً",
+          "texte": "ضعوا الكريمة السائلة كاملة الدسم (30 % دهون على الأقل) والوعاء والمخفقة في الثلاجة. البرودة تساعد الكريمة على حبس الهواء."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 2,
+          "titre": "اخفقوا على مراحل",
+          "texte": "ابدؤوا بسرعة متوسطة ثم زيدوها عندما تبدأ الكريمة بالتكاثف، فتتوزع فقاعات الهواء بانتظام."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 3,
+          "titre": "أضيفوا السكر تدريجياً",
+          "texte": "حين تترك المخفقة أثراً على سطح الكريمة، أضيفوا سكر البودرة وبذور الفانيليا إن شئتم، وواصلوا الخفق بلا مبالغة."
+        },
+        {
+          "type": "etape",
+          "etiquette": "الحركة",
+          "numero": 4,
+          "titre": "توقفوا في اللحظة المناسبة",
+          "texte": "توقفوا حين تشكّل الكريمة قمة ناعمة منحنية على المخفقة. وإن زدتم صارت حبيبية ثم تحولت إلى زبدة."
+        },
+        {
+          "type": "fin",
+          "titre": "شانتيي من صنع يديكم؟",
+          "texte": "أيّ حلوى من حلويات الأعياد ستقدمونها مع كريمة مخفوقة يدوياً؟",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "ترافق كريمة شانتيي الحلويات والفواكه والفطائر طوال موسم الأعياد. مكوناتها قليلة، لكنها تتطلب حركة دقيقة.\n\nكل شيء يبدأ من البرودة: كريمة سائلة كاملة الدسم باردة جداً، ووعاء ومخفقة مبرّدان. تُدخل المخفقة الهواء شيئاً فشيئاً، ببطء في البداية ثم بسرعة أكبر مع تكاثف الكريمة.\n\nيُضاف السكر في أثناء الخفق، حين تظهر آثار المخفقة. أما الأهم فهو معرفة لحظة التوقف، لأن الكريمة المبالغ في خفقها تصبح حبيبية ثم تتحول إلى زبدة.\n\nأيّ حلوى من حلويات الأعياد ستقدمونها مع شانتيي منزلية؟\n\n#شانتيي #حلويات_الأعياد #المطبخ_الفرنسي #فنون_الطهي #حلويات"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/bun-roll-cream-wheat-roll-pastries-6111335/"
+}
