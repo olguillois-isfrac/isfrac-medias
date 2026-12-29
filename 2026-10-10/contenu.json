@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-10",
+  "rubrique": "saison",
+  "sujet": "De saison : la tarte Tatin, tarte aux pommes caramélisées de l'automne",
+  "requete_photo": "caramelized apple tart baking",
+  "requete_photo_secours": "apple tart pastry kitchen",
+  "mots_cles_photo": [
+    "apple",
+    "tart",
+    "caramel",
+    "pastry",
+    "autumn"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "De saison",
+          "titre": "La tarte Tatin",
+          "texte": "En octobre, les pommes se cuisent sous la pâte, dans un caramel de beurre.",
+          "photo": "photo.jpg",
+          "credit": "Photo : Yuliya_Kozlikina5 / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "Le chiffre",
+          "chiffre": "2",
+          "titre": "Les sœurs Tatin, à Lamotte-Beuvron",
+          "texte": "La tarte est attribuée à Stéphanie et Caroline Tatin, qui tenaient un hôtel en Sologne à la fin du XIXe siècle."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Les quatre gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Les pommes",
+              "texte": "Choisies fermes, elles gardent leur forme à la cuisson."
+            },
+            {
+              "nom": "Le caramel",
+              "texte": "Sucre et beurre cuisent dans le moule jusqu'à une belle couleur ambrée."
+            },
+            {
+              "nom": "La pâte",
+              "texte": "Posée sur les fruits, elle les recouvre avant le passage au four."
+            },
+            {
+              "nom": "Le retournement",
+              "texte": "La tarte est démoulée à l'envers, après un court repos."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Et vous, avec ou sans crème ?",
+          "texte": "Retrouvez chaque jour un produit, un geste ou une tradition de la cuisine française.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Octobre est le temps des pommes, et la tarte Tatin en est une façon simple et généreuse de les cuisiner.\n\nElle est attribuée à deux sœurs, Stéphanie et Caroline Tatin, qui tenaient un hôtel à Lamotte-Beuvron, en Sologne, à la fin du XIXe siècle. Le principe tient en peu de mots : des pommes cuites dans un caramel de beurre et de sucre, recouvertes de pâte, puis retournées une fois cuites.\n\nTout se joue dans le choix de fruits fermes, la patience devant le caramel et un démoulage franc, quand la tarte a un peu reposé.\n\nServie tiède, avec une crème épaisse, elle n'a besoin de rien d'autre.\n\n#tartetatin #desaison #gastronomiefrancaise #pomme #patisserie #Sologne"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "In season",
+          "titre": "Tarte Tatin",
+          "texte": "In October, apples cook under a layer of pastry, in a buttery caramel.",
+          "photo": "photo.jpg",
+          "credit": "Photo: Yuliya_Kozlikina5 / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "The number",
+          "chiffre": "2",
+          "titre": "The Tatin sisters, in Lamotte-Beuvron",
+          "texte": "The tart is credited to Stéphanie and Caroline Tatin, who ran a hotel in the Sologne region in the late 19th century."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Four key steps",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "The apples",
+              "texte": "Firm fruit is chosen so that it holds its shape as it cooks."
+            },
+            {
+              "nom": "The caramel",
+              "texte": "Sugar and butter cook in the pan until they turn a deep amber."
+            },
+            {
+              "nom": "The pastry",
+              "texte": "It is laid over the fruit before the tart goes into the oven."
+            },
+            {
+              "nom": "The turn-out",
+              "texte": "After a short rest, the tart is flipped upside down onto a plate."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "With cream, or without?",
+          "texte": "Every day, discover a product, a technique or a tradition from French cooking.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "October is apple season, and the tarte Tatin is a simple, generous way to cook them.\n\nThe tart is credited to two sisters, Stéphanie and Caroline Tatin, who ran a hotel in Lamotte-Beuvron, in the Sologne region, in the late 19th century. The idea is easy to state: apples cooked in a caramel of butter and sugar, covered with pastry, then turned out upside down once baked.\n\nEverything depends on choosing firm fruit, taking your time with the caramel and turning the tart out decisively after a short rest.\n\nServed warm with thick cream, it needs nothing else.\n\n#tartetatin #inseason #frenchcuisine #apple #pastry #Sologne"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "في موسمها",
+          "titre": "تارت تاتان",
+          "texte": "في أكتوبر تُطهى التفاحات تحت طبقة من العجين في كراميل بالزبدة.",
+          "photo": "photo.jpg",
+          "credit": "صورة: Yuliya_Kozlikina5 / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "الرقم",
+          "chiffre": "2",
+          "titre": "الأختان تاتان في لاموت بوفرون",
+          "texte": "تُنسب هذه التارت إلى الأختين ستيفاني وكارولين تاتان، اللتين أدارتا فندقًا في منطقة سولونيا أواخر القرن التاسع عشر."
+        },
+        {
+          "type": "liste",
+          "etiquette": "أربع خطوات",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "التفاح",
+              "texte": "يُختار متماسكًا ليحافظ على شكله أثناء الطهي."
+            },
+            {
+              "nom": "الكراميل",
+              "texte": "يُطهى السكر مع الزبدة في القالب حتى يصير لونه عنبريًا."
+            },
+            {
+              "nom": "العجين",
+              "texte": "يوضع فوق الفاكهة قبل إدخال التارت إلى الفرن."
+            },
+            {
+              "nom": "القلب",
+              "texte": "بعد راحة قصيرة تُقلب التارت على طبق التقديم."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "بالقشدة أم بدونها؟",
+          "texte": "تعرفوا كل يوم على منتج أو حركة أو تقليد من المطبخ الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "أكتوبر هو موسم التفاح، وتارت تاتان طريقة بسيطة وسخية لطهيه.\n\nتُنسب هذه التارت إلى أختين هما ستيفاني وكارولين تاتان، كانتا تديران فندقًا في لاموت بوفرون في منطقة سولونيا أواخر القرن التاسع عشر. فكرتها بسيطة: تفاح يُطهى في كراميل من الزبدة والسكر، ثم يُغطى بالعجين، وتُقلب التارت بعد الخبز.\n\nيعتمد النجاح على اختيار تفاح متماسك، والصبر على الكراميل، وقلبٍ حازم للتارت بعد أن ترتاح قليلًا.\n\nتُقدَّم دافئة مع قشدة كثيفة، ولا تحتاج إلى شيء آخر.\n\n#تارت_تاتان #المطبخ_الفرنسي #تفاح #حلويات #موسم_الخريف"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/pie-tart-pastry-dessert-6937561/"
+}
