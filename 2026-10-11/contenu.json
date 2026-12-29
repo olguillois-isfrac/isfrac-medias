@@ -1,0 +1,196 @@
+{
+  "date": "2026-10-11",
+  "rubrique": "actu",
+  "sujet": "Treize nouveaux Meilleurs Ouvriers de France en cuisine, proclamés à Lille le 8 octobre 2026",
+  "requete_photo": "tricolor chef collar close-up",
+  "requete_photo_secours": "plated gourmet dish close-up dark background",
+  "mots_cles_photo": [
+    "chef",
+    "collar",
+    "tricolor",
+    "white jacket",
+    "dark background",
+    "close-up"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "L'actu",
+          "titre": "Treize nouveaux Meilleurs Ouvriers de France en cuisine",
+          "texte": "Résultats proclamés à Lille le 8 octobre 2026, au terme de la 28e session de l'examen.",
+          "photo": "photo.jpg",
+          "credit": "Photo : guillermomuro00 / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "En bref",
+          "elements": [
+            {
+              "nom": "Qui",
+              "texte": "Treize cuisiniers, titre de Meilleur Ouvrier de France, classe Cuisine"
+            },
+            {
+              "nom": "Où",
+              "texte": "Lille"
+            },
+            {
+              "nom": "Quand",
+              "texte": "Jeudi 8 octobre 2026"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "À retenir",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "42 candidats",
+              "texte": "La finale réunissait 42 candidats, évalués par 39 jurés."
+            },
+            {
+              "nom": "Trois et quatre",
+              "texte": "Marie Gricourt et Margaux Moisière sont les 3e et 4e femmes titrées en cuisine."
+            },
+            {
+              "nom": "Le col tricolore",
+              "texte": "Le titre donne le droit de porter le col bleu-blanc-rouge."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Le col bleu-blanc-rouge vous inspire ?",
+          "texte": "Retrouvez chaque jour la gastronomie française sur ISFRAC.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Treize cuisiniers viennent d'obtenir le titre d'« Un des Meilleurs Ouvriers de France », classe Cuisine. Les résultats ont été proclamés le jeudi 8 octobre 2026 à Lille.\n\nLa finale réunissait 42 candidats, évalués par 39 jurés. Marie Gricourt et Margaux Moisière sont les troisième et quatrième femmes à obtenir ce titre en cuisine.\n\nIl s'agissait de la 28e session de l'examen, organisé par le COET-MOF. Les lauréats ont désormais le droit de porter le col bleu-blanc-rouge.\n\nSource : Les Nouvelles Gastronomiques, Food and Good\n\n#ISFRAC #MOF #MeilleursOuvriersDeFrance #cuisine #gastronomiefrancaise #Lille"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The news",
+          "titre": "Thirteen new Meilleurs Ouvriers de France in cooking",
+          "texte": "Results announced in Lille on 8 October 2026, at the 28th session of the competition.",
+          "photo": "photo.jpg",
+          "credit": "Photo: guillermomuro00 / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "In brief",
+          "elements": [
+            {
+              "nom": "Who",
+              "texte": "Thirteen chefs awarded the Meilleur Ouvrier de France title, Cuisine class"
+            },
+            {
+              "nom": "Where",
+              "texte": "Lille"
+            },
+            {
+              "nom": "When",
+              "texte": "Thursday 8 October 2026"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Key points",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "42 candidates",
+              "texte": "The final brought together 42 candidates, assessed by 39 jurors."
+            },
+            {
+              "nom": "Third and fourth",
+              "texte": "Marie Gricourt and Margaux Moisière are the 3rd and 4th women to win the title in cuisine."
+            },
+            {
+              "nom": "Tricolour collar",
+              "texte": "The title carries the right to wear the blue, white and red collar."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Does the tricolour collar inspire you?",
+          "texte": "Follow ISFRAC for French gastronomy, every day.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Thirteen chefs have just earned the title of \"Un des Meilleurs Ouvriers de France\" in the Cuisine class. The results were announced on Thursday 8 October 2026 in Lille.\n\nThe final brought together 42 candidates, assessed by 39 jurors. Marie Gricourt and Margaux Moisière are the third and fourth women to win this title in cuisine.\n\nThis was the 28th session of the competition, organised by the COET-MOF. The winners now have the right to wear the blue, white and red collar.\n\nSource: Les Nouvelles Gastronomiques, Food and Good\n\n#ISFRAC #MOF #MeilleursOuvriersDeFrance #cuisine #frenchgastronomy #Lille"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الخبر",
+          "titre": "13 طاهيًا جدد ينالون لقب أفضل حرفيي فرنسا",
+          "texte": "أُعلنت النتائج في مدينة ليل يوم 8 أكتوبر 2026، في الدورة الـ28 من هذه المسابقة.",
+          "photo": "photo.jpg",
+          "credit": "صورة: guillermomuro00 / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "باختصار",
+          "elements": [
+            {
+              "nom": "من",
+              "texte": "13 طاهيًا نالوا لقب أفضل حرفيي فرنسا، فئة الطبخ"
+            },
+            {
+              "nom": "أين",
+              "texte": "ليل"
+            },
+            {
+              "nom": "متى",
+              "texte": "الخميس 8 أكتوبر 2026"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "للتذكير",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "42 مرشحًا",
+              "texte": "ضمّت المرحلة النهائية 42 مرشحًا قيّمهم 39 محكّمًا."
+            },
+            {
+              "nom": "المرأتان الثالثة والرابعة",
+              "texte": "ماري غريكور ومارغو موازيير هما الثالثة والرابعة من النساء اللواتي نلن اللقب في الطبخ."
+            },
+            {
+              "nom": "الياقة الثلاثية الألوان",
+              "texte": "يمنح اللقب حق ارتداء الياقة الزرقاء والبيضاء والحمراء."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "هل تلهمكم الياقة الثلاثية الألوان؟",
+          "texte": "تابعوا ISFRAC لتكتشفوا فن الطبخ الفرنسي كل يوم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "نال ثلاثة عشر طاهيًا لقب «أحد أفضل حرفيي فرنسا» (Un des Meilleurs Ouvriers de France) في فئة الطبخ. وقد أُعلنت النتائج يوم الخميس 8 أكتوبر 2026 في مدينة ليل.\n\nضمّت المرحلة النهائية 42 مرشحًا قيّمهم 39 محكّمًا. وتُعدّ ماري غريكور ومارغو موازيير الثالثة والرابعة من النساء اللواتي نلن هذا اللقب في الطبخ.\n\nكانت هذه الدورة الـ28 من المسابقة التي ينظمها COET-MOF. ويحق للفائزين من الآن ارتداء الياقة الزرقاء والبيضاء والحمراء.\n\nالمصدر: Les Nouvelles Gastronomiques، Food and Good\n\n#ISFRAC #MOF #MeilleursOuvriersDeFrance #الطبخ_الفرنسي #المطبخ_الفرنسي #ليل"
+    }
+  },
+  "sources": [
+    {
+      "nom": "Les Nouvelles Gastronomiques",
+      "url": "https://nouvellesgastronomiques.com/13-nouveaux-meilleurs-ouvriers-de-france-2026-classe-cuisine/"
+    },
+    {
+      "nom": "Food and Good",
+      "url": "https://foodandgood.fr/meilleurs-ouvriers-de-france-2026-lumiere-sur-le-chr/"
+    }
+  ],
+  "source_photo": "https://pixabay.com/photos/platting-chef-food-fine-dining-4282016/"
+}
