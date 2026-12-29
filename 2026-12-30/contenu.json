@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-30",
+  "rubrique": "metier",
+  "sujet": "Le métier de fromager-crémier, à la veille du réveillon du Nouvel An",
+  "requete_photo": "cheesemonger cutting cheese wheel",
+  "requete_photo_secours": "cheese board hands",
+  "mots_cles_photo": [
+    "cheese",
+    "cheesemonger",
+    "knife",
+    "cheese board",
+    "hands"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Un métier",
+          "titre": "Fromager-crémier",
+          "texte": "Il choisit, conserve et tranche les fromages, puis conseille le plateau des fêtes.",
+          "photo": "photo.jpg",
+          "credit": "Photo : rajdeepcraft / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses gestes",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Goûter",
+              "texte": "Il goûte les fromages pour juger leur maturité avant de les proposer."
+            },
+            {
+              "nom": "Trancher",
+              "texte": "Il coupe chaque fromage selon sa forme et sa pâte, pour qu'il garde son bel aspect."
+            },
+            {
+              "nom": "Composer",
+              "texte": "Il associe pâtes pressées, pâtes molles et bleus pour un plateau varié."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Ses produits",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Comté",
+              "texte": "Fromage AOP du Jura, au lait cru de vache, à pâte pressée cuite."
+            },
+            {
+              "nom": "Mont d'Or",
+              "texte": "Fromage AOP à pâte molle, vendu dans sa boîte en bois d'épicéa en saison froide."
+            },
+            {
+              "nom": "Roquefort",
+              "texte": "Bleu AOP au lait de brebis, affiné dans les caves de Roquefort-sur-Soulzon."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Quel fromage sur votre plateau ?",
+          "texte": "Dites-nous en commentaire celui qui ne manque jamais à votre table de fête.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le fromager-crémier ne se contente pas de vendre : il sélectionne ses fromages auprès des producteurs et des affineurs, les conserve à la bonne température et sait quand ils sont prêts à être servis.\n\nÀ la veille du réveillon du Nouvel An, son conseil compte double. Il goûte, tranche selon la pâte de chaque fromage, puis aide à bâtir un plateau varié : une pâte pressée, une pâte molle, un bleu.\n\nDans ce carrousel, trois gestes du métier, puis trois fromages français : le comté, le mont d'or et le roquefort.\n\nQuel fromage ne manque jamais sur votre table de fête ?\n\n#fromage #fromager #gastronomiefrancaise #metiersdebouche #plateaudefromages #ISFRAC"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "A trade",
+          "titre": "The cheesemonger",
+          "texte": "He or she selects, stores and slices cheeses, then advises on the holiday cheese board.",
+          "photo": "photo.jpg",
+          "credit": "Photo: rajdeepcraft / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "Key gestures",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Tasting",
+              "texte": "Tasting each cheese to judge its ripeness before offering it to customers."
+            },
+            {
+              "nom": "Cutting",
+              "texte": "Cutting every cheese to suit its shape and texture, so it keeps its good looks."
+            },
+            {
+              "nom": "Pairing",
+              "texte": "Combining pressed, soft and blue cheeses for a well-balanced board."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "Signature cheeses",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "Comté",
+              "texte": "A PDO cheese from the Jura, made with raw cow's milk and a cooked pressed paste."
+            },
+            {
+              "nom": "Mont d'Or",
+              "texte": "A soft PDO cheese sold in its spruce-wood box during the cold season."
+            },
+            {
+              "nom": "Roquefort",
+              "texte": "A PDO blue made with sheep's milk, aged in the caves of Roquefort-sur-Soulzon."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Which cheese is on your board?",
+          "texte": "Tell us in the comments the one that always has a place on your festive table.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "A French cheesemonger does far more than sell: he or she chooses cheeses with producers and affineurs, stores them at the right temperature and knows when each one is ready to be served.\n\nWith New Year's Eve just around the corner, that advice matters even more. Tasting, cutting according to each cheese's texture, then building a varied board: a pressed cheese, a soft one, a blue.\n\nIn this carousel, three gestures of the trade, then three well-known French cheeses: Comté, Mont d'Or and Roquefort.\n\nWhich cheese always makes it to your festive table?\n\n#frenchcheese #cheesemonger #frenchcuisine #cheeseboard #foodcrafts #ISFRAC"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "مهنة",
+          "titre": "بائع الجبن",
+          "texte": "ينتقي الجبن ويحفظه ويقطعه، ثم ينصح بطبق الجبن لمائدة الأعياد.",
+          "photo": "photo.jpg",
+          "credit": "صورة: rajdeepcraft / Pixabay"
+        },
+        {
+          "type": "liste",
+          "etiquette": "حركاته",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "التذوق",
+              "texte": "يتذوق الجبن ليعرف مدى نضجه قبل أن يعرضه على الزبائن."
+            },
+            {
+              "nom": "التقطيع",
+              "texte": "يقطع كل جبنة بحسب شكلها وعجينتها لتحافظ على مظهرها الجميل."
+            },
+            {
+              "nom": "التنسيق",
+              "texte": "يجمع الجبن المضغوط والطري والأزرق في طبق متنوع."
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "منتجاته",
+          "debut": 4,
+          "elements": [
+            {
+              "nom": "كومتيه",
+              "texte": "جبن من منطقة الجورا بتسمية محمية، من حليب البقر الخام وعجينة مضغوطة مطبوخة."
+            },
+            {
+              "nom": "مون دور",
+              "texte": "جبن طري بتسمية محمية، يُباع في علبة من خشب التنوب في موسم البرد."
+            },
+            {
+              "nom": "روكفور",
+              "texte": "جبن أزرق بتسمية محمية من حليب الغنم، يُعتَّق في أقبية روكفور-سور-سولزون."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "أي جبن في طبقكم؟",
+          "texte": "شاركونا في التعليقات الجبن الذي لا يغيب عن مائدة أعيادكم.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "بائع الجبن لا يكتفي بالبيع: ينتقي جبنه من المنتجين ومن مختصي التعتيق، ويحفظه في درجة الحرارة المناسبة، ويعرف متى يكون جاهزاً للتقديم.\n\nومع اقتراب ليلة رأس السنة، تزداد أهمية نصيحته. يتذوق الجبن ويقطعه بحسب نوع عجينته، ثم يساعد على إعداد طبق متنوع يجمع جبناً مضغوطاً وآخر طرياً وثالثاً أزرق.\n\nفي هذه الشرائح ثلاث حركات من الحرفة، ثم ثلاثة أنواع من الجبن الفرنسي المعروف: كومتيه ومون دور وروكفور.\n\nما الجبن الذي لا يغيب عن مائدة أعيادكم؟\n\n#الجبن_الفرنسي #بائع_الجبن #المطبخ_الفرنسي #حرف_الطعام #طبق_الجبن #ISFRAC"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/cheese-food-dairy-gourmet-slice-5930492/"
+}
