@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-31",
+  "rubrique": "produit",
+  "sujet": "Le produit : le citron de Menton IGP",
+  "requete_photo": "hands picking fresh lemons",
+  "requete_photo_secours": "lemons on tree harvest",
+  "mots_cles_photo": [
+    "citron",
+    "lemon",
+    "agrumes",
+    "Menton",
+    "zeste"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le produit",
+          "titre": "Le citron de Menton IGP",
+          "texte": "Le fruit parfumé de la Riviera, au cœur des tables d'hiver.",
+          "photo": "photo.jpg",
+          "credit": "Photo : fietzfotos / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "La fiche",
+          "elements": [
+            {
+              "nom": "Saison",
+              "texte": "Surtout en hiver, de l'automne au début du printemps"
+            },
+            {
+              "nom": "Origine",
+              "texte": "Menton et communes voisines, Alpes-Maritimes"
+            },
+            {
+              "nom": "Signe de qualité",
+              "texte": "IGP depuis 2015"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "En cuisine",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Zeste",
+              "texte": "Râpé dans les crèmes, les biscuits et les tartes, il parfume la pâtisserie."
+            },
+            {
+              "nom": "Jus",
+              "texte": "Quelques gouttes pour assaisonner poissons, crustacés et fruits de mer."
+            },
+            {
+              "nom": "Confit",
+              "texte": "En écorces ou en condiment, il accompagne volailles et poissons."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Zeste ou jus ?",
+          "texte": "Dites-nous en commentaire comment vous l'utilisez.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le citron de Menton, c'est un peu de Riviera dans la cuisine d'hiver. Ce fruit, cultivé à Menton et dans quelques communes voisines des Alpes-Maritimes, bénéficie d'une IGP depuis 2015.\n\nIl se récolte surtout en hiver. Son zeste parfumé compte autant que son jus : les pâtissiers le râpent dans les crèmes, les biscuits et les tartes, les cuisiniers l'utilisent pour relever un poisson ou des fruits de mer.\n\nÀ la veille du dernier repas de l'année, un peu de zeste suffit souvent à apporter de la fraîcheur à un plat de fête.\n\nEt chez vous, plutôt zeste ou jus ?\n\n#gastronomiefrancaise #citrondementon #igp #produitdesaison #agrumes #artisans #isfrac"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The product",
+          "titre": "Menton lemon, PGI",
+          "texte": "The fragrant fruit of the Riviera, a fixture of winter tables.",
+          "photo": "photo.jpg",
+          "credit": "Photo: fietzfotos / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "The fact sheet",
+          "elements": [
+            {
+              "nom": "Season",
+              "texte": "Mainly winter, from autumn to early spring"
+            },
+            {
+              "nom": "Origin",
+              "texte": "Menton and nearby towns, Alpes-Maritimes"
+            },
+            {
+              "nom": "Quality label",
+              "texte": "PGI since 2015"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "In the kitchen",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "Zest",
+              "texte": "Grated into creams, biscuits and tarts, it scents pastry."
+            },
+            {
+              "nom": "Juice",
+              "texte": "A few drops to season fish, shellfish and seafood."
+            },
+            {
+              "nom": "Preserved",
+              "texte": "As peel or condiment, it goes with poultry and fish."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Zest or juice?",
+          "texte": "Tell us in the comments how you use it.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "The Menton lemon brings a touch of the Riviera to winter cooking. Grown in Menton and a few neighbouring towns in the Alpes-Maritimes, it has held a PGI (Protected Geographical Indication) since 2015.\n\nIt is harvested mainly in winter. Its fragrant zest matters as much as its juice: pastry chefs grate it into creams, biscuits and tarts, while cooks use it to lift a fish dish or seafood.\n\nOn the eve of the year's last meal, a little zest is often all a festive dish needs to feel fresh.\n\nAnd you, zest or juice?\n\n#frenchgastronomy #mentonlemon #pgi #seasonalproduce #citrus #craftsmanship #isfrac"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "المنتج",
+          "titre": "ليمون مونتون IGP",
+          "texte": "ثمرة عطرة من الريفييرا الفرنسية، حاضرة على موائد الشتاء.",
+          "photo": "photo.jpg",
+          "credit": "صورة: fietzfotos / Pixabay"
+        },
+        {
+          "type": "reperes",
+          "etiquette": "البطاقة",
+          "elements": [
+            {
+              "nom": "الموسم",
+              "texte": "في الشتاء خصوصًا، من الخريف إلى أوائل الربيع"
+            },
+            {
+              "nom": "الأصل",
+              "texte": "مونتون والبلدات المجاورة، الألب البحرية"
+            },
+            {
+              "nom": "علامة الجودة",
+              "texte": "IGP منذ 2015"
+            }
+          ]
+        },
+        {
+          "type": "liste",
+          "etiquette": "في المطبخ",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "القشر",
+              "texte": "يُبشر في الكريمات والبسكويت والفطائر فيمنحها عطره."
+            },
+            {
+              "nom": "العصير",
+              "texte": "بضع قطرات لتتبيل السمك والقشريات وثمار البحر."
+            },
+            {
+              "nom": "المُمَلَّح",
+              "texte": "قشورًا أو توابل مرافقة للدواجن والأسماك."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "قشر أم عصير؟",
+          "texte": "شاركونا في التعليقات كيف تستعملونه.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "يمنح ليمون مونتون المطبخ الشتوي لمسة من الريفييرا الفرنسية. يُزرع هذا الليمون في مونتون وعدد من البلدات المجاورة في منطقة الألب البحرية، ويحمل علامة IGP (البيان الجغرافي المحمي) منذ عام 2015.\n\nيُقطف في الشتاء خصوصًا. وقشره العطر لا يقل أهمية عن عصيره: يبشره الحلواني في الكريمات والبسكويت والفطائر، ويستعمله الطباخ لإبراز نكهة السمك وثمار البحر.\n\nوعشية آخر وجبة في السنة، يكفي أحيانًا القليل من القشر لإضفاء النضارة على طبق الاحتفال.\n\nوأنتم، قشر أم عصير؟\n\n#المطبخ_الفرنسي #ليمون_مونتون #منتج_الموسم #الحمضيات #حرفيون #isfrac"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/lemons-fruits-citrus-mediterranean-8594421/"
+}
