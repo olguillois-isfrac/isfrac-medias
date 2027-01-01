@@ -1,0 +1,125 @@
+{
+  "date": "2027-01-01",
+  "rubrique": "quiz",
+  "sujet": "Le quiz : la pâte à choux, geste du pâtissier",
+  "requete_photo": "pastry chef piping choux pastry",
+  "requete_photo_secours": "pastry kitchen hands baking",
+  "mots_cles_photo": [
+    "choux",
+    "pâtisserie",
+    "poche",
+    "éclairs",
+    "pâtissier"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "Le quiz",
+          "titre": "La pâte à choux, étape par étape",
+          "texte": "Trois réponses, une seule est juste : à vous de jouer !",
+          "photo": "photo.jpg",
+          "credit": "Photo : CHERNYSHart / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "La question",
+          "titre": "Pour une pâte à choux, que fait le pâtissier avant d'ajouter les œufs ?",
+          "reponses": [
+            "Il la laisse reposer une nuit au froid",
+            "Il la dessèche quelques minutes sur le feu",
+            "Il y incorpore de la levure chimique"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "La réponse",
+          "numero": 2,
+          "titre": "Il la dessèche sur le feu",
+          "texte": "La panade (eau, beurre, farine) est desséchée sur le feu pour évaporer l'eau en trop. Elle absorbe ensuite bien les œufs et gonfle au four grâce à la vapeur."
+        },
+        {
+          "type": "fin",
+          "titre": "Et vous, aviez-vous trouvé ?",
+          "texte": "Retrouvez chaque jour un métier, un geste ou un produit de la gastronomie française.",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le quiz du 1er janvier : on reste en pâtisserie, avec une pâte que l'on retrouve dans les choux, les éclairs, les religieuses et les profiteroles.\n\nElle gonfle au four, se creuse et prend une belle couleur dorée. Tout se joue dans quelques gestes précis du pâtissier, d'abord à la casserole, puis à la poche.\n\nUne question, trois réponses, une seule est juste. Donnez votre réponse en commentaire, puis faites glisser pour lire l'explication.\n\nBonne année à toutes et à tous, et belle année de gourmandise.\n\n#quiz #patisserie #pateachoux #gastronomiefrancaise #metiersdebouche #bonneannee"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "The quiz",
+          "titre": "Choux pastry, step by step",
+          "texte": "Three answers, only one is right. Ready to play?",
+          "photo": "photo.jpg",
+          "credit": "Photo: CHERNYSHart / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "The question",
+          "titre": "When making choux pastry, what does the pastry chef do before adding the eggs?",
+          "reponses": [
+            "Rests it overnight in the fridge",
+            "Dries it out on the heat for a few minutes",
+            "Mixes in baking powder"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "The answer",
+          "numero": 2,
+          "titre": "Dries it out on the heat",
+          "texte": "The base of water, butter and flour is cooked on the stove to drive off excess moisture. It can then take up the eggs, and steam makes it puff in the oven."
+        },
+        {
+          "type": "fin",
+          "titre": "Did you get it right?",
+          "texte": "Follow us for a craft, a technique or a product of French gastronomy every day.",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "Today's quiz, on the first day of the year, stays in the pastry kitchen. The dough in question is behind choux buns, éclairs, religieuses and profiteroles.\n\nIt puffs up in the oven, hollows out and turns a lovely golden colour. Everything depends on a few precise gestures by the pastry chef, first in the saucepan, then with the piping bag.\n\nOne question, three answers, only one is correct. Leave your guess in the comments, then swipe to read the explanation.\n\nHappy New Year to all of you, and a delicious year ahead.\n\n#quiz #pastry #chouxpastry #frenchgastronomy #frenchcuisine #newyear"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "الاختبار",
+          "titre": "عجينة الشو خطوة بخطوة",
+          "texte": "ثلاث إجابات وواحدة صحيحة، فهل تعرفونها؟",
+          "photo": "photo.jpg",
+          "credit": "صورة: CHERNYSHart / Pixabay"
+        },
+        {
+          "type": "question",
+          "etiquette": "السؤال",
+          "titre": "قبل إضافة البيض إلى عجينة الشو، ماذا يفعل الحلواني؟",
+          "reponses": [
+            "يتركها ترتاح ليلة كاملة في البرد",
+            "يجفف العجينة دقائق على النار",
+            "يضيف إليها مسحوق الخبز"
+          ]
+        },
+        {
+          "type": "reponse",
+          "etiquette": "الجواب",
+          "numero": 2,
+          "titre": "يجففها على النار",
+          "texte": "تُجفَّف العجينة الأولية (ماء وزبدة ودقيق) على النار ليتبخر فائض الماء. عندئذ تمتص البيض جيدًا وتنتفخ في الفرن بفعل البخار."
+        },
+        {
+          "type": "fin",
+          "titre": "هل وجدتم الجواب الصحيح؟",
+          "texte": "تابعوا كل يوم حرفة أو حركة أو منتجًا من فنون المطبخ الفرنسي.",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "اختبار اليوم، في أول أيام السنة، يبقى في عالم الحلويات مع عجينة نجدها في أقراص الشو والإكلير وحلوى الكريمة المحشوة.\n\nتنتفخ هذه العجينة في الفرن وتتجوف وتكتسب لونًا ذهبيًا جميلًا. ويتوقف نجاحها على بضع حركات دقيقة يؤديها الحلواني، أولًا في القدر ثم بكيس التزيين.\n\nسؤال واحد وثلاث إجابات، وواحدة منها فقط صحيحة. اكتبوا إجابتكم في التعليقات، ثم اسحبوا لقراءة الشرح.\n\nكل عام وأنتم بخير، وسنة مليئة بالمذاق الطيب.\n\n#اختبار #حلويات #عجينة_الشو #المطبخ_الفرنسي #فنون_الطهي #رأس_السنة"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/coffee-caf%C3%A9-latte-cappuccino-9817633/"
+}
