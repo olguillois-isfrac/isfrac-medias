@@ -1,0 +1,164 @@
+{
+  "date": "2027-01-02",
+  "rubrique": "saison",
+  "sujet": "De saison : le gâteau des rois du Sud, brioche en couronne de l'Épiphanie (dimanche 3 janvier 2027)",
+  "requete_photo": "crown shaped brioche candied fruit",
+  "requete_photo_secours": "homemade brioche baking",
+  "mots_cles_photo": [
+    "brioche",
+    "couronne",
+    "fruits confits",
+    "Épiphanie",
+    "pâtisserie"
+  ],
+  "comptes": {
+    "fr": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "De saison",
+          "titre": "Le gâteau des rois du Sud",
+          "texte": "Une brioche en couronne, fruits confits et fève, pour fêter l'Épiphanie.",
+          "photo": "photo.jpg",
+          "credit": "Photo : UngBichNgoc / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "Le chiffre",
+          "chiffre": "3",
+          "titre": "janvier 2027 : le dimanche de l'Épiphanie en France",
+          "texte": "En France, l'Épiphanie se fête le dimanche compris entre le 2 et le 8 janvier. Dans le Sud, la table accueille souvent une brioche en couronne."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Dans la couronne",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "La brioche",
+              "texte": "Une pâte levée, moelleuse, façonnée en anneau avant la cuisson."
+            },
+            {
+              "nom": "Fruits confits",
+              "texte": "Ils décorent le dessus de la couronne et parfument la mie."
+            },
+            {
+              "nom": "Sucre en grains",
+              "texte": "Il est parsemé sur la brioche et donne un léger croquant."
+            },
+            {
+              "nom": "La fève",
+              "texte": "Cachée dans la pâte, elle désigne le roi ou la reine du jour."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Galette ou brioche ?",
+          "texte": "Et chez vous, quelle version trouve-t-on sur la table de l'Épiphanie ?",
+          "bouton": "Suivre @isfrac_fr"
+        }
+      ],
+      "legende": "Le dimanche 3 janvier 2027, la France fête l'Épiphanie. Dans le Sud du pays, la table accueille souvent non pas une galette feuilletée, mais un gâteau des rois : une brioche en couronne.\n\nSa pâte moelleuse est décorée de fruits confits et parsemée de sucre en grains. Elle est parfois parfumée à la fleur d'oranger. Une fève est glissée dans la pâte : celui ou celle qui la trouve devient roi ou reine du jour.\n\nPétrissage patient, levée maîtrisée, cuisson attentive : tout se joue dans la simplicité du geste et le choix des ingrédients.\n\nEt chez vous, c'est la galette ou la brioche ?\n\n#GateauDesRois #Epiphanie #DeSaison #GastronomieFrancaise #Brioche #TraditionsFrancaises"
+    },
+    "en": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "In season",
+          "titre": "Gâteau des rois, the southern way",
+          "texte": "A crown-shaped brioche with candied fruit and a hidden charm for Epiphany.",
+          "photo": "photo.jpg",
+          "credit": "Photo: UngBichNgoc / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "The number",
+          "chiffre": "3",
+          "titre": "January 2027: Epiphany Sunday in France",
+          "texte": "In France, Epiphany is celebrated on the Sunday between 2 and 8 January. In the south, the table often features a crown-shaped brioche."
+        },
+        {
+          "type": "liste",
+          "etiquette": "Inside the crown",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "The brioche",
+              "texte": "A soft, risen dough shaped into a ring before baking."
+            },
+            {
+              "nom": "Candied fruit",
+              "texte": "It decorates the top of the crown and scents the crumb."
+            },
+            {
+              "nom": "Pearl sugar",
+              "texte": "Scattered over the brioche, it adds a light crunch."
+            },
+            {
+              "nom": "The fève",
+              "texte": "Hidden in the dough, it names the king or queen of the day."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "Galette or brioche?",
+          "texte": "Which version will be on your Epiphany table?",
+          "bouton": "Follow @isfrac_en"
+        }
+      ],
+      "legende": "On Sunday 3 January 2027, France celebrates Epiphany. In the south of the country, the table often features not a flaky galette but a gâteau des rois: a crown-shaped brioche.\n\nThe soft dough is decorated with candied fruit and sprinkled with coarse sugar. It is sometimes scented with orange blossom. A fève, a small charm, is hidden inside: whoever finds it becomes king or queen for the day.\n\nPatient kneading, a well-judged rise, careful baking: everything rests on simple gestures and well-chosen ingredients.\n\nAt your place, is it galette or brioche?\n\n#GateauDesRois #Epiphany #InSeason #FrenchGastronomy #Brioche #FrenchTraditions"
+    },
+    "ar": {
+      "diapos": [
+        {
+          "type": "couverture",
+          "etiquette": "حسب الموسم",
+          "titre": "كعكة الملوك في جنوب فرنسا",
+          "texte": "بريوش على شكل تاج، مزيّن بالفواكه المُسكّرة ومعه الفولة المخبّأة، احتفالًا بعيد الغطاس.",
+          "photo": "photo.jpg",
+          "credit": "صورة: UngBichNgoc / Pixabay"
+        },
+        {
+          "type": "chiffre",
+          "etiquette": "الرقم",
+          "chiffre": "3",
+          "titre": "يناير 2027: أحد عيد الغطاس في فرنسا",
+          "texte": "يُحتفل في فرنسا بعيد الغطاس يوم الأحد الواقع بين 2 و8 يناير. وفي الجنوب، كثيرًا ما تحضر على المائدة brioche على شكل تاج."
+        },
+        {
+          "type": "liste",
+          "etiquette": "داخل التاج",
+          "debut": 1,
+          "elements": [
+            {
+              "nom": "البريوش",
+              "texte": "عجينة مخمّرة طرية تُشكَّل على هيئة حلقة قبل الخَبز."
+            },
+            {
+              "nom": "فواكه مُسكّرة",
+              "texte": "تزيّن وجه التاج وتمنح اللبّ نكهتها."
+            },
+            {
+              "nom": "السكر الحبيبي",
+              "texte": "يُنثر فوق البريوش ويمنحه قرمشة خفيفة."
+            },
+            {
+              "nom": "الفولة",
+              "texte": "تُخبَّأ في العجين، ومن يجدها يصبح ملك اليوم أو ملكته."
+            }
+          ]
+        },
+        {
+          "type": "fin",
+          "titre": "غاليت أم بريوش؟",
+          "texte": "أيّ نسخة تحضر على مائدتكم في عيد الغطاس؟",
+          "bouton": "تابعوا @isfrac_ar"
+        }
+      ],
+      "legende": "يوم الأحد 3 يناير 2027، تحتفل فرنسا بعيد الغطاس. وفي جنوب البلاد، لا تحضر على المائدة عادةً فطيرة الغاليت المورّقة، بل «كعكة الملوك»: بريوش على شكل تاج.\n\nتُزيَّن عجينتها الطرية بالفواكه المُسكّرة وتُرشّ بالسكر الحبيبي، وقد تُعطَّر أحيانًا بماء الزهر. وتُخبَّأ في العجين فولة صغيرة: من يعثر عليها يصبح ملك اليوم أو ملكته.\n\nعجن صبور، وتخمير مضبوط، وخَبز دقيق: كل شيء يقوم على بساطة الحركة وحسن اختيار المكوّنات.\n\nوعندكم، هل تفضّلون الغاليت أم البريوش؟\n\n#كعكة_الملوك #عيد_الغطاس #حسب_الموسم #المطبخ_الفرنسي #بريوش #تقاليد_فرنسية"
+    }
+  },
+  "source_photo": "https://pixabay.com/photos/bread-cake-food-sweet-bakery-7133635/"
+}
